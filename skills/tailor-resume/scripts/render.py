@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Print an HTML resume to PDF with an installed Chrome, Chromium, Edge or Brave, then report its pages and text.
+
+Usage: python3 render.py resume.html resume.pdf [--fit] [--browser PATH]
+
+--fit    For pages made from assets/resume.html: finds the roomiest text size, spacing and margins that still hold
+         everything on one page, and saves that setting (--fit in the page's :root) in the HTML.
+
+Uses only Python's standard library. It writes the PDF you name and, with --fit, that one setting in the HTML. Network
+requests from the page are blocked, but a page can still embed local files, so keep markup copied from a job posting out.
+"""
+import argparse
+import pathlib
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+NAMES = ["google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "microsoft-edge", "brave-browser", "chrome", "msedge"]
+MAC = ["Google Chrome", "Chromium", "Microsoft Edge", "Brave Browser"]
+WINDOWS = ["Google/Chrome/Application/chrome.exe", "Microsoft/Edge/Application/msedge.exe"]
+SETTING = re.compile(r"(--fit:\s*)([\d.]+)(\s*;)")
+
+
+def find_browser():
+    paths = [shutil.which(name) for name in NAMES]
+    paths += [f"/Applications/{app}.app/Contents/MacOS/{app}" for app in MAC]
+    paths += [f"C:/{folder}/{app}" for folder in ("Program Files", "Program Files (x86)") for app in WINDOWS]
+    return next((path for path in paths if path and pathlib.Path(path).exists()), None)
+
+
+def run(browser, *options):
+    """Run the browser once, out of sight and offline, and return what it printed and any errors."""
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:
+        command = [browser, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}",
+                   "--host-resolver-rules=MAP * ~NOTFOUND", "--proxy-server=http://nowhere.invalid", "--proxy-bypass-list=<-loopback>",
+                   *options]
+        try:
+            result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60)
+            return result.stdout, result.stderr[-600:]
+        except subprocess.TimeoutExpired:
+            return "", "It took longer than a minute."
+
+
+def print_pdf(browser, source, target):
+    """Print the page and return how many pages it takes."""
+    target.unlink(missing_ok=True)
+    _, errors = run(browser, "--no-pdf-header-footer", f"--print-to-pdf={target}", source.as_uri())
+    if not target.exists():
+        sys.exit(f"The browser made no PDF.\n{errors}")
+    return len(re.findall(rb"/Type\s*/Page(?!s)", target.read_bytes()))
+
+
+# Runs in a copy of the page: lays it out at the paper's width and tries each setting, roomiest first.
+MEASURE = """<script>
+document.fonts.ready.then(() => {
+	const page = [...document.styleSheets].flatMap((sheet) => [...sheet.cssRules]).find((rule) => rule instanceof CSSPageRule).style;
+	const letter = /letter/i.test(page.size);
+	const mm = 96 / 25.4;
+	const probe = document.body.appendChild(document.createElement("div"));
+	probe.style.cssText = `position:absolute;margin:${page.margin}`;
+	const edge = getComputedStyle(probe);
+	const [top, right, bottom, left] = ["Top", "Right", "Bottom", "Left"].map((side) => parseFloat(edge["margin" + side]));
+	probe.remove();
+	const height = (letter ? 279.4 : 297) * mm - top - bottom;
+	document.body.style.width = `${(letter ? 215.9 : 210) * mm - left - right}px`;
+	let best = 0;
+	for (let step = 20; step > 0; step--) {
+		document.documentElement.style.setProperty("--fit", step / 20);
+		if (document.body.getBoundingClientRect().height <= height) { best = step / 20; break; }
+	}
+	document.documentElement.setAttribute("data-best-fit", best);
+});
+</script>"""
+
+
+def fit(browser, source, target):
+    """Save the largest setting, from 0 (tight) to 1 (roomy), that stays on one page."""
+    try:
+        original = source.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError):
+        sys.exit(f"Can't read {source} as UTF-8 text. Fit this page by hand instead.")
+    if len(SETTING.findall(original)) != 1:
+        sys.exit("--fit needs the one --fit setting that assets/resume.html has in :root. Fit this page by hand instead.")
+
+    # Measured in a copy beside the page, so its fonts and pictures still load.
+    copy = source.with_name(f".{source.stem}-measure.html")
+    try:
+        copy.write_text(original + MEASURE, encoding="utf-8")
+        printed, _ = run(browser, "--virtual-time-budget=4000", "--dump-dom", copy.as_uri())
+    finally:
+        copy.unlink(missing_ok=True)
+    found = re.search(r'data-best-fit="([\d.]+)"', printed)
+    value = float(found[1]) if found else 0.5
+
+    # Print to check it, stepping down in case print breaks a line differently.
+    try:
+        while True:
+            source.write_text(SETTING.sub(rf"\g<1>{value:g}\g<3>", original), encoding="utf-8")
+            pages = print_pdf(browser, source, target)
+            if pages == 1 or value == 0:
+                break
+            value = max(0, round(value - 0.05, 2))
+    except BaseException:
+        source.write_text(original, encoding="utf-8")
+        raise
+    if pages > 1:
+        print("Too much for one page even at the tightest setting: cut the weakest lines and run this again.")
+    return value, pages
+
+
+def main():
+    parser = argparse.ArgumentParser(usage=__doc__)
+    parser.add_argument("source")
+    parser.add_argument("target")
+    parser.add_argument("--fit", action="store_true")
+    parser.add_argument("--browser")
+    options = parser.parse_args()
+    source, target = pathlib.Path(options.source).resolve(), pathlib.Path(options.target).resolve()
+    # Swapped or repeated names would otherwise replace the resume with a PDF.
+    if source.suffix.lower() not in (".html", ".htm") or target.suffix.lower() != ".pdf":
+        sys.exit("Give the HTML file first and the PDF second, for example: render.py resume.html resume.pdf")
+    if not source.exists():
+        sys.exit(f"No such file: {source}")
+    browser = options.browser or find_browser()
+    if not browser:
+        sys.exit("No Chrome, Chromium, Edge or Brave found. Give its path with --browser, or open the HTML and print it to PDF.")
+    if "fonts/" in source.read_text(encoding="utf-8", errors="ignore") and not (source.parent / "fonts").is_dir():
+        print("Note: the fonts folder isn't beside the HTML, so another typeface is used.")
+    if options.fit:
+        value, count = fit(browser, source, target)
+        print(f"Fit: {value:g} (0 is tight, 1 is roomy)" + ("  <- crowded: cut the weakest line and run this again" if value < 0.25 else ""))
+    else:
+        count = print_pdf(browser, source, target)
+    print(f"{target}\nPages: {count}" + ("" if count == 1 else "  <- more than one page"))
+    if shutil.which("pdftotext"):
+        text = subprocess.run(["pdftotext", "-layout", str(target), "-"], capture_output=True, text=True).stdout
+        print("\nText that software reads from it:\n\n" + text.strip())
+    else:
+        print("pdftotext isn't installed, so check the wording in the HTML and open the PDF to look at the page.")
+
+
+if __name__ == "__main__":
+    main()

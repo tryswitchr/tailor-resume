@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Lines to check</title>
+<style>
+@font-face{font-family:Plex;font-weight:400;src:url(../../skills/tailor-resume/assets/fonts/IBMPlexSans-Regular.woff2)}
+@font-face{font-family:Plex;font-weight:600;src:url(../../skills/tailor-resume/assets/fonts/IBMPlexSans-SemiBold.woff2)}
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:860px;background:#e9edf6;font:400 27px/1.45 Plex;color:#15171c;padding:64px 72px;display:grid;grid-template-columns:610px 1fr;gap:64px;align-items:center}
+.page{background:#fff;height:732px;padding:46px 48px;box-shadow:0 30px 60px -34px #101a5c88;overflow:hidden;font-size:18.5px;line-height:1.5}
+.page h1{font-size:40px;line-height:1.1}.page .r{color:#1b3fa0;font-size:21px;margin:4px 0 20px}
+.page h2{font-size:20px;color:#1b3fa0;border-bottom:1px solid #aab6d6;margin:0 0 10px;padding-bottom:3px}
+.page .j{display:flex;justify-content:space-between;margin-bottom:6px}.page .j span{color:#4d535e}
+.page li{list-style:none;padding-left:18px;position:relative;margin-top:7px}.page li:before{content:"•";position:absolute;left:0}
+mark{background:#ffe45c;color:inherit;padding:1px 3px;margin:0 -3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.row{display:grid;grid-template-columns:150px 1fr;gap:4px 26px;padding:25px 0;border-top:1.5px solid #bcc6de}
+.row:last-of-type{border-bottom:1.5px solid #bcc6de}
+.row span{color:#4d535e;font-size:22px;line-height:39px}
+s{color:#6a7180;text-decoration-thickness:2px}
+b{font-weight:600}
+.head{text-wrap:balance;font-size:42px;line-height:1.18;font-weight:600;letter-spacing:-.015em;margin-bottom:30px}
+</style>
+<div class="page"><h1>Arjun Nair</h1><p class="r">Site Reliability Engineer</p><h2>Experience</h2>
+<p class="j"><b>Site Reliability Engineer, Quillmark</b><span>Feb 2023 – Present</span></p>
+<ul style="padding:0"><li>Incident commander for three incidents, the longest lasting 4 hours; wrote the incident reviews.</li>
+<li>Set up Prometheus alert rules for the signing service, with fewer false pages than before.</li>
+<li>Moved 12 services to Argo CD in a deployment migration designed by the platform lead.</li>
+<li><mark>Responsible for backups of the main PostgreSQL database</mark>, with a restore test every quarter.</li>
+<li>Cut a nightly job from about 50 minutes to 15 by adding a database index and batching.</li></ul>
+<p class="j" style="margin-top:18px"><b>Systems Engineer, Veda Hosting</b><span>Jul 2019 – Jan 2023</span></p>
+<ul style="padding:0"><li>Maintained around 200 Linux servers with Ansible, together with two other engineers.</li>
+<li><mark>Wrote a Python script to find unused IPs and disks</mark>, so the team could hand them back and cut costs.</li></ul></div>
+<div><p class="head">It checks every line against what you said, even the ones you didn’t ask it to touch.</p>
+<div class="row"><span>Old resume</span><div><s>Own backups of the main PostgreSQL database</s></div><span>Your notes</span><div>“responsible for backups”</div><span>New page</span><div><b>Responsible for backups</b></div></div>
+<div class="row"><span>Old resume</span><div><s>…saved an estimated ₹3 lakh a year</s></div><span>Your notes</span><div>“maybe 3 lakh… that’s a guess”</div><span>New page</span><div><b>The figure is off until you confirm it</b></div></div></div>
+</html>

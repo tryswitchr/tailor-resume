@@ -1,0 +1,11 @@
+{
+  "name": "tailor-resume",
+  "owner": { "name": "Aashish Gupta", "url": "https://github.com/aashish-g03" },
+  "plugins": [
+    {
+      "name": "tailor-resume",
+      "source": "./",
+      "description": "Make and tailor one-page resumes that say no more than you did."
+    }
+  ]
+}
