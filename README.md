@@ -6,7 +6,7 @@ An agent skill that tailors your resume to a job posting, asks for the things yo
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-1b3fa0)](LICENSE) [![Security: A on Skills Directory](https://www.skillsdirectory.com/api/skills/tryswitchr-tailor-resume/badge)](https://www.skillsdirectory.com/skills/tryswitchr-tailor-resume)
 
-![An old resume lies on a blue copier, with the skill's questions and the person's answers in the tray. The lid closes, a light scans it, and a new page comes out with her answers in yellow: 900 requests a second, 180 to 45 ms, purchases up 6.4%, 3 problems caught.](assets/copier.gif)
+![An old resume lies on a blue copier, with the skill's questions and the person's answers in the tray. The lid closes, a light scans it, and a new page comes out with her answers in yellow: 900 requests a second, 180 to 45 ms, purchases up 6.4%, 3 problems caught.](assets/how-it-works.gif)
 
 ```bash
 npx skills add tryswitchr/tailor-resume
@@ -30,7 +30,7 @@ Starting from nothing? Write a page of plain notes about your work and ask for a
 
 **It checks every line against your own words.** AI rarely invents a job. It upgrades a word. Your notes say "responsible for backups", a draft says "own backups", and every later copy inherits it until an interviewer asks. This skill rechecks the whole page, including lines nobody touched that day, and shows you each one it changed.
 
-![A resume page beside two corrections. The old resume said "Own backups of the main PostgreSQL database", the notes say "responsible for backups", so the new page says "Responsible for backups". The old resume said "saved an estimated ₹3 lakh a year", the notes say "maybe 3 lakh, that's a guess", so the figure is off until the person confirms it.](assets/lines-to-check.png)
+![A resume page with two corrections. "Own backups of the main PostgreSQL database" becomes "Responsible for backups", because the notes say "responsible for backups". "Saved an estimated ₹3 lakh a year" is crossed out, because the notes say "maybe 3 lakh, that's a guess".](assets/every-line-checked.png)
 
 <sub>Lines from a real run. The person is made up.</sub>
 
@@ -44,7 +44,7 @@ Starting from nothing? Write a page of plain notes about your work and ask for a
 
 ## What you get
 
-![A finished one-page resume beside one exchange. The old resume said "Built the service that answers ranking requests". The skill asked how many requests it handles and what the latency was before and after. She answered 900 a second at peak and 180 ms to 45 ms, and the new page says so. Its verdict went from "worth applying, but a stretch" to "a strong match".](assets/example.png)
+![A finished one-page resume beside its report. The verdict is a strong match, worth applying. Three gaps are listed with their size, the largest being that the job is remote in Europe and she is in Istanbul. Below is the next question to answer.](assets/page-and-report.png)
 
 <sub>Lines from a real run, with a made-up person. [Read the whole run](examples): her notes, the posting, both resumes and both reports.</sub>
 
