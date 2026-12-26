@@ -36,7 +36,7 @@ First look for anything that rules someone out: location, work authorisation, a 
 | **Buried** | In the notes, or low on the page | Bring it forward |
 | **Missing** | Nothing supports it | Leave it off, and ask |
 
-"Another name" is worth the most, because it costs nothing and it's true. It only counts if the person would agree the two are the same thing: setting up Prometheus alerts is monitoring, and isn't an observability strategy.
+"Another name" is worth the most, because it costs nothing and it's true. It only counts if the person would agree the two are the same thing: setting up Prometheus alerts is monitoring, and isn't an observability strategy. Judge by what they describe, not by whether they said the word: someone whose new versions go to a few customers first, while they watch the errors, does canary releases, and the page should say so. If the description fits the word's ordinary meaning, use it now and list it under "Lines to check"; don't leave it off and ask.
 
 If they only asked whether they fit, make no resume: do step 4 on the resume or notes they have, then answer with parts 3 to 5 of the report. Open part 5 with "Answer these and I can say for sure" there, since there's no page to finish.
 
@@ -123,7 +123,7 @@ This is what they read before applying, so keep it under a page and write it abo
 
 **2. What changed.** Up to four points, each with its reason from the posting.
 
-**3. Lines to check.** Only lines that are on the page now or were on the resume they've been using:
+**3. Lines to check.** Only lines that are on the page now or were on the resume they've been using. Say what you did about each and never ask anything here: people answer about five questions, starting with the first they meet, and one hidden in a table takes the place of one that matters. If only they can settle a line, use the weaker wording and say so.
 
 | On the page | You said | What I did |
 |---|---|---|
@@ -142,15 +142,15 @@ Include every line you corrected in step 4, every figure that is a guess or came
 
 **5. Five questions.** Under the words "Answer these and I'll finish it. Rough answers are fine, and so is no." Most people leave out half of what they've done, because it feels ordinary to them, so these answers are worth more than any wording: in tests, five answers turned pages a recruiter would pass over into ones they'd call. They'll answer the first few and tire, so number them and put the most valuable first:
 
-1. **The number behind their best matching work.** Something they did that this job asks for, with no figure yet. Ask for before, after and scale together: "What did the BigQuery bill go from and to after you partitioned the tables, and how much did the data grow meanwhile?"
+1. **The number behind their best matching work.** Something they did that this job asks for, with no figure yet. Ask for before, after and scale together: "What did the BigQuery bill go from and to after you partitioned the tables, and how much did the data grow meanwhile?" If nothing on the page yet says how big the product or system is (people using it, customers, requests, machines), ask for that here too. Almost everyone knows it, and it gives size to every other line.
 2. **The largest gap, by its neighbour.** "The posting wants streaming. Have you worked with any queue or event system, even one someone else set up? What was your part, and roughly how many events?"
 3. **Their part and its reach.** "Who designed the framework the three of you use, and how many people or teams depend on it?" often turns "wrote tests" into "designed the framework".
 4. **The next gap, or people:** who they've taught, coached, presented to or decided things with, how often, and what came of it.
-5. **The open door:** "What have you done in this job that isn't on the page: something you set up, fixed, ran or were asked to do because you're good at it?"
+5. **The open door:** "What have you done in this job that isn't on the page: something you set up, fixed, ran or were asked to do because you're good at it?" Keep it open. A list of what the posting wants gets "no", and this one gets what nobody knew to ask for.
 
-Each question may ask for two or three facts that belong together, since one answer then fills a whole line. Make them about this person's work, in their words, and skip anything the notes already answer. Close with one concrete thing to prepare for the interview.
+Each question may ask for two or three facts that belong together, since one answer then fills a whole line, but keep it to one subject. Give the largest required gap a question of its own, first or second, and never tuck it behind another: people often have the very thing and didn't write it down. Make them about this person's work, in their words, and skip anything the notes already answer. Close with one concrete thing to prepare for the interview.
 
-**When they answer**, rework the page, not just a line. List every fact they gave, and put each one on the page with its number, most relevant to this posting first; new facts usually belong in the summary and the first bullets, and push weaker lines off. A fact left out needs a reason in the report. Then do steps 4 and 5 again, and reply with parts 1 to 3, the new verdict, and up to three further questions if a big gap could still close.
+**When they answer**, rework the page, not just a line. List every fact they gave, and put each one on the page with its number, most relevant to this posting first; new facts usually belong in the summary and the first bullets, and push weaker lines off. The product's size belongs in the summary. Go back over the posting's words too, since an answer often shows that they do something the posting names and they call something else. A fact left out needs a reason in the report. Then do steps 4 and 5 again, and reply with parts 1 to 3, the new verdict, and up to three further questions if a big gap could still close.
 
 Whenever they confirm or correct a fact, now or earlier in the conversation, add it to `resume-facts.md` beside the resume, in their words with the date. Then the next session starts from facts instead of the last draft.
 

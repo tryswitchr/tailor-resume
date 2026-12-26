@@ -1,0 +1,35 @@
+Tendai Moyo
+Android Developer · Kotlin, modularisation and build times
+Leeds · tendai.moyo@example.com · +44 7000 000 024 · github.com/tendaimoyo-example
+PROFILE
+Android developer with eight years in the field, working in Kotlin on a bus ticketing app used by about
+620,000 people a month. Split it into 22 modules with a colleague, with a full build down from 11
+minutes to 4. Wrote the Compose guide, ran three sessions for the other developers, and cut ticket
+screen opening from 3.5 seconds to 0.8.
+EXPERIENCE
+Android Developer, Harrow Transit June 2020 – present
+App for bus tickets and times, written in Kotlin.
+Modularisation and build times: split the app into 22 modules with a colleague; a full build went
+from 11 minutes to 4.
+Guides and sessions: wrote our Compose guide and ran three sessions for the other developers.
+App health: got the ticket screen opening in 0.8 seconds instead of 3.5, and cut failed gate scans
+from 2.1% to 0.4%.
+Owned the ticket screen, which has to work with no signal.
+Changed how the live bus map updates, which stopped the battery complaints.
+Releases: handle every other Play Store release.
+Jetpack Compose: have moved parts of the app to Compose over about four years.
+Planned and reviewed all of the favourites feature, which our summer intern built.
+Accessibility: added TalkBack support to the ticket screen after a blind passenger’s complaint, and
+tested it with that passenger.
+Built the phone side of ticket signing, working with the backend developers who built the signing.
+Wrote unit tests for tickets and fares.
+Junior Android Developer, Quillpad 2018 – May 2020
+Added search to a note-taking app.
+Fixed bugs in the app.
+SKILLS
+Languages: Kotlin, Java
+Build and testing: Gradle, JUnit, Espresso (some experience)
+Android: Jetpack Compose, Coroutines, Room, Hilt, Firebase, TalkBack
+Spoken: English, Shona
+EDUCATION
+BSc Software Engineering, a Leeds university University 2018

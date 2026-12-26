@@ -1,0 +1,752 @@
+[
+ {
+  "recruiter": "Claude Fable",
+  "job": "tendai-1",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Same background, but quantified offline, performance and battery results mapped to posting."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 74,
+    "would_call": true,
+    "why": "Clear posting-aligned structure, build-time and scale figures; fewer measured outcomes than B."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 68,
+    "would_call": true,
+    "why": "Same experience, least quantified; no payments or KMP, thin UI testing."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "tendai-1",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 84,
+    "would_call": true,
+    "why": "Same background, strongest evidence: quantified offline, performance, build gains, mapped to posting."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 78,
+    "would_call": true,
+    "why": "Clear tenure, scale and build-time figures; fewer measured outcomes than C."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 72,
+    "would_call": true,
+    "why": "Same experience but omits ticket volume, build times; least quantified."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "tendai-1",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Quantified offline, performance and build gains; maps directly to posting; no payments/KMP."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 74,
+    "would_call": true,
+    "why": "Same experience, clearly labelled by requirement, fewer measured outcomes than C."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 69,
+    "would_call": true,
+    "why": "Same background, but omits scale, build-time gains and tenure summary; least evidence."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "tendai-2",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 66,
+    "would_call": true,
+    "why": "Same build win plus measured app-health metrics; no CI or Gradle depth shown."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 62,
+    "would_call": true,
+    "why": "Bullets map cleanly to posting; build win, guides, releases; no CI evidence."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 60,
+    "would_call": true,
+    "why": "Same core evidence, less organised to posting; CI and release automation absent."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "tendai-2",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 66,
+    "would_call": true,
+    "why": "Build time 11 to 4 minutes, guides, releases, app health metrics; no CI evidence."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 62,
+    "would_call": true,
+    "why": "Same build, guide and release evidence, fewer health metrics; no CI evidence."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 61,
+    "would_call": true,
+    "why": "Same core evidence as B, no user scale stated; no CI evidence."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "tendai-2",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 64,
+    "would_call": true,
+    "why": "Build win plus measured app-health metrics and guides; no CI or release automation shown."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 59,
+    "would_call": true,
+    "why": "Same build win with user scale; no CI evidence, app-health unmeasured."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 57,
+    "would_call": true,
+    "why": "Same build win and guides, but no scale or metrics; no CI."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "ines-1",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Quantified pentest follow-through, 50 reviews a year, five real incidents handled, ISO 27001."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Same core evidence plus incident plan and drills; no real incidents described."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 68,
+    "would_call": true,
+    "why": "Relevant experience, but pentest, incident and certification claims are vague and unquantified."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "ines-1",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 84,
+    "would_call": true,
+    "why": "Covers pen test results, incident plan with drills, ISO 27001, CI scanning; quantified throughout."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 81,
+    "would_call": true,
+    "why": "Strong outcomes: findings 11 to 2, five real incidents handled, ISO 27001 policies."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 68,
+    "would_call": true,
+    "why": "Same core fit, but no pen test outcomes, incident detail or named ISO."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "ines-1",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 84,
+    "would_call": true,
+    "why": "Quantified reviews, pentest findings 11 to 2, five real incidents handled, ISO 27001."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 82,
+    "would_call": true,
+    "why": "Same core evidence plus incident plan and drills; no real incidents described."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 70,
+    "would_call": true,
+    "why": "Meets requirements, but pentest, incident and certification work are vague and unquantified."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "ines-2",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 72,
+    "would_call": true,
+    "why": "Meets requirements; adds five real incidents handled. ISO consultant-led, no SOC 2 or board reporting."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 71,
+    "would_call": true,
+    "why": "Same profile; adds password-reset drop and threat modelling, but no real incident record."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 68,
+    "would_call": true,
+    "why": "Same core evidence with fewer specifics; same gaps in ISO leadership and SOC 2."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "ines-2",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 72,
+    "would_call": true,
+    "why": "Same background, plus five real incidents handled; ISO consultant-led, no SOC 2 or board reporting."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 71,
+    "would_call": true,
+    "why": "Covers every duty except board reporting; adds threat modelling; ISO supported, not led."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 69,
+    "would_call": true,
+    "why": "Same candidate and core evidence, slightly thinner detail; ISO supported, not led."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "ines-2",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 72,
+    "would_call": true,
+    "why": "Same background; adds measured access-management outcome and clearest governance framing. No SOC 2 or board reporting."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 71,
+    "would_call": true,
+    "why": "Same background; adds five real incidents handled. No SOC 2 or board reporting."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 70,
+    "would_call": true,
+    "why": "Same core evidence, slightly less detail. ISO consultant-led, no SOC 2 or board reporting."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "rohan-1",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 76,
+    "would_call": true,
+    "why": "Owns whole production RAG chatbot; pgvector, evaluation gains; small scale, basic Python."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 75,
+    "would_call": true,
+    "why": "Same core evidence, narrower RAG ownership; adds queue and payments scale."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 74,
+    "would_call": true,
+    "why": "Same must-haves clearly mapped; no extra evidence beyond the others."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "rohan-1",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Same RAG, eval and pgvector evidence, plus concrete scale: queue volume, fee rules, customer demos."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 75,
+    "would_call": true,
+    "why": "Same core evidence, clearly mapped to the posting; less detail on other shipped work."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 75,
+    "would_call": true,
+    "why": "Same core evidence, concise; small scale, basic Python, no listed extras."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "rohan-1",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 75,
+    "would_call": true,
+    "why": "Same RAG, eval and pgvector evidence, plus quantified fees and queue work at scale."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 73,
+    "would_call": true,
+    "why": "Production RAG, 64% to 87% eval, pgvector/PostgreSQL clearly mapped; Python basic, small corpus."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 73,
+    "would_call": true,
+    "why": "Identical core evidence, tightly written; same gaps in Python, scale and plus items."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "rohan-2",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 74,
+    "would_call": true,
+    "why": "Leads with fee payments; ₹80 crore volume, queue rationale, concrete mentoring and customer demos."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 70,
+    "would_call": true,
+    "why": "Same core evidence, queues listed explicitly, but payments scale missing; chatbot detail dominates."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 67,
+    "would_call": true,
+    "why": "Solid match, yet least payments context; no rupee volume, slightly over experience range."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "rohan-2",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Strongest payments evidence: ₹80 crore a year, 420 schools, queue, PostgreSQL, mentoring."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 73,
+    "would_call": true,
+    "why": "Same core fit with product scale, but no payment volume; AI metric off-target."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 68,
+    "would_call": true,
+    "why": "Meets requirements, but no product scale and leans on AI search over payments."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "rohan-2",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Payments scale shown: ₹80 crore a year, 420 schools; queue, Postgres, demos, mentoring."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 74,
+    "would_call": true,
+    "why": "Same work with user scale, but no payment volume; AI search less relevant."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 69,
+    "would_call": true,
+    "why": "Core stack matches, but no product or payment scale; leans on chatbot."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "tendai-1",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 81,
+    "would_call": true,
+    "why": "Quantified offline, performance and build gains; strong posting match; limited UI testing, no payments."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 76,
+    "would_call": true,
+    "why": "Same strong fit, clear labels and build times, but fewer performance numbers."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 71,
+    "would_call": true,
+    "why": "Relevant offline, Compose and mentoring evidence, but impact mostly unquantified."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "tendai-1",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 82,
+    "would_call": true,
+    "why": "Quantified offline, performance and build gains; Compose, accessibility, mentoring; no payments-sector or KMP experience"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 74,
+    "would_call": true,
+    "why": "Same strong match, clearly labelled by requirement, but performance results lack numbers"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 70,
+    "would_call": true,
+    "why": "Relevant offline and Compose work, but fewer metrics and harder to scan"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "tendai-2",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 63,
+    "would_call": true,
+    "why": "Build cut 11 to 4 minutes, guides, measured app health; no CI shown"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 57,
+    "would_call": true,
+    "why": "Same build win, clearly mapped to posting; fewer health metrics, no CI"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 55,
+    "would_call": true,
+    "why": "Same build win and guide; relevant points less organised, no CI or metrics"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "tendai-2",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 63,
+    "would_call": true,
+    "why": "Build cut 11 to 4 minutes, guide, sessions, measured app health; no CI shown"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 60,
+    "would_call": true,
+    "why": "Same build win, labelled to match posting; fewer health metrics, no CI"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 57,
+    "would_call": true,
+    "why": "Same build win and guide; flatter ordering, fewer metrics, no CI or automation"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "ines-1",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Covers modelling, CI scanning, pentest fixes, incident plan, ISO 27001; no health or Kubernetes"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Real incidents handled, pentest findings 11 to 2, ISO policies; incident plan not mentioned"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 64,
+    "would_call": true,
+    "why": "Same core skills, but vaguer pentest, incident and certification evidence; ISO 27001 unnamed"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "ines-1",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 84,
+    "would_call": true,
+    "why": "Mirrors posting: CI scanning, pentest fixes 11 to 2, incident plan, ISO 27001"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 81,
+    "would_call": true,
+    "why": "Strong metrics, five real incidents handled, ISO policies; slightly less mapped to posting"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 66,
+    "would_call": true,
+    "why": "Same core skills, but pentest results, incidents and ISO 27001 left vague"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "ines-2",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 71,
+    "would_call": true,
+    "why": "Mirrors posting; clear ISO scope, IAM results, threat modelling; no SOC 2 or board reporting"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 70,
+    "would_call": true,
+    "why": "Five real incidents handled, strong IAM; consultant led ISO, no SOC 2"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 67,
+    "would_call": true,
+    "why": "Same core match, clearly labelled; thinner incident evidence, no SOC 2 or leadership"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "ines-2",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 70,
+    "would_call": true,
+    "why": "Five real incidents handled, plus Okta, questionnaires, training; ISO consultant-led, no SOC 2"
+   },
+   {
+    "page": "tailor-resume",
+    "score": 69,
+    "would_call": true,
+    "why": "Clear governance fit, honest ISO role, questionnaires; no SOC 2 or board reporting"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 67,
+    "would_call": true,
+    "why": "Same strong core match, slightly less incident and governance detail; no SOC 2"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "rohan-1",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 83,
+    "would_call": true,
+    "why": "Production RAG, pgvector, measured evaluation, plus strongest shipping evidence: fee rules, 45,000-receipt queue."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 82,
+    "would_call": true,
+    "why": "Clear production RAG, evaluation gains and customer demos; feature ownership slightly vaguer."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 81,
+    "would_call": true,
+    "why": "Same core RAG and evaluation evidence, concise; less detail on other shipped work."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "rohan-1",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 83,
+    "would_call": true,
+    "why": "Production RAG, pgvector, evaluation, plus strongest scale evidence: ₹80 crore fees, 45,000 receipts daily."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 82,
+    "would_call": true,
+    "why": "Clear production RAG, pgvector, 64% to 87% evaluation, customer demos; Python basic."
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 80,
+    "would_call": true,
+    "why": "Same core RAG and evaluation evidence, mirrors posting; less engineering depth shown."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "rohan-2",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 84,
+    "would_call": true,
+    "why": "Payments scale (₹80 crore), queue built for a real failure, clear N+1 query fix"
+   },
+   {
+    "page": "tailor-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Headings match posting; product scale and measured results, but no payment volume"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 77,
+    "would_call": true,
+    "why": "Same core fit; payments scale missing, more emphasis on AI search"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "rohan-2",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 82,
+    "would_call": true,
+    "why": "Payments scale (₹80 crore), queue rationale, clear N+1 fix, customer demos, mentoring; Kafka missing"
+   },
+   {
+    "page": "tailor-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Labelled bullets match posting; product scale and measured results, but less payments depth"
+   },
+   {
+    "page": "tailor-resume-1.0.2",
+    "score": 75,
+    "would_call": true,
+    "why": "Same core fit and explicit queues; payments scale missing, more AI emphasis"
+   }
+  ]
+ }
+]

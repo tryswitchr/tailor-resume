@@ -1,0 +1,10 @@
+- Size: 260 employees, 80 of them developers; 9,000 hotels use the product, guest data for about 12 million people.
+- Clicking: test phishing emails, from 31% clicking to 6% in 18 months. I wrote the short lessons.
+- One login: Okta with hardware keys for all 260 in 4 months; password resets at the help desk down by about three quarters.
+- Secrets: found 412 in the code with a scanner, all replaced; the check runs on every pull request, 3 slipped through last year.
+- Code: about 50 reviews a year. I sit with teams at the start of a feature and we draw what could go wrong; done for 14 features.
+- Incidents: 5 real ones, the worst a stolen contractor account, closed in 2 hours. I wrote the plan we follow and we practise twice a year.
+- Questionnaires: 90 a year; I wrote a standard set of answers, from two days each to two hours.
+- Certificate: ISO 27001. I collected evidence and wrote 6 of the policies.
+- Outside test: serious findings went from 11 to 2 in two years.
+- I use Burp to check fixes. I'm not a penetration tester. No Kubernetes. Never managed anyone.

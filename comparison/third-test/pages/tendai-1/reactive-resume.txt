@@ -1,0 +1,34 @@
+Tendai Moyo
+Android Developer · Kotlin, Jetpack Compose, offline ticketing
+Leeds · tendai.moyo@example.com · +44 7000 000 024 · github.com/tendaimoyo-example
+PROFILE
+Android developer since 2018, now using Kotlin and Jetpack Compose in production on a bus
+ticketing and times app with about 620,000 monthly users. Owned the offline-capable ticket screen
+and added TalkBack support to it. Wrote the team’s Compose guide and planned and reviewed an
+intern’s work.
+EXPERIENCE
+Android Developer, Harrow Transit June 2020 – present
+App for bus tickets and times, written in Kotlin. Over two years the team raised crash-free users from
+98.9% to 99.7%.
+Owned the ticket screen, which works for 7 days without signal.
+Added TalkBack support to the ticket screen after a blind passenger’s complaint, and tested it with
+him.
+Changed how the live bus map updates to fix a battery-use problem; the complaints stopped.
+Moved parts of the app to Jetpack Compose over about four years; wrote our Compose guide and
+ran three sessions on it.
+Split the growing app into modules (now 22) with a colleague.
+Planned and reviewed all of a summer intern’s work on the favourites feature.
+Built the phone side of ticket signing, working with the backend developers who built the signing.
+Wrote automated unit tests for tickets and fares.
+Handle every other Play Store release.
+Junior Android Developer, Quillpad 2018 – May 2020
+Added search to a note-taking app.
+Fixed bugs in the app.
+SKILLS
+Languages: Kotlin, Java
+Android: Jetpack Compose, Coroutines, Room, Hilt, Firebase, TalkBack (accessibility)
+Automated testing and build: JUnit, Espresso (some experience), Gradle
+EDUCATION
+BSc Software Engineering, a Leeds university University 2018
+LANGUAGES
+English, Shona

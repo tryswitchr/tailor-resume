@@ -1,0 +1,10 @@
+- Size: 420 schools, about 300,000 students. 9 engineers.
+- Fees: around 80 crore rupees a year is collected through it. I built the part-payment and late-fee rules.
+- Receipts: 45,000 on the busiest day; I put them in a queue after WhatsApp blocked us once.
+- Report cards: a school of 2,000 took 50 minutes, now 3. Batches and one less query per student.
+- Chatbot: 38 schools use it, about 6,000 questions a month. I split documents into parts, search them by meaning with pgvector and give the best ones to the model. 200 test questions, right answers went from 64% to 87%. A senior engineer checked the design.
+- It says "I don't know" and passes to the office when unsure, about 1 in 8.
+- jQuery: 17 of 30 screens moved.
+- I trained no models. No Kubernetes. No LangChain.
+- Demos: about once a month, 3 schools signed after ones I did, sales did the rest.
+- Interns: interviewed about 25, two were hired and I look after one now.

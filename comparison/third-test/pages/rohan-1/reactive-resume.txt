@@ -1,0 +1,31 @@
+Rohan Mehta
+Software Engineer · RAG chatbot in production · pgvector search and answer evaluation
+Pune | rohan.mehta@example.com | +91 90000 00026 | github.com/rohanmehta-example
+SUMMARY
+Software engineer with 4+ years of full-time experience in school software. Built a retrieval-augmented
+generation (RAG) chatbot that is live in 38 schools, with vector search and evaluation on a test set.
+EXPERIENCE
+Software Engineer, Anvaya Labs July 2022 – Present
+Built a RAG chatbot for parents, live in 38 schools with about 6,000 questions a month, that answers
+from the school’s own documents using an OpenAI model; design reviewed by a senior engineer.
+Split documents into parts and used pgvector (PostgreSQL) vector search to pass the best matches
+to the model.
+Correct answers on a 200-question test set went from 64% to 87%; when unsure (about 1 in 8
+times), the chatbot says “I don’t know” and passes to the school office.
+Cut report card generation for a 2,000-student school from 50 minutes to 3 by batching and
+removing one database query per student.
+Develop full-stack Node.js and React features, mainly in the fees module, including PDF fee
+receipts sent to parents on WhatsApp.
+Write queries for custom reports requested by schools, and demo new features to school principals.
+Migrated several legacy jQuery screens to React; serve on the intern hiring panel.
+Software Engineering Intern, Anvaya Labs January – June 2022
+SKILLS
+AI: Retrieval-augmented generation (RAG), vector search (pgvector), LLM evaluation, OpenAI models
+Languages: JavaScript, TypeScript, Python (basic)
+Frameworks: Node.js, Express, React
+Data: PostgreSQL, MongoDB, Redis
+Infrastructure: Docker, AWS (basics)
+EDUCATION
+B.Tech, Information Technology, Pune 2022
+LANGUAGES
+English, Hindi, Marathi

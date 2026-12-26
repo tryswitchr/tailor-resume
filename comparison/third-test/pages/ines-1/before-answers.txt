@@ -1,0 +1,31 @@
+Ines Carvalho
+Security Engineer · Code review, secrets and incident response
+Porto · ines.carvalho@example.com · +351 900 000 025 · github.com/inescarvalho-example
+PROFILE
+Security engineer with nearly five years in security as the first security person at a hotel booking
+software company. Review code before major releases, cleaned secrets out of the codebase, take
+the call when something looks wrong, and fix yearly penetration test findings with developers. Python
+and AWS.
+EXPERIENCE
+Security Engineer Feb 2022 – present
+Marola · hotel booking software
+Code review: look over code before major releases.
+Secrets: cleaned up secrets that were all over the code; it has stayed clean since.
+Penetration testing: work with developers to fix the findings of the yearly external test.
+Incidents: first call when something suspicious happens.
+Identity: moved everyone to a single login with security keys.
+First security person at the company; the team is me and a part-time consultant.
+Assurance: answer customer security questionnaires, and helped with a security certification led
+by the consultant.
+Systems Administrator 2017 – Jan 2022
+Porto municipal library
+Administered Windows servers and backups across 40 branches.
+Provided technical support to staff.
+SKILLS
+Application security: code review, Semgrep, Burp Suite
+Cloud and scripting: AWS, Python, Terraform (basic)
+Also: Okta, Linux, Wireshark
+EDUCATION
+Degree in Informatics, Porto 2016
+LANGUAGES
+Portuguese · English (C1) · Spanish

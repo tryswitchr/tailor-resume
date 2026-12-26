@@ -1,0 +1,32 @@
+Rohan Mehta
+Software Engineer | React, Node.js, PostgreSQL | School fee payments
+Pune | rohan.mehta@example.com | +91 90000 00026 | github.com/rohanmehta-example
+SUMMARY
+Full-stack software engineer working with React and Node.js, mainly on school fees, in a product
+used by 420 schools with about 300,000 students. Built part-payment and late-fee rules, queued
+WhatsApp receipt delivery, and cut one school’s report card run from 50 minutes to 3.
+EXPERIENCE
+Software Engineer, Anvaya Labs July 2022 – Present
+Built part-payment and late-fee rules in a product that collects around ₹80 crore a year in school
+fees.
+Put PDF fee receipts, sent to parents on WhatsApp (up to 45,000 on the busiest day), into a queue
+after WhatsApp blocked sending.
+Cut report card generation for a 2,000-student school from 50 minutes to 3 by processing in
+batches and removing one query per student.
+Develop full-stack features in React and Node.js; migrated several legacy jQuery screens to React.
+Write PostgreSQL queries for the custom reports schools ask for; demo new features to school
+principals.
+Built a parent chatbot using an OpenAI model that answers from each school’s own documents,
+splitting and searching them with pgvector.
+Mentor one intern; interviewed about 25 intern candidates on the hiring panel, of whom 2 were
+hired.
+Software Engineering Intern, Anvaya Labs January – June 2022
+SKILLS
+Languages: TypeScript, JavaScript, Python (basic)
+Frameworks: React, Node.js, Express
+Data: PostgreSQL, pgvector, Redis, MongoDB
+Infrastructure: AWS (basics), Docker
+EDUCATION
+B.Tech, Information Technology, Pune 2022
+LANGUAGES
+English, Hindi, Marathi

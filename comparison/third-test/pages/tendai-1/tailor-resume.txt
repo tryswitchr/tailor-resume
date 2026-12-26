@@ -1,0 +1,34 @@
+Tendai Moyo
+Android Developer · Kotlin, Jetpack Compose, offline-first
+Leeds · tendai.moyo@example.com · +44 7000 000 024 · github.com/tendaimoyo-example
+PROFILE
+Android developer with about eight years in Android, the last six and a half on a bus ticketing app with
+about 620,000 monthly users. Kotlin and Jetpack Compose in production, an offline-first ticket screen,
+a 22-module codebase split with a colleague, TalkBack accessibility and unit testing. Have guided a
+summer intern and run Compose sessions.
+EXPERIENCE
+Android Developer, Harrow Transit June 2020 – present
+Kotlin app for bus tickets and times: about 620,000 monthly users and 1.1 million tickets a month.
+Offline-first: owned the ticket screen, which works for 7 days without signal. It now opens in 0.8s
+(was 3.5s), and failed gate scans fell from 2.1% to 0.4%.
+Performance: cut the live bus map’s battery use by about 60% (Android’s own report) by batching
+updates and stopping them when the screen is off; battery complaints stopped.
+Accessibility: added TalkBack support to the ticket screen after a blind passenger complained, and
+tested it with that passenger.
+Modular codebase: split the app into modules with a colleague; now 22 modules, and the full build
+went from 11 minutes to 4.
+Guiding engineers: planned and reviewed all of a summer intern’s favourites feature; wrote our
+Compose guide and ran three sessions for colleagues.
+Jetpack Compose: moved parts of the production app to Compose over about four years.
+Stability: the team raised crash-free users from 98.9% to 99.7% over two years.
+Ticket signing: built the phone side, working with the backend developers who built the signing.
+Testing and releases: wrote unit tests for tickets and fares; handle every other Play Store release.
+Junior Android Developer, Quillpad 2018 – May 2020
+Added search to a note-taking app and fixed bugs.
+SKILLS
+Languages: Kotlin, Java
+Android: Jetpack Compose, Coroutines, Room, Hilt, Firebase, TalkBack (accessibility)
+Testing and build: Unit testing, JUnit, Espresso (some experience), Gradle
+Spoken languages: English, Shona
+EDUCATION
+BSc Software Engineering, a Leeds university University 2018

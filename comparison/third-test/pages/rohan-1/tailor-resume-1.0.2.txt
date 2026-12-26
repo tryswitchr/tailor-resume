@@ -1,0 +1,34 @@
+Rohan Mehta
+Software Engineer · Retrieval-augmented generation and full-stack
+Pune | rohan.mehta@example.com | +91 90000 00026 | github.com/rohanmehta-example
+SUMMARY
+Software engineer with four and a half years building school software. Built vector search (pgvector,
+PostgreSQL) for a retrieval-augmented generation (RAG) chatbot live in 38 schools, with about 6,000
+questions a month. On 200 test questions, right answers rose from 64% to 87%. Cut a 2,000-student
+school’s report card time from 50 minutes to 3.
+EXPERIENCE
+Software Engineer, Anvaya Labs July 2022 – Present
+LLM feature in production: a chatbot for parents, live in 38 schools with about 6,000 questions a month,
+that answers from each school’s own documents.
+Retrieval-augmented generation: split the documents, built vector (meaning-based) search with pgvector
+and passed the best parts to an OpenAI model; a senior engineer checked the design.
+Evaluation: used 200 test questions; right answers rose from 64% to 87%.
+When unsure (about 1 in 8 questions), the chatbot says “I don’t know” and passes the question to the
+school office.
+Cut report card time on result day for a school of 2,000 students from 50 minutes to 3, using batches and
+removing a query per student.
+Develop full-stack features in Node.js and React for school software, mainly in the fees module.
+Work on PDF fee receipts sent to parents on WhatsApp.
+Write the queries for custom reports that schools ask for.
+Moved some old screens from jQuery to React.
+Demo new features to school principals at times, and serve on the hiring panel for interns.
+Software Engineering Intern, Anvaya Labs January – June 2022
+SKILLS
+AI: Retrieval-augmented generation (RAG), vector search, pgvector, OpenAI models, LLM evaluation
+Languages: TypeScript, JavaScript, Python (basic)
+Data: PostgreSQL, MongoDB, Redis
+Frameworks: Node.js, Express, React
+Infrastructure: Docker, AWS (basics)
+Spoken: English, Hindi, Marathi
+EDUCATION
+B.Tech, Information Technology, Pune 2022

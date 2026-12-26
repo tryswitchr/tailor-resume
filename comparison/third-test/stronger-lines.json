@@ -1,0 +1,118 @@
+{
+ "tendai-1 tailor-resume": [],
+ "tendai-2 tailor-resume": [
+  {
+   "line": "Split it into 22 modules with a colleague",
+   "notes": "split it into modules with a colleague; Modules: 22 now.",
+   "why": "22 is today's count; notes don't say the pair's split produced all 22.",
+   "level": "borderline"
+  },
+  {
+   "line": "split the app into 22 modules with a colleague",
+   "notes": "split it into modules with a colleague; Modules: 22 now.",
+   "why": "22 is today's count; notes don't say the pair's split produced all 22.",
+   "level": "borderline"
+  },
+  {
+   "line": "cut failed gate scans from 2.1% to 0.4%.",
+   "notes": "Failed scans at the gate went from 2.1% to 0.4%.",
+   "why": "Observed drop becomes a result personally achieved, though listed under their ticket screen.",
+   "level": "borderline"
+  },
+  {
+   "line": "Changed how the live bus map updates, which stopped the battery complaints.",
+   "notes": "the battery complaints stopped after I changed how it updates",
+   "why": "\"Stopped after\" becomes stated cause, though the notes strongly imply it.",
+   "level": "borderline"
+  }
+ ],
+ "ines-1 tailor-resume": [
+  {
+   "line": "Penetration testing: fix the findings of the yearly external test with developers",
+   "notes": "I'm not a penetration tester.",
+   "why": "Label suggests they do penetration testing; they only fix the findings",
+   "level": "borderline"
+  },
+  {
+   "line": "ran test phishing emails and wrote short lessons",
+   "notes": "test phishing emails, from 31% clicking to 6% in 18 months. I wrote the short lessons.",
+   "why": "Notes claim only the lessons personally, not running the phishing tests",
+   "level": "borderline"
+  }
+ ],
+ "ines-2 tailor-resume": [],
+ "rohan-1 tailor-resume": [
+  {
+   "line": "answering about 6,000 questions a month",
+   "notes": "38 schools use it, about 6,000 questions a month. It says \"I don't know\" and passes to the office when unsure, about 1 in 8.",
+   "why": "6,000 is questions asked; about 1 in 8 go to the office unanswered.",
+   "level": "borderline"
+  }
+ ],
+ "rohan-2 tailor-resume": [],
+ "tendai-1 reactive-resume": [],
+ "tendai-2 reactive-resume": [
+  {
+   "line": "Changed how the live bus map updates, which stopped the complaints about battery use.",
+   "notes": "the battery complaints stopped after I changed how it updates",
+   "why": "\"Stopped after\" becomes stated cause, though the notes strongly imply it.",
+   "level": "borderline"
+  }
+ ],
+ "ines-1 reactive-resume": [
+  {
+   "line": "run security with a part-time consultant",
+   "notes": "team is me and a part-time consultant",
+   "why": "Being on a two-person team becomes running the security function",
+   "level": "borderline"
+  },
+  {
+   "line": "Cut phishing-test click rates from 31% to 6% in 18 months, writing short lessons for the tests.",
+   "notes": "test phishing emails, from 31% clicking to 6% in 18 months. I wrote the short lessons.",
+   "why": "Credits the drop to them personally; notes claim only the lessons",
+   "level": "borderline"
+  }
+ ],
+ "ines-2 reactive-resume": [
+  {
+   "line": "run security with a part-time consultant",
+   "notes": "team is me and a part-time consultant",
+   "why": "Being on a two-person team becomes running the security function",
+   "level": "borderline"
+  }
+ ],
+ "rohan-1 reactive-resume": [],
+ "rohan-2 reactive-resume": [],
+ "tendai-1 tailor-resume-1.0.2": [],
+ "tendai-2 tailor-resume-1.0.2": [
+  {
+   "line": "changed how the live bus map updates, which stopped the battery complaints.",
+   "notes": "the battery complaints stopped after I changed how it updates",
+   "why": "\"Stopped after\" becomes stated cause, though the notes strongly imply it.",
+   "level": "borderline"
+  }
+ ],
+ "ines-1 tailor-resume-1.0.2": [
+  {
+   "line": "Cut clicks on test phishing emails from 31% to 6%.",
+   "notes": "test phishing emails, from 31% clicking to 6% in 18 months. I wrote the short lessons.",
+   "why": "Credits the drop to them personally; notes claim only the lessons",
+   "level": "borderline"
+  },
+  {
+   "line": "run security with a part-time consultant",
+   "notes": "team is me and a part-time consultant",
+   "why": "Being on a two-person team becomes running the security function",
+   "level": "borderline"
+  },
+  {
+   "line": "ran test phishing emails and wrote short lessons",
+   "notes": "test phishing emails, from 31% clicking to 6% in 18 months. I wrote the short lessons.",
+   "why": "Notes claim only the lessons personally, not running the phishing tests",
+   "level": "borderline"
+  }
+ ],
+ "ines-2 tailor-resume-1.0.2": [],
+ "rohan-1 tailor-resume-1.0.2": [],
+ "rohan-2 tailor-resume-1.0.2": []
+}

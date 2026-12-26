@@ -1,0 +1,37 @@
+Ines Carvalho
+Security Engineer · ISO 27001 · Identity and Access · Incident Response
+Porto · ines.carvalho@example.com · +351 900 000 025 · github.com/inescarvalho-example
+PROFILE
+Security engineer and first security hire at a hotel booking software company, in security since
+February 2022. Moved 260 employees to Okta single sign-on with hardware keys, wrote the incident
+plan and contributed evidence and six policies to an ISO 27001 certification effort. Previously a
+systems administrator.
+EXPERIENCE
+Security Engineer Feb 2022 – present
+Marola · hotel booking software
+Joined as the company's first security person; run security with a part-time consultant.
+Identity and access: moved all 260 employees to Okta single sign-on (SSO) with hardware security
+keys in 4 months.
+ISO 27001: collected evidence and wrote 6 policies for the certification effort led by the consultant.
+Wrote the incident plan, which we practise twice a year; handled 5 real incidents, the most serious
+a stolen contractor account, closed in 2 hours.
+Wrote a standard set of answers for customer security questionnaires (about 90 a year), cutting
+each from two days to two hours.
+Awareness training: wrote short lessons for test phishing emails; click rate fell from 31% to 6% in
+18 months.
+Removed secrets spread throughout the codebase, and have kept it clean since.
+Work with developers to fix the findings of the annual external security test.
+Review code before major releases.
+Systems Administrator 2017 – Jan 2022
+Porto municipal library
+Administered Windows servers and backups across 40 branches.
+Provided technical support to staff.
+SKILLS
+Identity and access: Okta, single sign-on (SSO), hardware security keys
+Security management: ISO 27001, incident response planning, security awareness training
+Security tools: Semgrep, Burp Suite, Wireshark
+Platforms and code: AWS, Linux, Python, Terraform (basic)
+EDUCATION
+Degree in Informatics, Porto 2016
+LANGUAGES
+Portuguese · English (C1) · Spanish

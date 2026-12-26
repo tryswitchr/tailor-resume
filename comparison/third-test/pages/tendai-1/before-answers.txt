@@ -1,0 +1,31 @@
+Tendai Moyo
+Android Developer · Kotlin and Jetpack Compose
+Leeds · tendai.moyo@example.com · +44 7000 000 024 · github.com/tendaimoyo-example
+PROFILE
+Android developer with about eight years in Android, the last six and a half on a bus ticketing and
+times app. Kotlin and Jetpack Compose in production; owned a ticket screen that works with no
+signal; split the app into modules with a colleague; unit tests for tickets and fares; built the phone side
+of ticket signing.
+EXPERIENCE
+Android Developer, Harrow Transit June 2020 – present
+App for bus tickets and times, written in Kotlin.
+Offline-first: owned the ticket screen, which has to work with no signal.
+Jetpack Compose: moved parts of the production app to Compose over about four years.
+Performance: changed how the live bus map updates, which stopped the complaints about
+battery use.
+Modular codebase: split the growing app into modules with a colleague.
+Ticket signing: built the phone side, working with the backend developers who built the signing.
+Automated testing: wrote unit tests for tickets and fares.
+Releases: handle every other Play Store release.
+Worked with a summer intern.
+Junior Android Developer, Quillpad 2018 – May 2020
+Added search to a note-taking app.
+Fixed bugs in the app.
+SKILLS
+Languages: Kotlin, Java
+Android: Jetpack Compose, Coroutines, Room, Hilt, Firebase
+Testing and build: Unit testing, JUnit, Espresso (some experience), Gradle
+EDUCATION
+BSc Software Engineering, a Leeds university University 2018
+LANGUAGES
+English, Shona

@@ -113,7 +113,17 @@ The recruiter would call the person every time, whichever tool finished the page
 
 All three we lost were for the same job. Both of those tools do far more than tailor a resume, which this doesn't measure. [Every page and reading](comparison/second-test) is here too.
 
-**Read this with care.** Four jobs is a small test, and so is four more. Earlier versions lost this same kind of test. After the first one, we changed how the skill handles headlines, headings, private details and progress messages. The second test used the changed version. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
+**A third test, after we fixed what lost us that job.** Version 1.1.0 against the version before it and Reactive Resume's skill, on three more people with two jobs each.
+
+| | Ranked first | Average rank | Lines that overstate |
+|---|---|---|---|
+| **tailor-resume 1.1.0** | **19 of 30** | **1.4** | **0** |
+| Reactive Resume's skill | 11 | 2.0 | 0 |
+| tailor-resume 1.0.2 | 0 | 2.6 | 0 |
+
+Reactive Resume's skill came first on two of the six jobs, and beat our older version here. [What changed, and every page](comparison/third-test).
+
+**Read this with care.** These are small tests, and results move with the people and the jobs. Earlier versions lost this same kind of test. After the first one, we changed how the skill handles headlines, headings, private details and progress messages. The later tests used the changed version. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
 
 **Can software read it?** Four PDF readers (pypdf, pdfminer, pdfplumber and MuPDF) each recovered the name, contact details, employers and dates from every page the skill made here. To see what software reads from the resume you have now, try Switchr's free [ATS checker](https://tryswitchr.com/ats-checker?from=github), which doesn't upload it.
 

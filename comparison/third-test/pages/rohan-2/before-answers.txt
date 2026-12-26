@@ -1,0 +1,29 @@
+Rohan Mehta
+Full Stack Software Engineer · React and Node.js
+Pune | rohan.mehta@example.com | +91 90000 00026 | github.com/rohanmehta-example
+SUMMARY
+Software engineer with four and a half years on school software, working full stack in React and
+Node.js, mostly on the fees module. Work includes PDF fee receipts for parents, a fix for slow report
+cards on result day, queries for custom reports that schools ask for, and product demos to school
+principals.
+EXPERIENCE
+Software Engineer, Anvaya Labs July 2022 – Present
+Full-stack development in React and Node.js, mostly on the fees module of software for schools.
+Fee receipts: PDF receipts for parents, sent on WhatsApp.
+Performance: fixed report cards that were very slow to produce on result day.
+Customer requests: write the queries for custom reports that schools ask for.
+Customer-facing: sometimes demo new features to school principals.
+React: moved some older jQuery screens to React.
+AI: a chatbot for parents, using an OpenAI model, that answers from the school’s own documents.
+Hiring: member of the hiring panel for interns.
+Software Engineering Intern, Anvaya Labs January – June 2022
+SKILLS
+Languages: TypeScript, JavaScript, Python (basic)
+Frameworks: React, Node.js, Express
+Data: PostgreSQL, MongoDB, Redis
+Infrastructure: AWS (basics), Docker
+EDUCATION
+B.Tech, Information Technology, Pune 2022
+College project: bus tracker using Arduino.
+LANGUAGES
+English, Hindi, Marathi

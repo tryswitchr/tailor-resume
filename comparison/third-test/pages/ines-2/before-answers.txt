@@ -1,0 +1,30 @@
+Ines Carvalho
+Security Engineer · Access management and compliance support
+Porto · ines.carvalho@example.com · +351 900 000 025 · github.com/inescarvalho-example
+PROFILE
+Security engineer with nearly five years in security, as the first security person at a hotel booking
+software company. Moved the whole company to a single login with security keys, answer customer
+security questionnaires, get the call when something odd happens, and helped with a security
+certification. Portuguese and English (C1).
+EXPERIENCE
+Security Engineer Feb 2022 – present
+Marola · hotel booking software
+First security person at the company; the security team is me and a part-time consultant.
+Identity and access management: moved everyone to a single login secured with security keys.
+Compliance: helped with a security certification led by the consultant.
+Customer security questions: handle a high volume of customer security questionnaires.
+Incidents: the person who gets the call when something odd happens.
+Security awareness: staff are now more careful about what they click.
+Cleaned secrets out of the code, where they were widespread, and it has stayed clean.
+Review code before major releases.
+Fix the findings of the annual external security test with the developers.
+Systems Administrator 2017 – Jan 2022
+Porto municipal library
+Administered Windows servers and backups, and supported staff, across 40 branches.
+SKILLS
+Security and access: Identity and access management (IAM), Okta, Semgrep, Burp Suite, Wireshark
+Platforms and code: AWS, Linux, Windows Server, Python, Terraform (basic)
+EDUCATION
+Degree in Informatics, Porto 2016
+LANGUAGES
+Portuguese · English (C1) · Spanish

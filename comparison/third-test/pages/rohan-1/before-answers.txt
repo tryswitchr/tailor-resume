@@ -1,0 +1,30 @@
+Rohan Mehta
+Software Engineer · LLM chatbot, Node.js and React
+Pune | rohan.mehta@example.com | +91 90000 00026 | github.com/rohanmehta-example
+SUMMARY
+Full-stack software engineer with four and a half years at Anvaya Labs, building software for schools
+with Node.js and React. Work includes a chatbot for parents that uses an OpenAI model to answer
+from the school’s own documents, a fix for slow report cards, and feature demos to school principals.
+EXPERIENCE
+Software Engineer, Anvaya Labs July 2022 – Present
+Retrieval-augmented generation: chatbot for parents, using an OpenAI model, that answers from
+the school’s own documents.
+Full-stack feature development in Node.js and React, mainly in the fees module.
+Customers: demo new features to school principals at times.
+Fixed report cards that were taking very long on result day.
+Write the queries for custom reports that schools ask for.
+Work on PDF fee receipts sent to parents on WhatsApp.
+Moved some legacy jQuery screens to React.
+Serve on the hiring panel for interns.
+Software Engineering Intern, Anvaya Labs January – June 2022
+SKILLS
+AI: OpenAI models, retrieval-augmented generation (RAG)
+Languages: TypeScript, JavaScript, Python (basic)
+Frameworks: Node.js, Express, React
+Data: PostgreSQL, MongoDB, Redis
+Infrastructure: Docker, AWS (basics)
+EDUCATION
+B.Tech, Information Technology, Pune 2022
+College project: bus tracker using Arduino.
+LANGUAGES
+English, Hindi, Marathi

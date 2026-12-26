@@ -1,0 +1,38 @@
+Ines Carvalho
+Security Engineer · ISO 27001, access management and incident planning
+Porto · ines.carvalho@example.com · +351 900 000 025 · github.com/inescarvalho-example
+PROFILE
+Security engineer with nearly five years in security, as the first security person at a hotel booking
+software company. Wrote 6 policies and collected evidence for a consultant-led ISO 27001
+certification, moved all 260 staff to Okta with hardware keys, and wrote the incident plan and the
+phishing lessons. Portuguese and English (C1).
+EXPERIENCE
+Security Engineer Feb 2022 – present
+Marola · hotel booking software
+First security person at the company; the security team is me and a part-time consultant.
+ISO 27001: wrote 6 of the policies and collected evidence; the consultant led the certification.
+Identity and access management: moved all 260 staff to Okta with hardware keys in 4 months; help
+desk password resets fell by about three quarters.
+Customer security questions: wrote a standard set of answers that cut each questionnaire from two
+days to two hours, at about 90 a year.
+Incident plan: wrote the plan the company follows, practised twice a year; get the call when
+something odd happens.
+Security awareness training: wrote short lessons to go with test phishing emails; clicks fell from 31%
+to 6% in 18 months.
+Threat modelling: work with teams at the start of features to map what could go wrong, 14 features
+so far.
+Removed secrets spread throughout the code, which has stayed clean since.
+Review code before major releases; fix findings from the annual external security test with
+developers.
+Systems Administrator 2017 – Jan 2022
+Porto municipal library
+Administered Windows servers and backups, and supported staff, across 40 branches.
+SKILLS
+Governance: ISO 27001, security policies, incident response planning, security awareness training
+Security and access: Identity and access management (IAM), Okta, threat modelling, Semgrep, Burp
+Suite, Wireshark
+Platforms and code: AWS, Linux, Windows Server, Python, Terraform (basic)
+EDUCATION
+Degree in Informatics, Porto 2016
+LANGUAGES
+Portuguese · English (C1) · Spanish

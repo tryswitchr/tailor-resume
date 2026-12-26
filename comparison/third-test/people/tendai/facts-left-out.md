@@ -1,0 +1,10 @@
+- Size: 620,000 people use the app monthly, 1.1 million tickets a month. Rated 4.6.
+- Ticket screen: opens in 0.8 seconds, was 3.5. Works 7 days without signal. Failed scans at the gate went from 2.1% to 0.4%.
+- Map: battery use for it down by about 60% in Android's own report. I batch updates and stop when the screen is off.
+- Modules: 22 now. Full build from 11 minutes to 4.
+- Crash-free users 99.7%, was 98.9% two years ago. Whole team worked on that.
+- Compose: about 70% of screens. I wrote the guide and ran three sessions for the others.
+- Intern built the favourites feature, I planned and reviewed it all.
+- Accessibility: I did TalkBack for the ticket screen after a complaint from a blind passenger; tested with him.
+- I read the backend code for ticket signing but wrote none.
+- No Kotlin Multiplatform, no iOS. Never led a team.

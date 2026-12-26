@@ -1,0 +1,34 @@
+Ines Carvalho
+Security Engineer · Threat modelling, secret scanning and code review
+Porto · ines.carvalho@example.com · +351 900 000 025 · github.com/inescarvalho-example
+PROFILE
+Security engineer with nearly five years at a hotel booking software company with 80 developers,
+joining as its first security person. Threat modelling with teams at the start of features (14 so far),
+code review before major releases and a secret scanning check on every pull request. Cut clicks on
+test phishing emails from 31% to 6%. AWS and Python; Portuguese, English (C1) and Spanish.
+EXPERIENCE
+Security Engineer Feb 2022 – present
+Marola · hotel booking software
+Joined as the company's first security person; run security with a part-time consultant.
+Threat modelling: sit with teams at the start of a feature to draw what could go wrong; 14
+features so far.
+Secrets: found 412 secrets in the code, all since replaced; a scanner check now runs on every
+pull request.
+Code review: check code before major releases.
+Security testing: work with developers to fix the findings of the annual external security test.
+Security awareness: ran test phishing emails and wrote short lessons; clicks fell from 31% to 6%
+in 18 months.
+Identity: moved all 260 staff to a single Okta login with physical hardware keys in 4 months.
+Incidents: first call when something suspicious happens.
+Certification: helped with a security certification effort led by the consultant.
+Customer assurance: handle a high volume of customer security questionnaires.
+Systems Administrator 2017 – Jan 2022
+Porto municipal library
+Administered Windows servers and backups, and supported staff.
+SKILLS
+Security: Threat modelling, secret scanning, Semgrep (static analysis), Burp Suite, Wireshark, Okta
+Cloud, scripting and platforms: AWS, Python, Linux, Terraform (basic)
+EDUCATION
+Degree in Informatics, Porto 2016
+LANGUAGES
+Portuguese · English (C1) · Spanish
