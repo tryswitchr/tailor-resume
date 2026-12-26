@@ -35,18 +35,21 @@ def find_browser():
 
 def run(browser, *options):
     """Run the browser once, out of sight and offline, and return what it printed and any errors."""
-    profile = tempfile.mkdtemp()
-    command = [browser, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}",
-               "--host-resolver-rules=MAP * ~NOTFOUND", "--proxy-server=http://nowhere.invalid", "--proxy-bypass-list=<-loopback>",
-               *options]
+    answer = None
     try:
-        result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60)
-        return result.stdout, result.stderr[-600:]
+        with tempfile.TemporaryDirectory() as profile:
+            command = [browser, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}",
+                       "--host-resolver-rules=MAP * ~NOTFOUND", "--proxy-server=http://nowhere.invalid", "--proxy-bypass-list=<-loopback>",
+                       *options]
+            result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60)
+            answer = result.stdout, result.stderr[-600:]
     except subprocess.TimeoutExpired:
         return "", "It took longer than a minute."
-    finally:
-        # The browser can still be closing files here, which isn't worth failing over.
-        shutil.rmtree(profile, ignore_errors=True)
+    except OSError as error:
+        # The browser can still be writing to its folder as that is cleared, which doesn't matter once it has answered.
+        if answer is None:
+            return "", str(error)
+    return answer
 
 
 def print_pdf(browser, source, target):

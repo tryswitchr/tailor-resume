@@ -119,7 +119,7 @@ One page, unless they asked for more or have over ten years of relevant experien
 
 This is what they read before applying, so keep it under a page and write it about the resume, not about your work: no drafts they never saw, no account of the steps. Send it in full as your last message, starting with part 1, since it's the part they act on. Five parts, in this order:
 
-**1. Files.** Where the copy is, and that the original is unchanged.
+**1. Files.** Where the PDF is, where its editable source is, and that the original is unchanged. Keep that source beside the PDF under the same name, since they'll want to change a word later.
 
 **2. What changed.** Up to four points, each with its reason from the posting.
 
