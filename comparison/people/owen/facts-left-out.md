@@ -1,0 +1,12 @@
+- Shipping: from one release every two weeks to about 6 a day. I pushed for small changes and automatic checks; one engineer built the pipeline.
+- Leaving: 5 of 12 left in 2023. In 2024 and 2025 only 1. I started career plans and fixed pay bands with the CEO.
+- Hired 9 people, 8 still here. I rebuilt the interview: a paired exercise instead of a take-home.
+- Promoted 4, one of them now leads the second team; I coach her every week.
+- Invoices rewrite: 9 months, 7 engineers, 38,000 businesses moved, no lost invoices. I ran it and spoke to the tax office about the rules.
+- Bank feeds: open banking, 11 banks through two partners, 4 million transactions a month. I dealt with the bank partners. Import time went from 40 minutes to 3 with batching, that was my work.
+- Incidents: from 7 serious ones a quarter to 2. I write or edit each review.
+- Cloud: from 52,000 to 34,000 pounds a month.
+- I write a design document or decision note about once a month; 30 in the last years.
+- Code: roughly half a day a week now.
+- Can do two days in London. Prefers managing, would go back for the right place.
+- No theatre or ticketing experience.

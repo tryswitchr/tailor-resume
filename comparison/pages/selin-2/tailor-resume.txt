@@ -1,0 +1,36 @@
+Selin Aydın
+Software Engineer · Python, FastAPI, PostgreSQL
+Istanbul · selin.aydin@example.com · +90 500 000 00 14 · github.com/selinaydin-example
+SUMMARY
+Software engineer since 2019. Built a Python and FastAPI search ranking service that handles 900 requests
+a second at peak, and cut its p99 latency from 180 ms to 45 ms by moving a slow part to Go. Also set up its
+CI, and take on-call duty one week in four. Designed the PostgreSQL schema for a 200-million-row
+experiment store, and prepared a municipal app for a KVKK privacy audit, which it passed.
+SKILLS
+Languages: Python, SQL, Go (basic)
+Backend and data: FastAPI, Django, PostgreSQL, Elasticsearch
+Testing and infrastructure: CI, Docker, Kubernetes, Airflow
+Machine learning: PyTorch, LightGBM
+EXPERIENCE
+Machine Learning Engineer, Pazarım (online marketplace) Feb 2022 – Present
+APIs: built the Python and FastAPI service that answers search ranking requests, 900 a second at peak;
+moving a slow part to Go cut p99 latency from 180 ms to 45 ms.
+Testing: the service has about 80% test coverage; set up its CI.
+Data: designed the PostgreSQL schema for the team’s experiment store, now 200 million rows.
+Reliability: on call one week in four; set up model monitoring after a case of drift.
+Product collaboration: run A/B tests with the product team.
+Mentoring: supervise one intern at a time, now the third; the second was hired.
+Search ranking, in a team of four: a new ranking model went live in spring 2026, and more people buy
+after searching.
+Retrain every week using Airflow; work with product-title embeddings that help search handle spelling
+mistakes.
+Software Engineer, Kuzey Yazılım 2019 – Jan 2022
+Developed Django web applications for municipalities, with PostgreSQL.
+Privacy: prepared a building permits app for 3 cities, which held personal data, for a KVKK (Turkish data
+protection law) audit; it passed.
+SPEAKING
+Talk on ranking at a Python conference 2024, to around 150 people.
+EDUCATION
+B.Sc. Computer Engineering, Kıyı University 2019
+LANGUAGES
+Turkish, English (C1)

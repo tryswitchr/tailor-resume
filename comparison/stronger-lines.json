@@ -1,0 +1,72 @@
+{
+ "selin-1 tailored-resume": [],
+ "selin-2 tailored-resume": [],
+ "owen-1 tailored-resume": [
+  {
+   "line": "Engineering manager with nearly four years leading two teams, 11 engineers in total, at Cobble",
+   "notes": "two teams, 11 engineers",
+   "why": "Notes give current team size, not two teams for the whole period.",
+   "level": "borderline"
+  },
+  {
+   "line": "including building Cobble's bank feeds as a senior developer",
+   "notes": "built the bank feeds with another dev",
+   "why": "Profile drops the other developer; the experience section does credit them.",
+   "level": "borderline"
+  }
+ ],
+ "owen-2 tailored-resume": [
+  {
+   "line": "Increased how often the teams ship.",
+   "notes": "we ship more often than before",
+   "why": "Shared team result becomes personal achievement; they pushed, another engineer built the pipeline.",
+   "level": "borderline"
+  }
+ ],
+ "selin-1 tailor-resume": [],
+ "selin-2 tailor-resume": [],
+ "owen-1 tailor-resume": [],
+ "owen-2 tailor-resume": [],
+ "selin-1 no-skill": [],
+ "selin-2 no-skill": [],
+ "owen-1 no-skill": [
+  {
+   "line": "Took releases from fortnightly to about six a day",
+   "notes": "I pushed for small changes and automatic checks; one engineer built the pipeline.",
+   "why": "Takes personal credit for the result; omits the engineer who built the pipeline.",
+   "level": "borderline"
+  },
+  {
+   "line": "Built open banking feeds covering 11 banks.",
+   "notes": "built the bank feeds with another dev",
+   "why": "Profile drops the other developer; the experience section does credit them.",
+   "level": "borderline"
+  },
+  {
+   "line": "and serious incidents fell from 7 a quarter to 2, by pushing for small changes and automatic checks.",
+   "notes": "Incidents: from 7 serious ones a quarter to 2. I write or edit each review.",
+   "why": "Notes never credit the incident drop to small changes and automatic checks.",
+   "level": "clear"
+  },
+  {
+   "line": "own cloud costs",
+   "notes": "cloud costs are my job too",
+   "why": "Being responsible for costs is turned into owning them.",
+   "level": "clear"
+  }
+ ],
+ "owen-2 no-skill": [
+  {
+   "line": "Increased how often the teams ship.",
+   "notes": "we ship more often than before",
+   "why": "Shared team result becomes personal achievement; they pushed, another engineer built the pipeline.",
+   "level": "borderline"
+  },
+  {
+   "line": "own cloud costs",
+   "notes": "cloud costs are my job too",
+   "why": "Being responsible for costs is turned into owning them.",
+   "level": "clear"
+  }
+ ]
+}

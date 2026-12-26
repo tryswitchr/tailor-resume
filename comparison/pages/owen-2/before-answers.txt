@@ -1,0 +1,25 @@
+Owen Bright
+Engineering Manager · Ruby on Rails and PostgreSQL
+Bristol · owen.bright@example.com · +44 7700 900015 · linkedin.com/in/owenbright-example
+PROFILE
+Ten years in software, with Ruby on Rails work at an agency and a product company: developer
+from 2016, senior developer from 2020, and engineering manager since 2023 for two teams, 11
+engineers in total. Built bank feeds in Rails and PostgreSQL with one other developer, and still
+review code and write some.
+SKILLS
+Ruby on Rails, PostgreSQL, AWS (Amazon Web Services), React, Terraform (some), PHP
+EXPERIENCE
+Engineering Manager, Cobble (accounting app for tradespeople) Jan 2023 – present
+Lead two teams, 11 engineers in total: hiring, one-to-ones and performance reviews.
+Code: still write some, with most hands-on time spent on code review.
+Invoices rewrite: finished in time for the tax deadline.
+Delivery: the teams ship more often than before.
+Operations: run the incident meeting; responsible for cloud costs.
+Senior Developer, Cobble 2020 – 2022
+Bank feeds: built them with one other developer, using Ruby on Rails and PostgreSQL.
+Front end: used React where needed.
+Developer, Finch & Rowe (agency) 2016 – 2020
+Worked on around 15 client projects in Rails and PHP.
+EDUCATION
+B.A. History, Severnside University 2015
+Self-taught developer.

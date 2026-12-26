@@ -1,0 +1,34 @@
+Owen Bright
+Engineering Manager · Open banking · Ruby on Rails
+Bristol · owen.bright@example.com · +44 7700 900015 · linkedin.com/in/owenbright-example
+PROFILE
+Engineering manager with nearly four years managing engineers, now two teams (11 engineers) on
+accounting software. Releases went from one every two weeks to about six a day, and serious incidents
+from 7 a quarter to 2. Hired 9 (8 still here), promoted 4 and coach a new team lead weekly. Ran a nine-
+month rewrite covering 38,000 businesses; open banking experience across 11 banks.
+EXPERIENCE
+Engineering Manager, Cobble Jan 2023 – present
+Teams: lead two teams totalling 11 engineers on an accounting app for tradespeople.
+Hiring: hired 9 engineers (8 still here); rebuilt the interview around a paired exercise instead of a take-
+home.
+Coaching and growth: promoted 4; one now leads the second team and gets weekly coaching from me.
+Retention: leavers fell from 5 of 12 in 2023 to 1 across 2024 and 2025, after starting career plans and
+fixing pay bands with the CEO.
+Delivery: ran the invoices rewrite (7 engineers, 9 months), moving 38,000 businesses with no lost
+invoices, in time for the tax deadline; spoke to the tax office about the rules.
+Shipping speed: from a release every two weeks to about six a day, by pushing for small changes and
+automatic checks; one engineer built the pipeline.
+Incidents: serious incidents down from 7 a quarter to 2; run the incident meeting.
+Cloud costs: responsible for them; down from £52,000 to £34,000 a month.
+Hands-on: mostly code review, and still write some code.
+Senior Developer, Cobble 2020 – 2022
+Open banking: built the bank feeds with one other developer, using Ruby on Rails and PostgreSQL,
+with React where needed.
+Bank partners: dealt with the two partners connecting 11 banks; about 4 million transactions a month.
+Developer, Finch & Rowe (agency) 2016 – 2020
+Worked on around 15 client projects in PHP and Rails.
+SKILLS
+Open banking, Ruby on Rails, PostgreSQL, React, PHP, AWS, some Terraform
+EDUCATION
+B.A. History, Severnside University 2015
+Self-taught developer.

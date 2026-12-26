@@ -1,0 +1,30 @@
+Selin Aydın
+Istanbul | selin.aydin@example.com | +90 500 000 00 14 | github.com/selinaydin-example
+SUMMARY
+Machine Learning Engineer working on search ranking for an online marketplace since February 2022. Built the features for
+and trained a ranking model that raised purchases from search by 6.4% in an A/B test, and built the service that answers
+ranking requests (peak 900 requests a second). Previously a software engineer building Django web applications.
+SKILLS
+Search and ranking: search ranking, vector search (Elasticsearch), product-title embeddings, LightGBM, PyTorch
+MLOps and serving: model serving, model monitoring, weekly retraining, Airflow, Docker, Kubernetes
+Languages: Python, Go (compiled; basic)
+Backend and data: FastAPI, PostgreSQL
+EXPERIENCE
+Machine Learning Engineer | Pazarım (online marketplace) | Feb 2022 – Present
+Work on search ranking in a team of four.
+Built the features for a new ranking model and trained it; live since spring 2026.
+In a 5-week A/B test with 1.1 million users, purchases from search went up 6.4% with the new ranking model.
+Built the model serving service that answers ranking requests in Python and FastAPI; it peaks at 900 requests a second.
+Moved a slow part of that service to Go, taking p99 latency from 180 ms to 45 ms.
+Work with product-title embeddings, used with vector search in Elasticsearch, that help with spelling mistakes; searches
+with no results went from 9% to 4%.
+Set up model monitoring after a case of drift: it watches 22 features and pages the team, and has since caught 3 problems,
+all fixed the same day.
+Retrain every week using Airflow; run A/B tests (online experiments) with the product team.
+Read research papers with the team on Fridays.
+Software Engineer | Kuzey Yazılım | 2019 – Jan 2022
+Developed Django web applications for municipalities, with PostgreSQL.
+EDUCATION
+B.Sc. Computer Engineering | Kıyı University | 2019
+LANGUAGES
+Turkish, English (C1)

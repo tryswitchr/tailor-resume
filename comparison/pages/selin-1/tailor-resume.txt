@@ -1,0 +1,33 @@
+Selin Aydın
+Machine Learning Engineer · Search Ranking · Python · Elasticsearch
+Istanbul · selin.aydin@example.com · +90 500 000 00 14 · github.com/selinaydin-example
+SUMMARY
+Machine learning engineer with nearly five years at an online marketplace, working on search ranking.
+Trained a ranking model that raised purchases from search by 6.4% in an A/B test, and designed and
+built the Python and Go service that answers ranking requests (900 a second at peak, p99 45 ms).
+Supervise interns and spoke on ranking at a Python conference 2024.
+EXPERIENCE
+Machine Learning Engineer, Pazarım (online marketplace) Feb 2022 – Present
+Search ranking: in a team of four, built the features and trained the new ranking model, live since
+spring 2026; purchases from search rose 6.4% in a 5-week A/B test with 1.1 million users.
+Low-latency model serving: designed and built the ranking service (Python, FastAPI), serving 900
+requests a second at peak; moving a slow part to Go cut p99 latency from 180 ms to 45 ms.
+Vector search: work with Elasticsearch vector search on product-title embeddings to handle
+spelling mistakes; searches with no results fell from 9% to 4%.
+Experiments: ran 14 A/B tests in a year with the product team; present results to the heads of
+product monthly.
+MLOps and monitoring: retrain every week using Airflow; after a case of drift, set up monitoring of
+22 features that pages the team and has caught 3 problems, all fixed the same day.
+Mentoring and talks: supervise one intern at a time, now on the third (the second was hired);
+spoke about ranking at a Python conference 2024 to about 150 people.
+Software Engineer, Kuzey Yazılım 2019 – Jan 2022
+Developed Django web applications for municipalities, with PostgreSQL.
+SKILLS
+Search and ML: search ranking, vector search, embeddings, Elasticsearch, PyTorch, LightGBM
+MLOps: Airflow, Docker, Kubernetes
+Languages: Python, Go (basic)
+Backend and data: FastAPI, Django, PostgreSQL
+EDUCATION
+B.Sc. Computer Engineering, Kıyı University 2019
+LANGUAGES
+Turkish, English (C1)

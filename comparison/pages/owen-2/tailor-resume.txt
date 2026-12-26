@@ -1,0 +1,34 @@
+Owen Bright
+Engineering Manager · Ruby on Rails and PostgreSQL
+Bristol · owen.bright@example.com · +44 7700 900015 · linkedin.com/in/owenbright-example
+PROFILE
+Ten years in software, with Ruby on Rails work at an agency and a product company; engineering
+manager since 2023. Performance: cut bank feed import time from 40 minutes to 3 by batching, at
+about 4 million transactions a month. Ran a 9-month invoices rewrite with 7 engineers, moving
+38,000 businesses with no lost invoices. Write a design document or decision note about once a
+month, and coach a team lead weekly.
+SKILLS
+Ruby on Rails, PostgreSQL, AWS (Amazon Web Services), React, Terraform (some), PHP
+EXPERIENCE
+Engineering Manager, Cobble (accounting app for tradespeople) Jan 2023 – present
+Invoices rewrite: ran the 9-month project with 7 engineers, finishing in time for the tax deadline;
+moved 38,000 businesses with no lost invoices and spoke to the tax office about the rules.
+Design documents: write a design document or decision note about once a month, around 30 in
+the last few years.
+Releases: pushed for the move from one every two weeks to about 6 a day; one engineer built
+the pipeline.
+Cloud costs: responsible for them; they went from £52,000 to £34,000 a month.
+Mentoring: coach the lead of my second team, whom I promoted, every week.
+Management: lead two teams, 11 engineers in total, covering hiring, one-to-ones and
+performance reviews; run the incident meeting.
+Code: still write some, with most hands-on time spent on code review.
+Senior Developer, Cobble 2020 – 2022
+Performance: cut bank feed import time from 40 minutes to 3 with batching, at about 4 million
+transactions a month.
+Bank feeds: built them with one other developer, using Ruby on Rails and PostgreSQL.
+Front end: used React where needed.
+Developer, Finch & Rowe (agency) 2016 – 2020
+Worked on around 15 client projects in Rails and PHP.
+EDUCATION
+B.A. History, Severnside University 2015
+Self-taught developer.

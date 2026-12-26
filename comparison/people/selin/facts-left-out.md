@@ -1,0 +1,12 @@
+- The new ranking: purchases from search up 6.4% in the A/B test, 5 weeks, 1.1 million users in it. I built the features and trained it; a colleague did the labels.
+- Service: 900 requests a second at peak. After Go, p99 went from 180 ms to 45. I designed it.
+- The monitoring watches 22 features and pages us; caught 3 problems since, all fixed the same day.
+- I ran 14 A/B tests last year and present results to the heads of product every month.
+- Spelling: searches with no results went from 9% to 4%, using vector search in Elasticsearch.
+- I supervise one intern at a time, third one now. The second was hired.
+- Gave a talk at a Python conference 2024 about ranking, around 150 people.
+- On call one week in four.
+- Tests: about 80% coverage on the service, I set up the CI.
+- PostgreSQL: designed the schema for the experiment store, 200 million rows.
+- Kuzey: one app handled building permits for 3 cities; it had personal data and we passed a privacy audit (KVKK). I was the one who prepared it.
+- No health work. Not managed anyone besides interns.
