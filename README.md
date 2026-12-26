@@ -2,6 +2,8 @@
 
 An agent skill that tailors your resume to a job, asks for the things you forgot to mention, and checks every line against what you really did.
 
+**Tried and tested with over 1,700 Claude sessions.**
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-1b3fa0)](LICENSE)
 
 ![A sheet of resume paper on a navy desk, one line lit yellow under a magnifying glass, beside five blank cards. The words say: Tailored to the job. True to you.](assets/cover.png)
@@ -56,9 +58,7 @@ Starting from nothing? Write a page of plain notes about your work and ask for a
 
 ## Does it help?
 
-It was built through more than 1,700 Claude sessions: 480 that made resumes, and the rest answering its questions or judging the results blind. Versions that lost were changed or dropped.
-
-For the last comparison, we tested it against Claude with no skill and against [tailored-resume](https://github.com/emrekgn/tailored-resume-skill), the closest skill we found and a good one. Two made-up people that no tool had seen applied for two jobs each. Every tool tailored the same resume, the person answered its first five questions, and the tool finished the page. Then a recruiter saw the posting and the unlabelled pages, in shuffled order, three times per job.
+For the last comparison, we ran it against Claude with no skill and against [tailored-resume](https://github.com/emrekgn/tailored-resume-skill), the closest skill we found and a good one. Two made-up people that no tool had seen applied for two jobs each. Every tool tailored the same resume, the person answered its first five questions, and the tool finished the page. Then a recruiter saw the posting and the unlabelled pages, in shuffled order, three times per job.
 
 | | Ranked first | Would call | Lines that overstate |
 |---|---|---|---|
