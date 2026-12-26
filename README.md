@@ -6,15 +6,13 @@ An agent skill that tailors your resume to a job posting, asks for the things yo
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-1b3fa0)](LICENSE)
 
+![An old resume lies on a blue copier, with the skill's questions and the person's answers in the tray. The lid closes, a light scans it, and a new page comes out with her answers in yellow: 900 requests a second, 180 to 45 ms, purchases up 6.4%, 3 problems caught.](assets/copier.gif)
+
 ```bash
 npx skills add tryswitchr/tailor-resume
 ```
 
 Works in Claude Code and Codex, where we tested it. Other agents that read `SKILL.md`, such as Gemini CLI, Cursor and GitHub Copilot, should work the same way. It needs Python 3 and Chrome, Edge, Brave or Chromium to make the PDF. [Other ways to install](#install)
-
-![A finished one-page resume beside one exchange. The old resume said "Built the service that answers ranking requests". The skill asked how many requests it handles and what the latency was before and after. She answered 900 a second at peak and 180 ms to 45 ms, and the new page says so. Its verdict went from "worth applying, but a stretch" to "a strong match".](assets/example.png)
-
-<sub>Lines from a real run, with a made-up person. [Read the whole run](examples): her notes, the posting, both resumes and both reports.</sub>
 
 ## Try it
 
@@ -45,6 +43,10 @@ Starting from nothing? Write a page of plain notes about your work and ask for a
 **It answers the posting, item by item.** Each thing the employer asks for that you truly have gets a visible place, in their words, with your number beside it.
 
 ## What you get
+
+![A finished one-page resume beside one exchange. The old resume said "Built the service that answers ranking requests". The skill asked how many requests it handles and what the latency was before and after. She answered 900 a second at peak and 180 ms to 45 ms, and the new page says so. Its verdict went from "worth applying, but a stretch" to "a strong match".](assets/example.png)
+
+<sub>Lines from a real run, with a made-up person. [Read the whole run](examples): her notes, the posting, both resumes and both reports.</sub>
 
 - **A one-page PDF and its editable source.** Your original stays as it was. The text and spacing are set to the largest size that fits.
 - **Lines to check.** What the page says, what you said, and what it did about the difference.
