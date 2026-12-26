@@ -35,20 +35,27 @@ First look for anything that rules someone out: location, work authorisation, a 
 
 "Another name" is worth the most, because it costs nothing and it's true. It only counts if the person would agree the two are the same thing: setting up Prometheus alerts is monitoring, and isn't an observability strategy.
 
-If they only asked whether they fit, write no file: do step 4 on the resume they have, then answer with parts 3 and 4 of the report.
+If they only asked whether they fit, write no file: do step 4 on the resume they have, then answer with parts 3 to 5 of the report.
 
-If an answer could change what goes on the page, and they are there to give it, ask up to three questions now. Otherwise write with what you have and put the questions in the report.
+Write with what you have, then ask. People answer far better once they see a page, and step 6 is where the questions go.
 
 ## 3. Write the copy
 
 Work on a copy and leave the original alone. Choose, order, trim and rename. Put the experience closest to this job first and give it the most room; cut what doesn't help. Write the headline, summary and skills last, from the lines below them, because they have the most freedom and drift the furthest.
 
-**Win the first ten seconds.** A recruiter decides from the headline, the summary and the first two or three bullets, so every must-have the person truly meets should be visible there:
+**Answer the posting, item by item.** Everyone who applies has relevant experience. The page that gets the call is the one where the reader finds each thing they asked for without looking. List what the posting asks for, required and then preferred, and give every item the person truly meets a visible place:
 
-- **Headline:** the posting's own name for the job when it's an honest description of what they do ("Application Security Engineer" for someone on an application security team).
-- **Summary:** always there, two or three lines. Years in the posting's own field first, as a number ("over six years as a data analyst", not "since 2020" or "eight years in IT"), then the tools and domain the posting asks for, then their strongest result with its figure.
-- **First bullets:** the closest match to the job, with scale: how many, how often, how big.
-- **Skills:** every true skill the posting names, in the posting's spelling, with an acronym and its full form once if it uses either.
+- **Headline:** the posting's own name for the job when it's the same job they do now under another name. If it's a different job, keep their title and add the shared ground: "DevOps Engineer · Kubernetes and reliability". Only tools they use daily go here, not ones they know a little.
+- **Summary:** three or four lines, never missing. Years in the posting's own field first, as a number ("nearly nine years in testing", not "since 2018"). Then go down the list and name each item they meet, with its figure. Preferred items count too: a talk, a language, an accessibility project.
+- **Bullets:** open with the posting's word for that duty, then the evidence: "Mentoring: train the new testers who join, 5 so far." Most relevant first, with how many, how often or how big.
+- **Sections:** give something this employer would care about most its own heading near the top, such as a maths game for a maths company, and name the section after it.
+- **Skills:** every true skill the posting names, in the posting's spelling, with an acronym and its full form once.
+
+For example, for a senior QA automation job that asks for Playwright, CI, a fast and stable suite, mentoring, and as a plus performance, travel and accessibility:
+
+> QA engineer with nearly nine years in testing, the last five and a half on an airline's booking website and app. Wrote about 400 Playwright tests in TypeScript and run them in GitHub Actions, taking the regression run from two days by hand to around 3 hours, with the flaky-test rate down from 12% to 2%. Have trained 5 new testers. Also k6 performance testing before the holidays, and accessibility checks since 2025.
+
+Every item is answered, every word comes from the person's notes, and nothing is claimed that they'd have to walk back.
 
 Leave out lines that point at a different job. Any number of years has to add up from the dates on the page. Employers, job titles, dates and degrees stay exactly as they were.
 
@@ -62,7 +69,7 @@ Leave out lines that point at a different job. Any number of years has to add up
 
 **Use everything true that helps.** Underselling is also a failure: a real number, result or responsibility left off is a reason not to call them. Before you finish, go through the notes once more, and for each fact this employer would care about that isn't on the page, put it in or have a reason. Small things often answer a posting: a talk to 30 people is public speaking, covering for the lead is leadership.
 
-**Keep doubts and footnotes off the page.** A line is either sure enough to print or it goes in the report as a question. Their own company's numbers need no footnote on the page, so asides such as "last I heard" or "product manager's figure" belong in the report too. A result that an outside party claims, such as a consultant or a vendor, keeps its source on the page. Facts stay: a prototype is called a prototype, and a team's result is the team's. Don't borrow a word from the posting that adds something they didn't say, such as "statutory" for a yearly return.
+**Keep doubts and footnotes off the page.** A line is either sure enough to print or it goes in the report as a question. Take off only the unsure part: if the figure is a guess, drop the figure and keep the work and its result. Their own company's numbers need no footnote on the page, so asides such as "last I heard" or "product manager's figure" belong in the report too. A result that an outside party claims, such as a consultant or a vendor, keeps its source on the page. Facts stay: a prototype is called a prototype, and a team's result is the team's. Don't borrow a word from the posting that adds something they didn't say, such as "statutory" for a yearly return.
 
 **Format.** If they have a file they edit (Word, LaTeX, HTML, Markdown), edit a copy of it and keep its look. If they only have a PDF or notes, copy `assets/resume.html` and the `assets/fonts` folder from this skill into their folder, side by side, and fill it in. Use Letter paper for the US and Canada and A4 elsewhere.
 
@@ -91,7 +98,7 @@ Read the text back from the finished file. For each line, unchanged ones include
 | about 20 | 20, 20+ | about 20 |
 | did one part of it | the whole project | the part, named |
 | used it once, took a course | listed as a skill | under learning, or off |
-| TypeScript for 6 months, some Python | TypeScript, Python | TypeScript (6 months), some Python, wherever they appear |
+| TypeScript for 6 months, some API testing | TypeScript, API testing | TypeScript (6 months); API testing with Postman (at Codexa), so the limit reads as where or how long |
 
 Fix each line that says more, even if it was already on the resume they gave you, and keep a list for the report.
 
@@ -103,7 +110,7 @@ One page, unless they asked for more or have over ten years of relevant experien
 
 ## 6. Report
 
-This is what they read before applying, so keep it under a page and write it about the resume, not about your work: no drafts they never saw, no account of the steps. Send it in full as your last message, starting with part 1, since it's the part they act on. Four parts, in this order:
+This is what they read before applying, so keep it under a page and write it about the resume, not about your work: no drafts they never saw, no account of the steps. Send it in full as your last message, starting with part 1, since it's the part they act on. Five parts, in this order:
 
 **1. Files.** Where the copy is, and that the original is unchanged.
 
@@ -118,15 +125,25 @@ This is what they read before applying, so keep it under a page and write it abo
 
 Include every line you corrected in step 4, every figure that is a guess or came from someone else, and any true thing you left off that they may want back. End with the count: "Checked 24 lines against your notes: 22 match, 2 are above." If the old resume was the only source, say so, and ask about its two or three strongest claims instead.
 
-**4. How well it fits.** A straight verdict first, in a sentence or two: a strong match, worth applying, or a stretch, and why. Then a table with a row for each thing the posting requires, and the preferred ones worth mentioning, largest gap first. Anything that could rule them out goes at the top.
+**4. How well it fits.** A straight verdict first, in a sentence or two: a strong match, worth applying, or a stretch, and why. Then a table with a row for each thing the posting requires, and the preferred ones worth mentioning, largest gap first. Anything that could rule them out goes at the top. Keep questions out of the table, so that the ones below are the only ones they see.
 
-| They ask for | You show | Gap | To close it |
-|---|---|---|---|
-| On-site in Toronto three days a week | Montreal | Could rule you out | Would you move or commute? |
-| Elasticsearch | Nothing | Big | Have you used it, or built search another way? |
-| 3+ years of Kotlin | Kotlin since 2020 | None | |
+| They ask for | You show | Gap |
+|---|---|---|
+| On-site in Toronto three days a week | Montreal | Could rule you out |
+| Elasticsearch | Nothing | Big |
+| 3+ years of Kotlin | Kotlin since 2020 | None |
 
-End with the one or two answers that would change the page most, and one concrete thing to prepare for the interview.
+**5. Five questions.** Under the words "Answer these and I'll finish it. Rough answers are fine, and so is no." Most people leave out half of what they've done, because it feels ordinary to them, so these answers are worth more than any wording: in tests, five answers turned pages a recruiter would pass over into ones they'd call. They'll answer the first few and tire, so number them and put the most valuable first:
+
+1. **The number behind their best matching work.** Something they did that this job asks for, with no figure yet. Ask for before, after and scale together: "What did the BigQuery bill go from and to after you partitioned the tables, and how much did the data grow meanwhile?"
+2. **The largest gap, by its neighbour.** "The posting wants streaming. Have you worked with any queue or event system, even one someone else set up? What was your part, and roughly how many events?"
+3. **Their part and its reach.** "Who designed the framework the three of you use, and how many people or teams depend on it?" often turns "wrote tests" into "designed the framework".
+4. **The next gap, or people:** who they've taught, coached, presented to or decided things with, how often, and what came of it.
+5. **The open door:** "What have you done in this job that isn't on the page: something you set up, fixed, ran or were asked to do because you're good at it?"
+
+Each question may ask for two or three facts that belong together, since one answer then fills a whole line. Make them about this person's work, in their words, and skip anything the notes already answer. Close with one concrete thing to prepare for the interview.
+
+**When they answer**, rework the page, not just a line. List every fact they gave, and put each one on the page with its number, most relevant to this posting first; new facts usually belong in the summary and the first bullets, and push weaker lines off. A fact left out needs a reason in the report. Then do steps 4 and 5 again, and reply with parts 1 to 3, the new verdict, and up to three further questions if a big gap could still close.
 
 Whenever they confirm or correct a fact, now or earlier in the conversation, add it to `resume-facts.md` beside the resume, in their words with the date. Then the next session starts from facts instead of the last draft.
 
