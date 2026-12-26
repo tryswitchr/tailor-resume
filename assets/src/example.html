@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>One question, one answer, one line</title>
+<style>
+@font-face{font-family:Plex;font-weight:400;src:url(../../skills/tailor-resume/assets/fonts/IBMPlexSans-Regular.woff2)}
+@font-face{font-family:Plex;font-weight:600;src:url(../../skills/tailor-resume/assets/fonts/IBMPlexSans-SemiBold.woff2)}
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:1000px;background:#e9edf6;font:400 26px/1.42 Plex;color:#15171c;padding:56px 64px;display:grid;grid-template-columns:630px 1fr;gap:60px;align-items:center}
+.page{width:630px;height:888px;background:#fff url(example-page.png) top center/100% auto no-repeat;box-shadow:0 30px 60px -34px #101a5c88}
+.head{font-size:41px;line-height:1.17;font-weight:600;letter-spacing:-.015em;margin-bottom:26px;text-wrap:balance}
+.row{display:grid;grid-template-columns:128px 1fr;gap:12px 24px;padding:24px 0;border-top:1.5px solid #bcc6de}
+.row:last-child{border-bottom:1.5px solid #bcc6de}
+.row span{color:#4d535e;font-size:21px;line-height:37px}
+b{font-weight:600}mark{background:#ffe45c;color:inherit;padding:1px 4px;margin:0 -4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+</style>
+<div class="page"></div>
+<div><p class="head">It asks about the work you left out, then puts your answer on the page.</p>
+<div class="row"><span>Old resume</span><div>Built the service that answers ranking requests in Python and FastAPI, then moved a slow part of it to Go.</div>
+<span>It asked</span><div>“How many requests does the ranking service handle…? What was the latency before and after the Go move…?”</div>
+<span>She said</span><div>“900 requests a second at peak, and p99 went from 180 ms to 45 ms”</div>
+<span>New page</span><div><b>Designed and built the ranking service (Python, FastAPI), <mark>serving 900 requests a second at peak</mark>; moving a slow part to Go <mark>cut p99 latency from 180 ms to 45 ms</mark>.</b></div></div>
+<div class="row"><span>First report</span><div>“Worth applying, but a stretch for the Senior title”</div><span>After</span><div><b>“A strong match, and worth applying.”</b></div></div></div>
+</html>

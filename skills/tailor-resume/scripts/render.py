@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Print an HTML resume to PDF with an installed Chrome, Chromium, Edge or Brave, then report its pages and text.
 
-Usage: python3 render.py resume.html resume.pdf [--fit] [--browser PATH]
+Usage: python3 render.py tailored.html tailored.pdf [--fit] [--browser PATH]
 
 --fit    For pages made from assets/resume.html: finds the roomiest text size, spacing and margins that still hold
          everything on one page, and saves that setting (--fit in the page's :root) in the HTML.
@@ -19,28 +19,34 @@ import tempfile
 
 NAMES = ["google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "microsoft-edge", "brave-browser", "chrome", "msedge"]
 MAC = ["Google Chrome", "Chromium", "Microsoft Edge", "Brave Browser"]
-WINDOWS = ["Google/Chrome/Application/chrome.exe", "Microsoft/Edge/Application/msedge.exe"]
+WINDOWS = ["Google/Chrome/Application/chrome.exe", "Microsoft/Edge/Application/msedge.exe",
+           "BraveSoftware/Brave-Browser/Application/brave.exe"]
+ONLINE = re.compile(r"""(?:<link\b[^>]*\bhref|\bsrc)\s*=\s*["']?(?:https?:)?//|url\(\s*["']?(?:https?:)?//|@import\s+["'](?:https?:)?//""", re.I)
 SETTING = re.compile(r"(--fit:\s*)([\d.]+)(\s*;)")
 
 
 def find_browser():
     paths = [shutil.which(name) for name in NAMES]
     paths += [f"/Applications/{app}.app/Contents/MacOS/{app}" for app in MAC]
-    paths += [f"C:/{folder}/{app}" for folder in ("Program Files", "Program Files (x86)") for app in WINDOWS]
+    folders = ["C:/Program Files", "C:/Program Files (x86)", pathlib.Path.home() / "AppData/Local"]
+    paths += [f"{folder}/{app}" for folder in folders for app in WINDOWS]
     return next((path for path in paths if path and pathlib.Path(path).exists()), None)
 
 
 def run(browser, *options):
     """Run the browser once, out of sight and offline, and return what it printed and any errors."""
-    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:
-        command = [browser, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}",
-                   "--host-resolver-rules=MAP * ~NOTFOUND", "--proxy-server=http://nowhere.invalid", "--proxy-bypass-list=<-loopback>",
-                   *options]
-        try:
-            result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60)
-            return result.stdout, result.stderr[-600:]
-        except subprocess.TimeoutExpired:
-            return "", "It took longer than a minute."
+    profile = tempfile.mkdtemp()
+    command = [browser, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}",
+               "--host-resolver-rules=MAP * ~NOTFOUND", "--proxy-server=http://nowhere.invalid", "--proxy-bypass-list=<-loopback>",
+               *options]
+    try:
+        result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60)
+        return result.stdout, result.stderr[-600:]
+    except subprocess.TimeoutExpired:
+        return "", "It took longer than a minute."
+    finally:
+        # The browser can still be closing files here, which isn't worth failing over.
+        shutil.rmtree(profile, ignore_errors=True)
 
 
 def print_pdf(browser, source, target):
@@ -120,13 +126,17 @@ def main():
     source, target = pathlib.Path(options.source).resolve(), pathlib.Path(options.target).resolve()
     # Swapped or repeated names would otherwise replace the resume with a PDF.
     if source.suffix.lower() not in (".html", ".htm") or target.suffix.lower() != ".pdf":
-        sys.exit("Give the HTML file first and the PDF second, for example: render.py resume.html resume.pdf")
+        sys.exit("Give the HTML file first and the PDF second, for example: render.py tailored.html tailored.pdf")
     if not source.exists():
         sys.exit(f"No such file: {source}")
     browser = options.browser or find_browser()
     if not browser:
         sys.exit("No Chrome, Chromium, Edge or Brave found. Give its path with --browser, or open the HTML and print it to PDF.")
-    if "fonts/" in source.read_text(encoding="utf-8", errors="ignore") and not (source.parent / "fonts").is_dir():
+    html = source.read_text(encoding="utf-8", errors="ignore")
+    if ONLINE.search(html):
+        print("Note: this page loads fonts, styles or pictures from the internet, which is blocked here, so the PDF will look "
+              "different. Save those files beside the HTML and link to them there, or print the page from a browser.")
+    if "fonts/" in html and not (source.parent / "fonts").is_dir():
         print("Note: the fonts folder isn't beside the HTML, so another typeface is used.")
     if options.fit:
         value, count = fit(browser, source, target)
@@ -135,7 +145,8 @@ def main():
         count = print_pdf(browser, source, target)
     print(f"{target}\nPages: {count}" + ("" if count == 1 else "  <- more than one page"))
     if shutil.which("pdftotext"):
-        text = subprocess.run(["pdftotext", "-layout", str(target), "-"], capture_output=True, text=True).stdout
+        text = subprocess.run(["pdftotext", "-layout", str(target), "-"], capture_output=True, text=True,
+                              encoding="utf-8", errors="replace").stdout
         print("\nText that software reads from it:\n\n" + text.strip())
     else:
         print("pdftotext isn't installed, so check the wording in the HTML and open the PDF to look at the page.")

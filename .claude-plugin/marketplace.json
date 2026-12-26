@@ -1,11 +1,17 @@
 {
   "name": "tailor-resume",
-  "owner": { "name": "Aashish Gupta", "url": "https://github.com/aashish-g03" },
+  "owner": {
+    "name": "Aashish Gupta",
+    "url": "https://github.com/aashish-g03"
+  },
+  "metadata": {
+    "description": "One skill, tailor-resume: tailors a resume to a job posting and checks every line against your own notes."
+  },
   "plugins": [
     {
       "name": "tailor-resume",
       "source": "./",
-      "description": "Make and tailor one-page resumes that say no more than you did."
+      "description": "Tailor a resume to a job posting without overstating anything: a one-page PDF, a gap report and five questions about what you left out."
     }
   ]
 }
