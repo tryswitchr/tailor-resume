@@ -4,7 +4,7 @@ An agent skill that tailors your resume to a job posting, asks for the things yo
 
 **Tried and tested with over 1,700 Claude sessions.**
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-1b3fa0)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-1b3fa0)](LICENSE) [![Security: A on Skills Directory](https://www.skillsdirectory.com/api/skills/tryswitchr-tailor-resume/badge)](https://www.skillsdirectory.com/skills/tryswitchr-tailor-resume)
 
 ![An old resume lies on a blue copier, with the skill's questions and the person's answers in the tray. The lid closes, a light scans it, and a new page comes out with her answers in yellow: 900 requests a second, 180 to 45 ms, purchases up 6.4%, 3 problems caught.](assets/copier.gif)
 
