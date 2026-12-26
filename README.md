@@ -1,12 +1,21 @@
+<div align="center">
+
+<img src="assets/icon.svg" alt="Switchr logo" width="88">
+
 # tailor-resume
 
-An agent skill that tailors your resume to a job posting, asks for the things you forgot to mention, and checks every line against what you really did.
+**Tailored to the job. True to you.**
+
+Your AI agent tailors your resume to a job posting, asks about the work you left out,<br>
+and checks every line against what you really did.
 
 **Tried and tested with over 1,700 Claude sessions.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-1b3fa0)](LICENSE) [![Security: A on Skills Directory](https://www.skillsdirectory.com/api/skills/tryswitchr-tailor-resume/badge)](https://www.skillsdirectory.com/skills/tryswitchr-tailor-resume)
 
-![An old resume lies on a blue copier, with the skill's questions and the person's answers in the tray. The lid closes, a light scans it, and a new page comes out with her answers in yellow: 900 requests a second, 180 to 45 ms, purchases up 6.4%, 3 problems caught.](assets/how-it-works.gif)
+<img src="assets/how-it-works.gif" alt="An old resume lies on a blue copier, with the skill's questions and the person's answers in the tray. The lid closes, a light scans it, and a new page comes out with her answers in yellow: 900 requests a second, 180 to 45 ms, purchases up 6.4%, 3 problems caught." width="840">
+
+</div>
 
 ```bash
 npx skills add tryswitchr/tailor-resume
@@ -26,6 +35,34 @@ These work too: "Make my resume one page", "Do I fit this job?", "Review my CV" 
 
 Starting from nothing? Write a page of plain notes about your work and ask for a resume from them.
 
+## See it work
+
+The people are made up. The words are from real runs, shortened.
+
+### An engineer who left out her best numbers
+
+> Tailor my resume to this job and tell me what I'm missing.
+
+![A finished one-page resume beside its report. The verdict is a strong match, worth applying. Three gaps are listed with their size, the largest being that the job is remote in Europe and she is in Istanbul. Below is the next question to answer.](assets/page-and-report.png)
+
+The first report said "a stretch for the Senior title". She answered five questions, and it became "a strong match". [Read the whole run](examples)
+
+### Someone with only rough notes
+
+> Make me a one-page resume from notes.md.
+
+![Rough notes beside the finished one-page resume. The notes say payouts used to fail a lot and support tickets went from about 40 a week to under 10; the resume says so in one clean line. The notes say the CTO decided on RabbitMQ, and the resume says he helped choose it.](assets/from-notes.png)
+
+His notes say the CTO chose RabbitMQ, so the page says he *helped* choose it.
+
+### Someone who only wants to know if they fit
+
+> Do I fit this job?
+
+![A verdict, "It's a stretch as things stand", above a table of gaps. The job needs a commute to Toronto three days a week and she is in Montreal, which could rule her out. Accessibility and automated UI testing are big gaps. Years of Android experience are likely no gap.](assets/do-i-fit.png)
+
+A straight answer, with the thing that could rule her out first, and no resume she didn't ask for.
+
 ## Why it works
 
 **It checks every line against your own words.** AI rarely invents a job. It upgrades a word. Your notes say "responsible for backups", a draft says "own backups", and every later copy inherits it until an interviewer asks. This skill rechecks the whole page, including lines nobody touched that day, and shows you each one it changed.
@@ -44,23 +81,11 @@ Starting from nothing? Write a page of plain notes about your work and ask for a
 
 ## What you get
 
-![A finished one-page resume beside its report. The verdict is a strong match, worth applying. Three gaps are listed with their size, the largest being that the job is remote in Europe and she is in Istanbul. Below is the next question to answer.](assets/page-and-report.png)
-
-<sub>Lines from a real run, with a made-up person. [Read the whole run](examples): her notes, the posting, both resumes and both reports.</sub>
-
 - **A one-page PDF and its editable source.** Your original stays as it was. The text and spacing are set to the largest size that fits.
 - **Lines to check.** What the page says, what you said, and what it did about the difference.
 - **A straight answer on fit.** Strong match, worth applying, or a stretch, and why.
 - **Every gap, sized.** What the posting asks for, what you show, and how big the gap is.
 - **Five questions.** Answer them and it reworks the page.
-
-| They ask for | You show | Gap |
-|---|---|---|
-| 5+ years in security | Just under 4 | Could rule you out |
-| AWS cloud security | Azure basics | Big |
-| Threat modelling | Design review | Possibly just wording |
-
-<sub>From a real run, shortened.</sub>
 
 ## Does it help?
 
@@ -73,9 +98,9 @@ We tested it with Claude models playing the recruiters and the applicants, so re
 | tailored-resume | 0 | 9 of 12 | 0 |
 | Before any questions were answered | 0 | 2 of 12 | |
 
-The recruiter here was Claude Fable. With Claude Opus as the recruiter, ours came first in 8 of 8.
+The recruiter here was Claude Fable. With Claude Opus as the recruiter, ours came first in 8 of 8. You can check all of it: [every page, answer and reading](comparison).
 
-**Read this with care.** Four jobs is a small test. Earlier versions lost this same kind of test. After it, we made small changes to headlines, headings and private details, and checked those separately. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
+**Read this with care.** Four jobs is a small test. Earlier versions lost this same kind of test. After it, we changed how the skill handles headlines, headings, private details and progress messages. We checked those on its own test cases, not with recruiters again. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
 
 **Can software read it?** Four PDF readers (pypdf, pdfminer, pdfplumber and MuPDF) each recovered the name, contact details, employers and dates from every page the skill made here. To see what software reads from the resume you have now, try Switchr's free [ATS checker](https://tryswitchr.com/ats-checker?from=github), which doesn't upload it.
 
@@ -99,6 +124,13 @@ All its instructions are in [SKILL.md](skills/tailor-resume/SKILL.md), about ten
 ```bash
 claude plugin marketplace add tryswitchr/tailor-resume
 claude plugin install tailor-resume@tailor-resume
+```
+
+**Codex**, as a plugin:
+
+```bash
+codex plugin marketplace add tryswitchr/tailor-resume
+codex plugin add tailor-resume@tailor-resume
 ```
 
 **Any agent, for every project:**
