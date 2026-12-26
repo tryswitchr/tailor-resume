@@ -10,4 +10,4 @@ A machine learning engineer applies for a senior search job. She, the marketplac
 6. [The finished resume](6-resume-after.pdf)
 7. [The final report](7-final-report.md)
 
-The run is from our last comparison. The words are as they came out, except that we swapped the names of a real conference and a real university. The skill has had small changes since.
+The run is from our last comparison. The words are as they came out, except that we swapped the names of a real conference and a real university. The skill has had small changes since. The finished resume was exported again on 26 December with the skill's current settings for bullets and joined letters; its words are the same.

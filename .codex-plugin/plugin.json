@@ -1,6 +1,6 @@
 {
   "name": "tailor-resume",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Tailor a resume to a job posting, or make one from notes. You get a one-page PDF, a report of every gap, and five questions about work you left out. It checks every line against your own notes and tells you what it changed.",
   "author": {
     "name": "Aashish Gupta",

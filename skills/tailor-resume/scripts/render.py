@@ -16,6 +16,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import zlib
 
 NAMES = ["google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "microsoft-edge", "brave-browser", "chrome", "msedge"]
 MAC = ["Google Chrome", "Chromium", "Microsoft Edge", "Brave Browser"]
@@ -23,6 +24,31 @@ WINDOWS = ["Google/Chrome/Application/chrome.exe", "Microsoft/Edge/Application/m
            "BraveSoftware/Brave-Browser/Application/brave.exe"]
 ONLINE = re.compile(r"""(?:<link\b[^>]*\bhref|\bsrc)\s*=\s*["']?(?:https?:)?//|url\(\s*["']?(?:https?:)?//|@import\s+["'](?:https?:)?//""", re.I)
 SETTING = re.compile(r"(--fit:\s*)([\d.]+)(\s*;)")
+
+DRAWN = ("Fix this: the bullets are drawn, not written, so they are missing from the text. Add these to the page's styles and run "
+         'this again: li { list-style: none; } li::before { content: "\u2022"; display: inline-block; width: 1em; margin-left: -1em; }')
+JOINS = ('Fix this: letters such as "fi" are joined into one character, which hiring software can misread. Add this to the page\'s '
+         "styles and run this again: * { font-variant-ligatures: none !important; }")
+
+
+def has_joined_letters(pdf):
+    """Whether the PDF's own character tables name a joined letter (U+FB00 to U+FB06). pdftotext hides them by splitting them."""
+    for stream in re.findall(rb"stream\r?\n(.*?)endstream", pdf, re.S):
+        try:
+            table = zlib.decompressobj().decompress(stream)
+        except zlib.error:
+            continue
+        if b"begincmap" in table and re.search(rb"<FB0[0-6]>", table, re.I):
+            return True
+    return False
+
+
+def warn_about_text(html, pdf):
+    """Two things that look right on the page but can reach hiring software wrong."""
+    if has_joined_letters(pdf):
+        print(JOINS)
+    if re.search(r"<li\b", html, re.I) and not re.search(r"\u2022|\\2022|&bull;|&#8226;|&#x2022;", html, re.I):
+        print(DRAWN)
 
 
 def find_browser():
@@ -150,9 +176,10 @@ def main():
     if shutil.which("pdftotext"):
         text = subprocess.run(["pdftotext", "-layout", str(target), "-"], capture_output=True, text=True,
                               encoding="utf-8", errors="replace").stdout
-        print("\nText that software reads from it:\n\n" + text.strip())
+        print("\nText that software reads from it:\n\n" + text.strip() + "\n")
     else:
         print("pdftotext isn't installed, so check the wording in the HTML and open the PDF to look at the page.")
+    warn_about_text(html, target.read_bytes())
 
 
 if __name__ == "__main__":
