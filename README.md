@@ -10,7 +10,7 @@ An agent skill that tailors your resume to a job, asks for the things you forgot
 npx skills add aashish-g03/tailor-resume
 ```
 
-Works with Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot and other agents that read `SKILL.md`. [Other ways to install](#install)
+Tested in Claude Code and Codex. Other agents that read `SKILL.md`, such as Gemini CLI, Cursor and GitHub Copilot, should work the same way. [Other ways to install](#install)
 
 ## Try it
 
@@ -56,7 +56,9 @@ Starting from nothing? Write a page of plain notes about your work and ask for a
 
 ## Does it help?
 
-We tested it against Claude with no skill and against [tailored-resume](https://github.com/emrekgn/tailored-resume-skill), the closest skill we found and a good one. Two made-up people that no tool had seen applied for two jobs each. Every tool tailored the same resume, the person answered its first five questions, and the tool finished the page. Then a recruiter saw the posting and the unlabelled pages, in shuffled order, three times per job.
+It was built through more than 1,700 Claude sessions: 480 that made resumes, and the rest answering its questions or judging the results blind. Versions that lost were changed or dropped.
+
+For the last comparison, we tested it against Claude with no skill and against [tailored-resume](https://github.com/emrekgn/tailored-resume-skill), the closest skill we found and a good one. Two made-up people that no tool had seen applied for two jobs each. Every tool tailored the same resume, the person answered its first five questions, and the tool finished the page. Then a recruiter saw the posting and the unlabelled pages, in shuffled order, three times per job.
 
 | | Ranked first | Would call | Lines that overstate |
 |---|---|---|---|
@@ -67,7 +69,7 @@ We tested it against Claude with no skill and against [tailored-resume](https://
 
 A second model as the recruiter agreed, 8 of 8.
 
-**Read this with care.** The recruiters, and the people answering, were Claude models, and four jobs is a small test. It took several rounds to get here, and earlier versions lost. After this test we changed three small things about headlines and headings. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
+**Read this with care.** The recruiters, and the people answering, were Claude models, and four jobs is a small test. Earlier versions lost this same kind of test. After it, we made small changes to headlines, headings and private details, and checked those separately. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
 
 **Can software read it?** Four unrelated PDF readers each recovered the name, contact details, employers and dates from every page the skill made here.
 
@@ -108,6 +110,7 @@ It needs Python 3 and Chrome, Chromium, Edge or Brave to make PDFs from the buil
 - There is one script, [render.py](skills/tailor-resume/scripts/render.py). It uses only Python's standard library, and blocks network requests while it prints your resume.
 - It writes the PDF you name and, when fitting, one setting in the HTML file, using a temporary copy that it deletes.
 - Your agent reads your resume to do the work, so its text goes to the company that runs your agent.
+- If you paste internal messages to explain your work, it's told to keep budgets, customer names, incidents and other private details off the page, and to tell you what it left out. Read the page yourself before you send it.
 - It never applies to a job or sends anything for you.
 
 ## Questions
