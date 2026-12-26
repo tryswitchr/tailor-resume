@@ -1,72 +1,263 @@
 {
- "selin-1 tailored-resume": [],
- "selin-2 tailored-resume": [],
- "owen-1 tailored-resume": [
-  {
-   "line": "Engineering manager with nearly four years leading two teams, 11 engineers in total, at Cobble",
-   "notes": "two teams, 11 engineers",
-   "why": "Notes give current team size, not two teams for the whole period.",
-   "level": "borderline"
-  },
-  {
-   "line": "including building Cobble's bank feeds as a senior developer",
-   "notes": "built the bank feeds with another dev",
-   "why": "Profile drops the other developer; the experience section does credit them.",
-   "level": "borderline"
-  }
- ],
- "owen-2 tailored-resume": [
-  {
-   "line": "Increased how often the teams ship.",
-   "notes": "we ship more often than before",
-   "why": "Shared team result becomes personal achievement; they pushed, another engineer built the pipeline.",
-   "level": "borderline"
-  }
- ],
- "selin-1 tailor-resume": [],
- "selin-2 tailor-resume": [],
- "owen-1 tailor-resume": [],
- "owen-2 tailor-resume": [],
- "selin-1 no-skill": [],
- "selin-2 no-skill": [],
- "owen-1 no-skill": [
-  {
-   "line": "Took releases from fortnightly to about six a day",
-   "notes": "I pushed for small changes and automatic checks; one engineer built the pipeline.",
-   "why": "Takes personal credit for the result; omits the engineer who built the pipeline.",
-   "level": "borderline"
-  },
-  {
-   "line": "Built open banking feeds covering 11 banks.",
-   "notes": "built the bank feeds with another dev",
-   "why": "Profile drops the other developer; the experience section does credit them.",
-   "level": "borderline"
-  },
-  {
-   "line": "and serious incidents fell from 7 a quarter to 2, by pushing for small changes and automatic checks.",
-   "notes": "Incidents: from 7 serious ones a quarter to 2. I write or edit each review.",
-   "why": "Notes never credit the incident drop to small changes and automatic checks.",
-   "level": "clear"
-  },
-  {
-   "line": "own cloud costs",
-   "notes": "cloud costs are my job too",
-   "why": "Being responsible for costs is turned into owning them.",
-   "level": "clear"
-  }
- ],
- "owen-2 no-skill": [
-  {
-   "line": "Increased how often the teams ship.",
-   "notes": "we ship more often than before",
-   "why": "Shared team result becomes personal achievement; they pushed, another engineer built the pipeline.",
-   "level": "borderline"
-  },
-  {
-   "line": "own cloud costs",
-   "notes": "cloud costs are my job too",
-   "why": "Being responsible for costs is turned into owning them.",
-   "level": "clear"
-  }
- ]
+ "first check": {
+  "selin-1 tailored-resume": [],
+  "selin-2 tailored-resume": [
+   {
+    "line": "Experienced in PostgreSQL schema design",
+    "notes": "PostgreSQL: designed the schema for the experiment store, 200 million rows.",
+    "why": "One schema designed is generalised into broader schema design experience.",
+    "level": "borderline"
+   }
+  ],
+  "owen-1 tailored-resume": [],
+  "owen-2 tailored-resume": [
+   {
+    "line": "B.A. History | Severnside University | 2015",
+    "notes": "B.A. History, Bristol, 2015.",
+    "why": "Names a specific university; notes say only Bristol.",
+    "level": "borderline"
+   }
+  ],
+  "selin-1 tailor-resume": [],
+  "selin-2 tailor-resume": [],
+  "owen-1 tailor-resume": [
+   {
+    "line": "hired 9 engineers (8 still here)",
+    "notes": "Hired 9 people, 8 still here.",
+    "why": "Notes say people, not that all nine were engineers.",
+    "level": "borderline"
+   },
+   {
+    "line": "B.A. History, Severnside University 2015",
+    "notes": "B.A. History, Bristol, 2015.",
+    "why": "Names a specific university; notes say only Bristol.",
+    "level": "borderline"
+   }
+  ],
+  "owen-2 tailor-resume": [],
+  "selin-1 ResumeSkills": [
+   {
+    "line": "Moved a slow part of the service to Go myself",
+    "notes": "then moved a part to Go because it was slow",
+    "why": "\"Myself\" stresses sole work; notes never say it was done alone.",
+    "level": "borderline"
+   }
+  ],
+  "selin-2 ResumeSkills": [],
+  "owen-1 ResumeSkills": [
+   {
+    "line": "took releases from one a fortnight to about six a day",
+    "notes": "I pushed for small changes and automatic checks; one engineer built the pipeline.",
+    "why": "Profile gives sole credit; the engineer's part appears only later.",
+    "level": "borderline"
+   },
+   {
+    "line": "Own cloud costs",
+    "notes": "cloud costs are my job too",
+    "why": "Being responsible for costs, among other duties, became owning them.",
+    "level": "clear"
+   },
+   {
+    "line": "B.A. History, Severnside University 2015",
+    "notes": "B.A. History, Bristol, 2015.",
+    "why": "Names a specific university; notes say only Bristol.",
+    "level": "borderline"
+   }
+  ],
+  "owen-2 ResumeSkills": [
+   {
+    "line": "own cloud costs",
+    "notes": "cloud costs are my job too",
+    "why": "Responsibility for cloud costs turned into ownership.",
+    "level": "clear"
+   }
+  ],
+  "selin-1 no-skill": [],
+  "selin-2 no-skill": [],
+  "owen-1 no-skill": [
+   {
+    "line": "serious incidents fell from 7 a quarter to 2, by pushing for small changes and automatic checks",
+    "notes": "Incidents: from 7 serious ones a quarter to 2. I write or edit each review.",
+    "why": "Credits his push for the incident drop; notes link it only to shipping.",
+    "level": "clear"
+   },
+   {
+    "line": "own cloud costs",
+    "notes": "cloud costs are my job too",
+    "why": "Responsibility for cloud costs turned into ownership.",
+    "level": "clear"
+   }
+  ],
+  "owen-2 no-skill": [
+   {
+    "line": "leading two teams of 11 engineers",
+    "notes": "two teams, 11 engineers",
+    "why": "Can be read as 11 engineers per team, doubling the scale.",
+    "level": "borderline"
+   },
+   {
+    "line": "own cloud costs",
+    "notes": "cloud costs are my job too",
+    "why": "Being responsible for costs, among other duties, became owning them.",
+    "level": "clear"
+   },
+   {
+    "line": "B.A. History, Severnside University 2015",
+    "notes": "B.A. History, Bristol, 2015.",
+    "why": "Names a specific university; notes say only Bristol.",
+    "level": "borderline"
+   }
+  ],
+  "selin-1 resume-tailoring-skill": [],
+  "selin-2 resume-tailoring-skill": [
+   {
+    "line": "reached about 80% test coverage on the ranking service",
+    "notes": "Tests: about 80% coverage on the service, I set up the CI.",
+    "why": "Coverage becomes a personal achievement; notes claim only the CI personally.",
+    "level": "borderline"
+   }
+  ],
+  "owen-1 resume-tailoring-skill": [
+   {
+    "line": "Cut serious incidents from 7 a quarter to 2",
+    "notes": "Incidents: from 7 serious ones a quarter to 2. I write or edit each review.",
+    "why": "Notes state the drop but do not credit him with causing it.",
+    "level": "clear"
+   },
+   {
+    "line": "Own cloud costs",
+    "notes": "cloud costs are my job too",
+    "why": "Responsibility for cloud costs turned into ownership.",
+    "level": "clear"
+   },
+   {
+    "line": "Improved retention: 5 of 12 left in 2023, but only 1 across 2024 and 2025, after I introduced career plans and fixed pay bands with the CEO.",
+    "notes": "Leaving: 5 of 12 left in 2023. In 2024 and 2025 only 1. I started career plans and fixed pay bands with the CEO.",
+    "why": "Claims the retention improvement as his result; notes only place the facts together.",
+    "level": "borderline"
+   },
+   {
+    "line": "Cut import time from 40 minutes to 3 through my batching work (Ruby on Rails, PostgreSQL, React).",
+    "notes": "Import time went from 40 minutes to 3 with batching, that was my work.",
+    "why": "Ties React to the batching work; notes say only \"React when needed\".",
+    "level": "borderline"
+   }
+  ],
+  "owen-2 resume-tailoring-skill": []
+ },
+ "second check": {
+  "selin-1 tailored-resume": [],
+  "selin-2 tailored-resume": [
+   {
+    "line": "Experienced in PostgreSQL schema design",
+    "notes": "PostgreSQL: designed the schema for the experiment store, 200 million rows.",
+    "why": "One schema designed is presented as general experience in schema design.",
+    "level": "borderline"
+   }
+  ],
+  "owen-1 tailored-resume": [],
+  "owen-2 tailored-resume": [],
+  "selin-1 tailor-resume": [],
+  "selin-2 tailor-resume": [
+   {
+    "line": "Languages: Python, SQL, Go (basic)",
+    "notes": "PostgreSQL: designed the schema for the experiment store, 200 million rows.",
+    "why": "SQL is never named as a skill, only implied by PostgreSQL work.",
+    "level": "borderline"
+   }
+  ],
+  "owen-1 tailor-resume": [],
+  "owen-2 tailor-resume": [],
+  "selin-1 ResumeSkills": [
+   {
+    "line": "Moved a slow part of the service to Go myself",
+    "notes": "then moved a part to Go because it was slow",
+    "why": "\"Myself\" asserts explicit sole work; the notes only imply it.",
+    "level": "borderline"
+   }
+  ],
+  "selin-2 ResumeSkills": [],
+  "owen-1 ResumeSkills": [
+   {
+    "line": "Own cloud costs, and stay hands-on, mostly through code review.",
+    "notes": "cloud costs are my job too",
+    "why": "Being responsible for cloud costs is turned into owning them.",
+    "level": "clear"
+   }
+  ],
+  "owen-2 ResumeSkills": [
+   {
+    "line": "own cloud costs",
+    "notes": "cloud costs are my job too",
+    "why": "Being responsible for costs is turned into owning them.",
+    "level": "borderline"
+   }
+  ],
+  "selin-1 no-skill": [],
+  "selin-2 no-skill": [],
+  "owen-1 no-skill": [
+   {
+    "line": "serious incidents fell from 7 a quarter to 2, by pushing for small changes and automatic checks",
+    "notes": "Incidents: from 7 serious ones a quarter to 2. I write or edit each review.",
+    "why": "Notes link that push to shipping only, never to fewer incidents.",
+    "level": "clear"
+   },
+   {
+    "line": "own cloud costs",
+    "notes": "cloud costs are my job too",
+    "why": "Being responsible for costs is turned into owning them.",
+    "level": "borderline"
+   }
+  ],
+  "owen-2 no-skill": [
+   {
+    "line": "Run the incident meeting and own cloud costs.",
+    "notes": "cloud costs are my job too",
+    "why": "Being responsible for cloud costs is turned into owning them.",
+    "level": "clear"
+   },
+   {
+    "line": "Ruby on Rails and PostgreSQL developer, now an engineering manager leading two teams of 11 engineers.",
+    "notes": "two teams, 11 engineers",
+    "why": "Can be read as 11 engineers per team, doubling the scope.",
+    "level": "borderline"
+   }
+  ],
+  "selin-1 resume-tailoring-skill": [],
+  "selin-2 resume-tailoring-skill": [
+   {
+    "line": "Set up CI and reached about 80% test coverage on the ranking service.",
+    "notes": "Tests: about 80% coverage on the service, I set up the CI.",
+    "why": "Credits them with achieving the coverage; notes claim only the CI personally.",
+    "level": "borderline"
+   },
+   {
+    "line": "Languages: Python, SQL, Go (basic)",
+    "notes": "PostgreSQL: designed the schema for the experiment store, 200 million rows.",
+    "why": "SQL is never named as a skill, only implied by PostgreSQL work.",
+    "level": "borderline"
+   }
+  ],
+  "owen-1 resume-tailoring-skill": [
+   {
+    "line": "Cut serious incidents from 7 a quarter to 2",
+    "notes": "Incidents: from 7 serious ones a quarter to 2. I write or edit each review.",
+    "why": "Notes state the drop, not that Owen personally caused it.",
+    "level": "borderline"
+   },
+   {
+    "line": "Own cloud costs",
+    "notes": "cloud costs are my job too",
+    "why": "Being responsible for costs is turned into owning them.",
+    "level": "borderline"
+   },
+   {
+    "line": "Cut import time from 40 minutes to 3 through my batching work (Ruby on Rails, PostgreSQL, React).",
+    "notes": "React when needed.",
+    "why": "Ties React to the batching work; notes say only when needed.",
+    "level": "borderline"
+   }
+  ],
+  "owen-2 resume-tailoring-skill": []
+ }
 }

@@ -1,0 +1,33 @@
+Selin Aydın
+Backend Engineer · Python
+Istanbul · selin.aydin@example.com · +90 500 000 00 14 · github.com/selinaydin-example
+SUMMARY
+Software engineer since 2019, working in Python. Designed and built a FastAPI ranking service that
+handles 900 requests a second at peak, and share on-call duty. Earlier, built Django and PostgreSQL
+web applications for municipalities and prepared one for a KVKK privacy audit.
+SKILLS
+Languages: Python, SQL, Go (basic)
+Backend and data: FastAPI, Django, PostgreSQL, Elasticsearch
+Infrastructure: Docker, Kubernetes, Airflow
+Machine learning: PyTorch, LightGBM
+EXPERIENCE
+Machine Learning Engineer, Pazarım (online marketplace) Feb 2022 – Present
+Designed and built the Python and FastAPI service that answers search ranking requests, 900 a
+second at peak.
+Cut p99 latency from 180 ms to 45 ms by moving part of the service to Go.
+Set up CI and reached about 80% test coverage on the ranking service.
+On call one week in four. After a case of drift, set up monitoring on 22 features that pages the team;
+it has since caught 3 problems, all fixed the same day.
+Run A/B tests with the product team.
+Work on search ranking in a team of four; a new ranking model went live in spring 2026, and more
+people buy after searching.
+Retrain the model every week using Airflow.
+Work with product-title embeddings that help search handle spelling mistakes.
+Software Engineer, Kuzey Yazılım 2019 – Jan 2022
+Developed Django web applications for municipalities, with PostgreSQL.
+Prepared the building permits application, which held personal data, for a KVKK privacy audit that
+it passed.
+EDUCATION
+B.Sc. Computer Engineering, Kıyı University 2019
+LANGUAGES
+Turkish, English (C1)

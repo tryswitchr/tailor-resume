@@ -6,27 +6,39 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 88,
+    "score": 90,
     "would_call": true,
-    "why": "Covers every requirement plus mentoring, talk, stakeholder reporting; quantified throughout. Go only basic."
+    "why": "Quantified ranking, serving, vector search, monitoring, mentoring, talk; covers every requirement and plus."
    },
    {
     "page": "tailored-resume",
-    "score": 80,
+    "score": 83,
     "would_call": true,
-    "why": "Strong quantified ranking, serving, monitoring evidence; lacks mentoring, talks, business presentation."
+    "why": "Strong metrics on ranking, latency, monitoring, vector search; no mentoring or talks."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 77,
+    "would_call": true,
+    "why": "Solid quantified ranking, serving, monitoring; vector search not stated, experiments thin."
    },
    {
     "page": "no-skill",
-    "score": 76,
+    "score": 73,
     "would_call": true,
-    "why": "Solid metrics on ranking and latency; thinner on monitoring, experiments, no mentoring."
+    "why": "Core metrics and vector search present; monitoring and experiments lack detail."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 68,
+    "would_call": true,
+    "why": "Latency and zero-result numbers, but A/B outcome vague; monitoring undetailed."
    },
    {
     "page": "before-answers",
-    "score": 55,
+    "score": 48,
     "would_call": false,
-    "why": "Same background but no numbers, vague impact, vector search not stated."
+    "why": "Relevant duties but no numbers; impact, scale and latency unproven."
    }
   ]
  },
@@ -39,25 +51,37 @@
     "page": "tailor-resume",
     "score": 90,
     "would_call": true,
-    "why": "Quantified ranking, latency, monitoring wins; presents to product heads; mentoring and talk covered."
+    "why": "Covers every requirement plus mentoring, talk, business reporting, all quantified."
    },
    {
     "page": "tailored-resume",
     "score": 82,
     "would_call": true,
-    "why": "Strong metrics on ranking, serving, vector search, monitoring; no mentoring or talks."
+    "why": "Quantified ranking, serving, vector search, monitoring; no mentoring or talks."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 78,
+    "would_call": true,
+    "why": "Strong metrics and monitoring detail; vector search not explicit, no extras."
    },
    {
     "page": "no-skill",
     "score": 76,
     "would_call": true,
-    "why": "Solid quantified ranking and latency results; thinner on monitoring and business communication."
+    "why": "Quantified ranking and latency wins, vector search; monitoring detail thin."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 70,
+    "would_call": true,
+    "why": "Good serving and vector search evidence; A/B impact unquantified."
    },
    {
     "page": "before-answers",
     "score": 55,
     "would_call": false,
-    "why": "Relevant experience but no numbers; impact and scale unclear, vector search unstated."
+    "why": "Relevant duties but no numbers; impact and scale unverifiable."
    }
   ]
  },
@@ -70,25 +94,37 @@
     "page": "tailor-resume",
     "score": 90,
     "would_call": true,
-    "why": "Covers every requirement plus mentoring, talk, stakeholder reporting; quantified throughout; Go only basic."
+    "why": "Covers every requirement plus mentoring, talk, vector search; quantified results throughout."
    },
    {
     "page": "tailored-resume",
     "score": 82,
     "would_call": true,
-    "why": "Strong quantified ranking, serving, monitoring, vector search evidence; no mentoring or talks."
+    "why": "Strong quantified ranking, serving, monitoring, vector search; no mentoring or talks."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 78,
+    "would_call": true,
+    "why": "Quantified impact, serving and monitoring; vector search not stated explicitly."
    },
    {
     "page": "no-skill",
     "score": 76,
     "would_call": true,
-    "why": "Solid quantified ranking and latency results; monitoring thin, no mentoring or talks."
+    "why": "Quantified ranking and latency, vector search; monitoring detail thin."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 72,
+    "would_call": true,
+    "why": "Solid serving and vector search evidence; A/B lift unquantified."
    },
    {
     "page": "before-answers",
     "score": 52,
     "would_call": false,
-    "why": "Relevant duties but no metrics or scale; vector search and impact unsubstantiated."
+    "why": "Relevant duties but no metrics; impact and scale unproven on page."
    }
   ]
  },
@@ -99,182 +135,254 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 86,
+    "score": 90,
     "would_call": true,
-    "why": "All requirements evidenced with numbers, plus KVKK privacy audit and mentoring; no health data."
+    "why": "Every requirement evidenced, plus KVKK privacy audit, schema design, Go and mentoring."
    },
    {
-    "page": "tailored-resume",
-    "score": 80,
+    "page": "resume-tailoring-skill",
+    "score": 87,
     "would_call": true,
-    "why": "Same core evidence: FastAPI, Postgres, tests, on call, K8s; no privacy work shown."
-   },
-   {
-    "page": "no-skill",
-    "score": 78,
-    "would_call": true,
-    "why": "Solid backend evidence and metrics, but reads more ML-focused; no privacy work."
-   },
-   {
-    "page": "before-answers",
-    "score": 55,
-    "would_call": false,
-    "why": "No testing, SQL, on-call or scale evidence; claims vague and unquantified."
-   }
-  ]
- },
- {
-  "recruiter": "Claude Fable",
-  "job": "selin-2",
-  "reading": "2",
-  "ranking": [
-   {
-    "page": "tailor-resume",
-    "score": 86,
-    "would_call": true,
-    "why": "FastAPI, Postgres, CI, on-call, Go, plus KVKK privacy audit; strongest match."
-   },
-   {
-    "page": "no-skill",
-    "score": 78,
-    "would_call": true,
-    "why": "Same backend evidence with numbers; no privacy work, more ML emphasis."
-   },
-   {
-    "page": "tailored-resume",
-    "score": 76,
-    "would_call": true,
-    "why": "Same substance as C, but summary leads with ML identity."
-   },
-   {
-    "page": "before-answers",
-    "score": 52,
-    "would_call": false,
-    "why": "No testing, CI, on-call, SQL, or scale evidence; reads ML-focused."
-   }
-  ]
- },
- {
-  "recruiter": "Claude Fable",
-  "job": "selin-2",
-  "reading": "3",
-  "ranking": [
-   {
-    "page": "tailor-resume",
-    "score": 86,
-    "would_call": true,
-    "why": "Strongest evidence: metrics, CI, on-call, schema design, KVKK privacy audit, Go."
+    "why": "Privacy audit and concrete monitoring results; strong FastAPI, testing and on-call evidence."
    },
    {
     "page": "no-skill",
     "score": 80,
     "would_call": true,
-    "why": "Same solid backend metrics and on-call; no privacy evidence."
+    "why": "Full technical evidence with numbers; no privacy evidence."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 79,
+    "would_call": true,
+    "why": "Same substance as E; no privacy evidence."
    },
    {
     "page": "tailored-resume",
     "score": 79,
     "would_call": true,
-    "why": "Covers all requirements with metrics; no privacy audit evidence."
-   },
-   {
-    "page": "before-answers",
-    "score": 55,
-    "would_call": false,
-    "why": "No metrics, testing, SQL, or on-call evidence; reads ML-focused."
-   }
-  ]
- },
- {
-  "recruiter": "Claude Fable",
-  "job": "owen-1",
-  "reading": "1",
-  "ranking": [
-   {
-    "page": "tailor-resume",
-    "score": 88,
-    "would_call": true,
-    "why": "Quantified hiring, retention, delivery, incidents; open banking with partners; coaches a new lead."
-   },
-   {
-    "page": "no-skill",
-    "score": 84,
-    "would_call": true,
-    "why": "Same strong metrics and open banking; coaching of new lead not mentioned."
+    "why": "Same substance as E and F; ML framing, no privacy evidence."
    },
    {
     "page": "before-answers",
     "score": 58,
-    "would_call": true,
-    "why": "Meets basics, but claims unquantified; bank feeds mentioned, no partner or outcome evidence."
-   },
-   {
-    "page": "tailored-resume",
-    "score": 55,
     "would_call": false,
-    "why": "Meets basics on paper, vague bullets, no outcomes, hiring or retention evidence."
+    "why": "No testing, on-call, SQL or scale evidence; claims are vague."
    }
   ]
  },
  {
   "recruiter": "Claude Fable",
-  "job": "owen-1",
+  "job": "selin-2",
   "reading": "2",
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 88,
+    "score": 90,
     "would_call": true,
-    "why": "Quantified delivery, retention, incidents; open banking, bank partners, coaches a new lead."
+    "why": "Covers every requirement with evidence: FastAPI, schema design, testing, on-call, KVKK privacy, Go."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 86,
+    "would_call": true,
+    "why": "Strong FastAPI, testing, concrete on-call and privacy audit evidence; no schema design shown."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 80,
+    "would_call": true,
+    "why": "Solid FastAPI, PostgreSQL schema, CI, on-call, Go; no privacy evidence."
+   },
+   {
+    "page": "tailored-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Same evidence as F; padded skills list adds nothing, no privacy evidence."
    },
    {
     "page": "no-skill",
-    "score": 83,
+    "score": 79,
     "would_call": true,
-    "why": "Strong measured results and open banking partners; no evidence of coaching managers."
+    "why": "Same core backend evidence, more ML emphasis; no privacy evidence."
    },
    {
     "page": "before-answers",
     "score": 58,
     "would_call": false,
-    "why": "Meets basic requirements but claims are vague, no outcomes or numbers."
-   },
-   {
-    "page": "tailored-resume",
-    "score": 55,
-    "would_call": false,
-    "why": "Same thin evidence as D; duties listed, no results or partner work."
+    "why": "Relevant stack, but no testing, on-call, SQL or scale evidence."
    }
   ]
  },
  {
   "recruiter": "Claude Fable",
-  "job": "owen-1",
+  "job": "selin-2",
   "reading": "3",
   "ranking": [
    {
     "page": "tailor-resume",
     "score": 90,
     "would_call": true,
-    "why": "Quantified hiring, retention, delivery, incidents; open banking, bank partners, coaches a new lead."
+    "why": "All requirements evidenced with metrics, plus KVKK privacy audit, on-call, mentoring."
    },
    {
-    "page": "no-skill",
+    "page": "resume-tailoring-skill",
     "score": 86,
     "would_call": true,
-    "why": "Same strong metrics and open banking; coaching of new managers not shown."
-   },
-   {
-    "page": "before-answers",
-    "score": 60,
-    "would_call": true,
-    "why": "Meets the must-haves on paper but claims are vague, no outcomes or open banking."
+    "why": "Strong API, testing, on-call and privacy evidence; schema design work missing."
    },
    {
     "page": "tailored-resume",
+    "score": 79,
+    "would_call": true,
+    "why": "All requirements evidenced with metrics; no privacy or health data."
+   },
+   {
+    "page": "no-skill",
+    "score": 79,
+    "would_call": true,
+    "why": "Same backend evidence as E; no privacy, extra detail is ML."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 78,
+    "would_call": true,
+    "why": "Same backend evidence; ML-leaning headline, no privacy work shown."
+   },
+   {
+    "page": "before-answers",
     "score": 55,
     "would_call": false,
-    "why": "Thinnest evidence: duties listed, no results, financial software link only implied."
+    "why": "No testing, SQL, on-call or scale evidence on the page."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "owen-1",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 93,
+    "would_call": true,
+    "why": "Every requirement evidenced with numbers, plus coaching a lead, open banking, cost savings."
+   },
+   {
+    "page": "tailored-resume",
+    "score": 92,
+    "would_call": true,
+    "why": "Full evidence: hiring, retention, coaching, delivery, incidents, open banking, bank partners."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 87,
+    "would_call": true,
+    "why": "Strong delivery, coaching and open banking; no retention or career-plan evidence."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 86,
+    "would_call": true,
+    "why": "Strong retention, delivery and open banking; no mention of coaching a new lead."
+   },
+   {
+    "page": "no-skill",
+    "score": 85,
+    "would_call": true,
+    "why": "Solid numbers on delivery, hiring, retention; coaching missing, partner detail thinner."
+   },
+   {
+    "page": "before-answers",
+    "score": 58,
+    "would_call": false,
+    "why": "Meets must-haves on paper but vague: no outcomes, no open banking or partners."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "owen-1",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 91,
+    "would_call": true,
+    "why": "Fullest evidence: retention, coaching a new lead, delivery, incidents, open banking, costs quantified."
+   },
+   {
+    "page": "tailored-resume",
+    "score": 89,
+    "would_call": true,
+    "why": "Covers every requirement including coaching; slightly keyword-heavy, fewer specifics than C."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 85,
+    "would_call": true,
+    "why": "Strong numbers on retention, incidents, bank partners; no evidence of coaching managers."
+   },
+   {
+    "page": "no-skill",
+    "score": 83,
+    "would_call": true,
+    "why": "Solid quantified delivery and retention; no coaching, thinner incident detail."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 81,
+    "would_call": true,
+    "why": "Coaching and delivery shown, but no retention evidence."
+   },
+   {
+    "page": "before-answers",
+    "score": 55,
+    "would_call": false,
+    "why": "Meets the basics on paper but vague; almost no numbers or outcomes."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "owen-1",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 93,
+    "would_call": true,
+    "why": "Every requirement evidenced with numbers: retention, coaching a lead, incidents, open banking, bank partners."
+   },
+   {
+    "page": "tailored-resume",
+    "score": 91,
+    "would_call": true,
+    "why": "Same full evidence as C, minus the interview rebuild and cloud-cost figures."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 87,
+    "would_call": true,
+    "why": "Strong delivery, incidents, coaching and open banking; no retention figures beyond hires staying."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 86,
+    "would_call": true,
+    "why": "Strong retention, delivery and bank-partner evidence; no mention of coaching new managers."
+   },
+   {
+    "page": "no-skill",
+    "score": 84,
+    "would_call": true,
+    "why": "Same substance as E, slightly thinner detail; no coaching of new managers."
+   },
+   {
+    "page": "before-answers",
+    "score": 58,
+    "would_call": false,
+    "why": "Meets basics, but no outcomes, numbers, open banking or bank-partner evidence."
    }
   ]
  },
@@ -285,27 +393,39 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 72,
+    "score": 70,
     "would_call": true,
-    "why": "Quantified performance, design docs, mentoring, AWS costs; coding now limited as manager."
+    "why": "Fullest evidence: performance win, 30 design docs, mentoring, cost cuts; hands-on coding limited."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 66,
+    "would_call": true,
+    "why": "Performance, design docs, Rails/Postgres scale shown; now manager, writes little code."
    },
    {
     "page": "tailored-resume",
     "score": 66,
     "would_call": true,
-    "why": "Performance win, scale and design docs shown; no mentoring detail, little current coding."
+    "why": "Same evidence as D; performance and design docs clear; coding time limited."
    },
    {
     "page": "no-skill",
     "score": 63,
     "would_call": true,
-    "why": "Same strong evidence, but states only half a day weekly on code."
+    "why": "Strong Rails and performance evidence; only half a day weekly on code."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 63,
+    "would_call": true,
+    "why": "Same evidence as B; half a day weekly coding is the gap."
    },
    {
     "page": "before-answers",
-    "score": 40,
+    "score": 42,
     "would_call": false,
-    "why": "No performance results or design documents shown; mostly management duties, vague outcomes."
+    "why": "No performance results or design documents shown; mostly management, vague claims."
    }
   ]
  },
@@ -316,27 +436,39 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 66,
+    "score": 68,
     "would_call": true,
-    "why": "Most evidence: performance win, design docs, mentoring, cost cuts; but limited current coding."
-   },
-   {
-    "page": "no-skill",
-    "score": 62,
-    "would_call": true,
-    "why": "Quantified performance and design docs, scale shown; half day weekly on code."
+    "why": "Fullest evidence: performance, design docs, mentoring, cloud cost savings; hands-on coding limited."
    },
    {
     "page": "tailored-resume",
-    "score": 61,
+    "score": 62,
     "would_call": true,
-    "why": "Same performance and design-doc evidence as A; no mentoring detail, little coding."
+    "why": "Performance win, 30 design docs, scale shown; manager since 2023, codes little."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 62,
+    "would_call": true,
+    "why": "Same evidence as A; performance and design docs clear, recent coding thin."
+   },
+   {
+    "page": "no-skill",
+    "score": 57,
+    "would_call": true,
+    "why": "Solid evidence, but states only half a day weekly on code."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 57,
+    "would_call": true,
+    "why": "Same as B; half a day weekly coding conflicts with daily coding."
    },
    {
     "page": "before-answers",
     "score": 38,
     "would_call": false,
-    "why": "No performance or design-document evidence; claims are vague and unquantified."
+    "why": "No performance results or design documents shown; required evidence missing."
    }
   ]
  },
@@ -347,27 +479,39 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 72,
+    "score": 74,
     "would_call": true,
-    "why": "Performance, design docs, mentoring and cost evidence; main gap is limited recent coding."
+    "why": "Fullest evidence: performance numbers, design docs, mentoring, cost cuts; codes little as manager."
    },
    {
     "page": "tailored-resume",
     "score": 66,
     "would_call": true,
-    "why": "Quantified performance win, scale and design docs; no mentoring evidence, little coding."
+    "why": "Performance and design docs shown; no mentoring detail; coding time vague."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 66,
+    "would_call": true,
+    "why": "Same evidence as C; Rails, performance, design docs; coding time vague."
    },
    {
     "page": "no-skill",
-    "score": 61,
+    "score": 63,
     "would_call": true,
-    "why": "Same strengths, but half a day a week coding conflicts with the role."
+    "why": "Same strengths, but states only half a day weekly on code."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 63,
+    "would_call": true,
+    "why": "Same as A; half a day weekly coding conflicts with daily coding."
    },
    {
     "page": "before-answers",
-    "score": 40,
+    "score": 45,
     "would_call": false,
-    "why": "Right stack and years, but no performance, design document or scale evidence."
+    "why": "No performance figures or design documents on the page; required evidence missing."
    }
   ]
  },
@@ -378,27 +522,39 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 93,
+    "score": 91,
     "would_call": true,
-    "why": "Quantified ranking, serving, monitoring; only one showing stakeholder reporting, mentoring and a talk."
+    "why": "Covers every requirement plus vector search, mentoring, talk, business reporting; Go only basic."
    },
    {
     "page": "tailored-resume",
     "score": 84,
     "would_call": true,
-    "why": "Strong metrics on ranking, latency, monitoring; no mentoring, talks or business communication."
+    "why": "Strong metrics on ranking, serving, vector search, monitoring; no mentoring, talks or stakeholder reporting."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 78,
+    "would_call": true,
+    "why": "Designed serving, vector search results quantified; ranking uplift and monitoring lack numbers."
    },
    {
     "page": "no-skill",
-    "score": 80,
+    "score": 77,
     "would_call": true,
-    "why": "Clear ranking and latency wins; thinner monitoring detail, no mentoring or talks."
+    "why": "Quantified ranking uplift and latency; vector search and monitoring outcomes thin."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 76,
+    "would_call": true,
+    "why": "Strong ranking, latency and monitoring numbers; vector search not explicit, no mentoring."
    },
    {
     "page": "before-answers",
-    "score": 61,
-    "would_call": true,
-    "why": "Relevant search ranking experience, but vague claims and no numbers."
+    "score": 56,
+    "would_call": false,
+    "why": "Relevant duties but no metrics, scale or latency; ranking contribution vague."
    }
   ]
  },
@@ -411,25 +567,37 @@
     "page": "tailor-resume",
     "score": 93,
     "would_call": true,
-    "why": "Covers everything: ranking lift, low latency, 14 tests, stakeholder reporting, mentoring, a Python conference talk."
+    "why": "Covers everything: ranking lift, fast serving, 14 tests, stakeholder presenting, mentoring, a Python conference talk"
    },
    {
     "page": "tailored-resume",
-    "score": 85,
+    "score": 84,
     "would_call": true,
-    "why": "Strong metrics plus detailed monitoring and zero-result gains; no mentoring or talks."
+    "why": "Strong metrics on ranking, latency, vector search, monitoring; no mentoring or talks"
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 80,
+    "would_call": true,
+    "why": "Quantified ranking, serving and monitoring results; vector search not stated"
    },
    {
     "page": "no-skill",
-    "score": 80,
+    "score": 79,
     "would_call": true,
-    "why": "Clear ranking and latency results; thinner monitoring, no mentoring or business reporting."
+    "why": "Quantified ranking and latency, vector search; monitoring thin, no business communication"
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 76,
+    "would_call": true,
+    "why": "Good serving and vector search numbers; ranking lift left unquantified"
    },
    {
     "page": "before-answers",
     "score": 58,
     "would_call": false,
-    "why": "Relevant duties but no numbers; impact, scale and latency left vague."
+    "why": "Relevant work but no numbers; impact and scale vague, no vector search"
    }
   ]
  },
@@ -442,25 +610,37 @@
     "page": "tailor-resume",
     "score": 91,
     "would_call": true,
-    "why": "Meets every requirement; KVKK privacy audit, on-call, Go, and strong metrics."
+    "why": "Covers FastAPI, PostgreSQL schema, testing, on-call, and a passed KVKK privacy audit."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 89,
+    "would_call": true,
+    "why": "Strong reliability evidence, paging monitors, privacy audit, tests; lacks PostgreSQL schema detail."
    },
    {
     "page": "no-skill",
-    "score": 84,
+    "score": 81,
     "would_call": true,
-    "why": "Backend title, scale, tests, on-call, Go; no privacy evidence."
+    "why": "Solid FastAPI, schema, CI and on-call; leans ML, no privacy evidence."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 80,
+    "would_call": true,
+    "why": "Clear backend scale, schema, tests and on-call; no privacy work shown."
    },
    {
     "page": "tailored-resume",
-    "score": 82,
+    "score": 79,
     "would_call": true,
-    "why": "Covers requirements with metrics and on-call; ML framing, no privacy work."
+    "why": "Same core backend evidence; summary leans ML, no privacy work shown."
    },
    {
     "page": "before-answers",
     "score": 58,
     "would_call": false,
-    "why": "Right stack, but no testing, on-call, scale, or privacy evidence."
+    "why": "Right stack, but no testing, on-call, scale or privacy evidence."
    }
   ]
  },
@@ -473,25 +653,37 @@
     "page": "tailor-resume",
     "score": 92,
     "would_call": true,
-    "why": "Meets every requirement with metrics; adds KVKK privacy audit, on-call, Go, mentoring."
+    "why": "Meets all requirements; adds KVKK privacy audit, mentoring, and clearly mapped API, testing, on-call evidence."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 91,
+    "would_call": true,
+    "why": "Strong API, testing and on-call proof; monitoring outcomes and KVKK audit fit reliability, privacy."
    },
    {
     "page": "no-skill",
     "score": 83,
     "would_call": true,
-    "why": "Strong FastAPI, PostgreSQL, CI, on-call evidence; no privacy or health data."
+    "why": "FastAPI at scale, tests, on call, measured A/B result; no privacy evidence."
    },
    {
-    "page": "tailored-resume",
+    "page": "ResumeSkills",
     "score": 81,
     "would_call": true,
-    "why": "Same core evidence as C; more ML-framed summary, no privacy work."
+    "why": "Solid FastAPI, PostgreSQL, CI and on call; more ML framing, no privacy work."
+   },
+   {
+    "page": "tailored-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Same strong backend facts, but summary leans machine learning; no privacy evidence."
    },
    {
     "page": "before-answers",
-    "score": 58,
+    "score": 60,
     "would_call": false,
-    "why": "Right stack, but no testing evidence, scale, on-call or privacy shown."
+    "why": "Relevant stack, but no testing, on-call or scale evidence; SQL only implied."
    }
   ]
  },
@@ -502,58 +694,82 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 93,
+    "score": 91,
     "would_call": true,
-    "why": "Covers every requirement with numbers, plus open banking, bank partners and coaching a new lead."
-   },
-   {
-    "page": "no-skill",
-    "score": 88,
-    "would_call": true,
-    "why": "Strong delivery, retention and open banking evidence; coaching new managers not shown."
-   },
-   {
-    "page": "before-answers",
-    "score": 57,
-    "would_call": true,
-    "why": "Meets core requirements, but few results and no bank partner evidence."
+    "why": "Labelled bullets mirror posting; coaching, retention, incidents, open banking, bank partners all evidenced"
    },
    {
     "page": "tailored-resume",
-    "score": 54,
-    "would_call": false,
-    "why": "Right background, but lists duties; vague shipping claim, no open banking or partners."
-   }
-  ]
- },
- {
-  "recruiter": "Claude Opus",
-  "job": "owen-1",
-  "reading": "5",
-  "ranking": [
-   {
-    "page": "tailor-resume",
     "score": 90,
     "would_call": true,
-    "why": "Quantified hiring, retention, shipping, incidents; open banking, bank partners, and coaching a new lead."
+    "why": "Covers every requirement including coaching and retention; skills block slightly pads it"
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 87,
+    "would_call": true,
+    "why": "Concise, coaching and bank partners clear; omits the retention turnaround"
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 86,
+    "would_call": true,
+    "why": "Strong delivery, retention and bank partner evidence; no coaching of new manager"
    },
    {
     "page": "no-skill",
-    "score": 86,
+    "score": 84,
     "would_call": true,
-    "why": "Same strong metrics and open banking, but no mention of coaching new managers."
-   },
-   {
-    "page": "tailored-resume",
-    "score": 58,
-    "would_call": false,
-    "why": "Meets basics, but claims lack numbers; bank feeds mentioned, no partner work."
+    "why": "Strong metrics and open banking; no manager coaching, partner work less explicit"
    },
    {
     "page": "before-answers",
-    "score": 55,
+    "score": 52,
     "would_call": false,
-    "why": "Duties listed without results; shipping and incident improvements vague, no partners shown."
+    "why": "Meets basics but vague; no outcomes, open banking or partner work shown"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "owen-1",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 92,
+    "would_call": true,
+    "why": "Maps directly to posting; coaching, retention, open banking, incidents, cost savings all quantified"
+   },
+   {
+    "page": "tailored-resume",
+    "score": 90,
+    "would_call": true,
+    "why": "Covers every requirement with numbers, including coaching a lead; slightly dense skills section"
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 86,
+    "would_call": true,
+    "why": "Clear delivery, coaching and bank partner evidence; omits retention improvement"
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 85,
+    "would_call": true,
+    "why": "Strong retention, delivery and bank partner evidence; no coaching of new managers"
+   },
+   {
+    "page": "no-skill",
+    "score": 83,
+    "would_call": true,
+    "why": "Strong metrics and open banking; coaching missing, bank partner work less prominent"
+   },
+   {
+    "page": "before-answers",
+    "score": 52,
+    "would_call": false,
+    "why": "Right scope, but vague claims, no outcomes, no open banking or partners mentioned"
    }
   ]
  },
@@ -564,27 +780,39 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 72,
+    "score": 66,
     "would_call": true,
-    "why": "Quantified performance, 30 design docs, explicit mentoring, AWS savings; limited current coding"
+    "why": "Performance, design docs, mentoring and cloud savings all quantified; limited current coding."
    },
    {
     "page": "tailored-resume",
-    "score": 68,
+    "score": 61,
     "would_call": true,
-    "why": "Strong Rails, performance and design docs; no mentoring evidence, coding now light"
+    "why": "Clear Rails, PostgreSQL, performance and design doc evidence; hands-on mostly review, no mentoring detail."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 60,
+    "would_call": true,
+    "why": "Strong import speedup and rewrite, regular design docs; coding now mostly review."
    },
    {
     "page": "no-skill",
-    "score": 66,
+    "score": 57,
     "would_call": true,
-    "why": "Same strong performance and design evidence; only half a day weekly on code"
+    "why": "Meets core requirements, but only half a day weekly on code."
+   },
+   {
+    "page": "ResumeSkills",
+    "score": 56,
+    "would_call": true,
+    "why": "Same solid evidence; half a day weekly coding conflicts with daily coding."
    },
    {
     "page": "before-answers",
-    "score": 42,
+    "score": 36,
     "would_call": false,
-    "why": "Rails and PostgreSQL shown, but no performance work or design documents"
+    "why": "No performance results or design documents shown; mostly management duties."
    }
   ]
  },
@@ -595,27 +823,39 @@
   "ranking": [
    {
     "page": "tailor-resume",
-    "score": 66,
+    "score": 70,
     "would_call": true,
-    "why": "Performance, design docs, mentoring and cost results all evidenced; little current hands-on coding."
+    "why": "Quantified performance, design docs, weekly mentoring, releases and cost savings; limited current coding."
    },
    {
     "page": "tailored-resume",
-    "score": 62,
+    "score": 65,
     "would_call": true,
-    "why": "Strong batching win, scale and design documents; mentoring thin, coding mostly review."
+    "why": "Rails, PostgreSQL, 40-to-3-minute imports, 30 design docs; mostly reviewing code now."
+   },
+   {
+    "page": "resume-tailoring-skill",
+    "score": 64,
+    "would_call": true,
+    "why": "Strong rewrite, performance and design docs; hands-on mainly through review."
    },
    {
     "page": "no-skill",
+    "score": 60,
+    "would_call": true,
+    "why": "Same strong evidence, but only half a day weekly on code."
+   },
+   {
+    "page": "ResumeSkills",
     "score": 59,
     "would_call": true,
-    "why": "Same performance and design evidence; admits only half a day weekly on code."
+    "why": "Good performance and design docs; admits half a day coding, manager-first framing."
    },
    {
     "page": "before-answers",
     "score": 38,
     "would_call": false,
-    "why": "Rails and PostgreSQL shown, but no performance work or design documents."
+    "why": "No performance results or design documents shown; vague, management-heavy bullets."
    }
   ]
  }

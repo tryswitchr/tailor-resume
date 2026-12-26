@@ -1,25 +1,32 @@
 Owen Bright
-owen.bright@example.com | +44 7700 900015 | linkedin.com/in/owenbright-example | Bristol
+Bristol | owen.bright@example.com | +44 7700 900015 | linkedin.com/in/owenbright-example
 PROFILE
-Engineering manager with nearly four years leading two teams, 11 engineers in total, at Cobble, an accounting app for
-tradespeople. Technical background in financial software, including building Cobble's bank feeds as a senior developer. Still
-hands-on, mostly through code review.
-SKILLS
-Engineering management: hiring, one-to-ones, performance reviews, two teams
-Delivery and operations: invoices rewrite, incident meeting, cloud costs
+Engineering Manager in financial software, leading two teams (11 engineers in total) at Cobble, an accounting app for
+tradespeople, and managing engineers since January 2023. Ran a 9-month rewrite that moved 38,000 businesses with no
+lost invoices, and took releases from one every two weeks to about 6 a day. Technical background includes building open
+banking feeds and dealing with the bank partners.
+KEY SKILLS
+People leadership: hiring, career plans, pay bands, promotions, coaching a new team lead, performance reviews,
+one-to-ones
+Delivery and operations: large project delivery, release frequency, automated checks, serious incidents, cloud costs
+Financial software: open banking, bank partners, bank feeds, invoicing
 Technical: Ruby on Rails, PostgreSQL, React, PHP, AWS, some Terraform
 EXPERIENCE
-Engineering Manager | Cobble | Jan 2023 – present
-Lead two teams totalling 11 engineers.
-Handle hiring, one-to-ones and performance reviews.
-Delivered the invoices rewrite in time for the tax deadline.
-The teams now ship more often than before.
-Run the incident meeting.
-Responsible for cloud costs.
-Stay hands-on, mostly through code review.
+Engineering Manager | Cobble (accounting app for tradespeople) | Jan 2023 – present
+Lead two teams totalling 11 engineers, covering hiring, one-to-ones and performance reviews.
+Hired 9 people, 8 of whom are still here.
+Promoted 4 people, one of whom now leads the second team; coach her weekly.
+Started career plans and fixed pay bands with the CEO. Leavers fell from 5 of 12 in 2023 to 1 across 2024 and 2025.
+Took releases from one every two weeks to about 6 a day by pushing for small changes and automatic checks, with one
+engineer building the pipeline.
+Serious incidents are down from 7 a quarter to 2. Run the incident meeting.
+Ran the 9-month invoices rewrite with 7 engineers, delivered in time for the tax deadline: moved 38,000 businesses with no
+lost invoices, and spoke to the tax office about the rules.
+Responsible for cloud costs. Stay hands-on, mostly through code review, with some coding.
 Senior Developer | Cobble | 2020 – 2022
-Built the accounting app's bank feeds with one other developer, using Ruby on Rails and PostgreSQL, with React where
+Built the open banking bank feeds with one other developer, using Ruby on Rails and PostgreSQL, with React where
 needed.
+Dealt with the bank partners: the feeds cover 11 banks through two partners, about 4 million transactions a month.
 Developer | Finch & Rowe (agency) | 2016 – 2020
 Worked on around 15 client projects in PHP and Rails.
 EDUCATION

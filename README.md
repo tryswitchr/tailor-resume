@@ -89,16 +89,18 @@ A straight answer, with the thing that could rule her out first, and no resume s
 
 ## Does it help?
 
-We tested it with Claude models playing the recruiters and the applicants, so read these figures as a lab test, not as hiring results. For the last comparison, we ran it against Claude with no skill and against [tailored-resume](https://github.com/emrekgn/tailored-resume-skill), the closest skill we found and a good one. Two made-up people that no tool had seen applied for two jobs each. Every tool tailored the same resume, the person answered its first five questions, and the tool finished the page. Then a recruiter saw the posting and the unlabelled pages, in shuffled order, three times per job.
+We tested it with Claude models playing the recruiters and the applicants, so read these figures as a lab test, not as hiring results. We ran it against Claude with no skill, the best-known resume skill ([ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills)), the most-starred single one we found ([resume-tailoring-skill](https://github.com/varunr89/resume-tailoring-skill)), and the closest to ours in purpose ([tailored-resume](https://github.com/emrekgn/tailored-resume-skill)). Two made-up people that no tool had seen applied for two jobs each. Every tool tailored the same resume, the person answered its first five questions, and the tool finished the page. Then a recruiter saw the posting and the unlabelled pages, in shuffled order, three times per job.
 
-| | Ranked first | Would call | Lines that overstate |
+| | Ranked first | Average rank | Lines that overstate |
 |---|---|---|---|
-| **tailor-resume** | **12 of 12** | **12 of 12** | **0** |
-| No skill | 0 | 12 of 12 | 3 |
-| tailored-resume | 0 | 9 of 12 | 0 |
-| Before any questions were answered | 0 | 2 of 12 | |
+| **tailor-resume** | **12 of 12** | **1.0** | **0** |
+| tailored-resume | 0 | 2.6 | 0 |
+| resume-tailoring-skill | 0 | 2.8 | 2 |
+| No skill | 0 | 4.2 | 3 |
+| ResumeSkills | 0 | 4.4 | 2 |
+| Ours, before any questions were answered | 0 | 6.0 | |
 
-The recruiter here was Claude Fable. With Claude Opus as the recruiter, ours came first in 8 of 8. You can check all of it: [every page, answer and reading](comparison).
+The recruiter would call the person every time, whichever tool finished the page, and never from the page made before the questions. The recruiter here was Claude Fable. With Claude Opus, ours came first in 8 of 8. You can check all of it: [every page, answer and reading](comparison).
 
 **Read this with care.** Four jobs is a small test. Earlier versions lost this same kind of test. After it, we changed how the skill handles headlines, headings, private details and progress messages. We checked those on its own test cases, not with recruiters again. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
 

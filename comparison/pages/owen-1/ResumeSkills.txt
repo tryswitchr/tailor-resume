@@ -1,0 +1,30 @@
+Owen Bright
+Bristol · owen.bright@example.com · +44 7700 900015 · linkedin.com/in/owenbright-example
+PROFILE
+Engineering manager since January 2023, leading two teams (11 engineers in total) on financial
+software. Delivered a tax-deadline rewrite that moved 38,000 businesses, and took releases from
+one a fortnight to about six a day. Open banking experience, including dealing with bank partners.
+EXPERIENCE
+Engineering Manager, Cobble Jan 2023 – present
+Accounting app for tradespeople.
+Lead two teams totalling 11 engineers. Hired 9 (8 still here) and promoted 4.
+Coach weekly one of those promoted, who now leads the second team.
+Ran the nine-month invoices rewrite with seven engineers, moving 38,000 businesses with no
+lost invoices in time for the tax deadline. Spoke to the tax office about the rules.
+Took releases from one every two weeks to about six a day by pushing for small changes and
+automated checks, with one engineer building the pipeline.
+Serious incidents fell from 7 a quarter to 2. Run the incident meeting and write or edit each
+review.
+Own cloud costs, and stay hands-on, mostly through code review.
+Senior Developer, Cobble 2020 – 2022
+Built open banking bank feeds with one other developer, using Ruby on Rails and PostgreSQL,
+with React where needed.
+The feeds cover 11 banks through two partners, about 4 million transactions a month. Dealt with
+the bank partners.
+Developer, Finch & Rowe (agency) 2016 – 2020
+Worked on around 15 client projects in PHP and Rails.
+SKILLS
+Open banking, Ruby on Rails, PostgreSQL, React, PHP, AWS, some Terraform
+EDUCATION
+B.A. History, Severnside University 2015
+Self-taught developer.
