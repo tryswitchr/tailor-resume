@@ -1,6 +1,6 @@
 # The comparison, so you can check it
 
-These are the files behind the table in the [README](../README.md#does-it-help): two people, two jobs each, five tools.
+These are the files behind the table in the [README](../README.md#does-it-help): two people, two jobs each, five tools. A [second test](second-test) compares two more tools on two other people.
 
 | Folder or file | What's in it |
 |---|---|
@@ -52,7 +52,7 @@ We ran those three again with the "Please continue." rule above, and had every p
 - The recruiters, the people and the judge were all Claude models. No real recruiter was involved.
 - Two people and four jobs is small, and each tool ran once per job. The three we ran again are the exception.
 - In the same round we also ran two people whose earlier results had shaped our skill. There, ours ranked first in 9 of 12 readings and had 2 clear stronger lines. We don't count those, because our skill had an advantage.
-- We've changed our skill since. We checked those changes on its [own test cases](../skills/tailor-resume/evals), not with recruiters again.
+- We've changed our skill since. We checked those changes on its [own test cases](../skills/tailor-resume/evals), and the [second test](second-test) used the changed version.
 - We swapped the names of a real conference and two universities for other words.
 
 If you find a mistake, please [open an issue](https://github.com/tryswitchr/tailor-resume/issues).

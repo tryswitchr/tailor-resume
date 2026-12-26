@@ -1,0 +1,28 @@
+Mateo Herrera
+iOS Developer · SwiftUI, offline sync and accessibility
+Valencia · mateo.herrera@example.com · +34 600 000 019 · github.com/mateoherrera-example
+PROFILE
+iOS developer with over six years on a language learning app, after freelancing from 2018. Rewriting its
+lesson screens in SwiftUI, built the sync for its offline lessons, work on accessibility (mainly VoiceOver)
+and do its releases every two weeks. Have also worked on its widgets and Apple Watch app.
+EXPERIENCE
+iOS Developer, Clarita (language learning app) Sept 2020 – present
+SwiftUI: rewriting the lesson screens, moving them off UIKit step by step.
+Offline: built the sync for offline lessons, a feature users had repeatedly asked for.
+Accessibility: work on the app’s accessibility, mainly VoiceOver support.
+Stability on older devices: the app used to crash a lot on old iPads and is much better now.
+Releases: do the app’s releases, which ship every two weeks.
+watchOS and widgets: worked on the Apple Watch app and the widgets.
+Collaboration: helped the Android developer design audio recording.
+Work on the subscription screen, where versions are tried and product chooses.
+Part of an iOS team that grew from two developers to three.
+Freelance iOS Developer 2018 – 2020
+Developed apps for a gym chain and a wine shop.
+Fixed problems in other clients’ existing apps.
+SKILLS
+iOS: Swift, SwiftUI, UIKit, watchOS, Combine, Core Data, StoreKit
+Testing, delivery and services: XCTest, Fastlane, Firebase
+EDUCATION
+Higher Technical Diploma in App Development, a Valencia college 2018
+LANGUAGES
+Spanish, Valencian, English (B2)

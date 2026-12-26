@@ -1,0 +1,35 @@
+Mateo Herrera Valencia, Spain
+MOBILE-ANDROID-ALT +34 600 000 019 🖂 mateo.herrera@example.com
+https://github.com/mateoherrera-example
+iOS developer since 2018, at Clarita since 2020, working on a language learning app used by about 400,000 people a
+month. I built the setup for testing its subscription screen, raised crash-free sessions from 98.1% to 99.8% and led its
+VoiceOver work.
+Core Competencies
+iOS: Swift, SwiftUI, UIKit, Combine, Core Data
+Subscriptions and experiments: StoreKit, paywall A/B testing, Firebase
+Testing, performance and delivery: XCTest, Instruments, Fastlane, app releases
+Practices: offline sync, accessibility (mainly VoiceOver)
+Professional Experience
+Clarita (language learning app)
+iOS Developer Sept 2020 - Present
+- Built the setup for A/B testing the subscription screen (paywall): 11 tests run so far, with the best one raising
+trial starts by 18%.
+- Build the subscription screen variations that product chooses between.
+- Run the app’s releases, which ship every two weeks.
+- Raised crash-free sessions from 98.1% to 99.8% in about six months, mostly by fixing image memory problems
+found with Instruments.
+- Led VoiceOver work after a blind user wrote in: all lesson types have worked with it since 2023, tested with 5
+blind users.
+- Built the sync for offline lessons, a feature users had repeatedly asked for.
+- Rewriting the lesson screens in SwiftUI, moving them off UIKit step by step.
+- Worked on the widgets and Apple Watch app.
+- Helped the Android developer design audio recording.
+- Part of an iOS team that grew from two developers to three.
+Freelance iOS Developer 2018 - 2020
+- Developed apps for a gym chain and a wine shop.
+- Fixed problems in other clients’ existing apps.
+Education
+a Valencia college
+Higher Technical Diploma in App Development 2018
+Languages
+Spanish, Valencian, English (B2).

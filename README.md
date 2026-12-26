@@ -102,7 +102,18 @@ We tested it with Claude models playing the recruiters and the applicants, so re
 
 The recruiter would call the person every time, whichever tool finished the page, and never from the page made before the questions. The recruiter here was Claude Fable. With Claude Opus, ours came first in 8 of 8. You can check all of it: [every page, answer and reading](comparison).
 
-**Read this with care.** Four jobs is a small test. Earlier versions lost this same kind of test. After it, we changed how the skill handles headlines, headings, private details and progress messages. We checked those on its own test cases, not with recruiters again. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
+**A second test, against two more tools.** We then ran two new made-up people, two jobs each, against [Reactive Resume's own skill](https://github.com/reactive-resume/skills) and [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search), with the same rules.
+
+| | Ranked first | Average rank | Lines that overstate |
+|---|---|---|---|
+| **tailor-resume** | **17 of 20** | **1.2** | **0** |
+| AI Job Search | 2 | 2.7 | 0 |
+| Reactive Resume's skill | 1 | 3.0 | 0 |
+| No skill | 0 | 3.2 | 0 |
+
+All three we lost were for the same job. Both of those tools do far more than tailor a resume, which this doesn't measure. [Every page and reading](comparison/second-test) is here too.
+
+**Read this with care.** Four jobs is a small test, and so is four more. Earlier versions lost this same kind of test. After the first one, we changed how the skill handles headlines, headings, private details and progress messages. The second test used the changed version. The biggest gain came from answering the questions, whichever tool asked them, so if you take one thing from this page, answer them.
 
 **Can software read it?** Four PDF readers (pypdf, pdfminer, pdfplumber and MuPDF) each recovered the name, contact details, employers and dates from every page the skill made here. To see what software reads from the resume you have now, try Switchr's free [ATS checker](https://tryswitchr.com/ats-checker?from=github), which doesn't upload it.
 

@@ -1,0 +1,30 @@
+Naledi Dube
+Backend Engineer · Kotlin, Java and parcel logistics
+Johannesburg | naledi.dube@example.com | +27 00 000 0018 | github.com/naledidube-example
+PROFILE
+Backend engineer with five and a half years in parcel delivery logistics, working in Kotlin and Spring
+Boot, after three years as a junior developer using Java and MySQL. Wrote most of the API that
+shops use to follow their parcels, and its documentation; did the tracking part of a monolith split; on
+call every fifth week. Skills include Kafka, PostgreSQL, Kubernetes and AWS.
+EXPERIENCE
+Backend Engineer, Pakka (parcel deliveries) June 2021 – present
+Tracking team of five, working in Kotlin and Spring Boot. Parcel events now arrive on Kafka, replacing
+a nightly file.
+API and documentation: wrote most of the API that shops use to follow their parcels, and its
+documentation.
+Monolith split: did the tracking part of splitting the old monolith, working to the architect's plan.
+Service upkeep: look after the service that works out delivery times, which has improved.
+Incidents: traced a major outage in 2023 to the database running out of connections.
+On-call: on the rota one week in five.
+Testing: moved the team's tests to Testcontainers, making them less flaky.
+Junior Developer, Mbali Systems February 2018 – May 2021
+Developed Java and MySQL software for insurance back offices.
+Fixed bugs, and later built the document upload feature.
+SKILLS
+Languages and frameworks: Kotlin, Java, Spring Boot
+Data and messaging: PostgreSQL, MySQL, Redis, Kafka
+Infrastructure and testing: Docker, Kubernetes, AWS, Testcontainers, Terraform (basic)
+EDUCATION
+BSc Computer Science, Highveld University 2017
+LANGUAGES
+English, Zulu

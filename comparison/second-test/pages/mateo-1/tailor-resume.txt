@@ -1,0 +1,34 @@
+Mateo Herrera
+iOS Developer · SwiftUI, offline sync and accessibility
+Valencia · mateo.herrera@example.com · +34 600 000 019 · github.com/mateoherrera-example
+PROFILE
+iOS developer with over six years on a language learning app, after freelancing from 2018. Led its
+VoiceOver work, built its offline lesson sync and raised crash-free sessions from 98.1% to 99.8% by
+fixing crashes on older iPads. Rewriting lesson screens in SwiftUI, run its Fastlane-automated releases
+and interview iOS candidates.
+EXPERIENCE
+iOS Developer, Clarita (language learning app) Sept 2020 – present
+SwiftUI: rewriting the lesson screens from UIKit; about 60% of the app’s screens are now SwiftUI.
+Offline: built the sync for offline lessons (last write wins per exercise), a feature users had repeatedly
+asked for; 35% of lessons are now done offline.
+Stability on older devices: traced old iPad crashes, mostly from image memory use, with Instruments
+and fixed them; crash-free sessions rose from 98.1% to 99.8% in about six months.
+Accessibility: led the VoiceOver work, tested with 5 blind users; all lesson types have worked with
+VoiceOver since 2023.
+Testing: XCTest covers about 75% of the lesson engine.
+Releases: run the fortnightly releases, automated with Fastlane, which took them from half a day to
+20 minutes.
+Build performance: split the app into modules, cutting build time from 7 minutes to 4.
+Team: onboarded the third iOS developer and interview iOS candidates.
+watchOS and widgets: worked on the Apple Watch app and the widgets.
+Collaboration: helped the Android developer design audio recording.
+Freelance iOS Developer 2018 – 2020
+Developed apps for a gym chain and a wine shop.
+Fixed problems in other clients’ existing apps.
+SKILLS
+iOS: Swift, SwiftUI, UIKit, watchOS, Combine, Core Data, StoreKit, VoiceOver
+Testing, delivery and services: XCTest, Instruments, Fastlane, Firebase
+EDUCATION
+Higher Technical Diploma in App Development, a Valencia college 2018
+LANGUAGES
+Spanish, Valencian, English (B2)

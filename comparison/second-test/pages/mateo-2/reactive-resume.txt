@@ -1,0 +1,31 @@
+Mateo Herrera
+iOS Developer · Swift, subscription screen testing and app stability
+Valencia, Spain · mateo.herrera@example.com · +34 600 000 019 · github.com/mateoherrera-example
+PROFILE
+iOS developer with over six years on a language learning app, after two years of freelancing. Built the
+test setup for its subscription screen (11 tests run; the best raised trial starts by 18%), with product
+deciding. Fixed memory crashes, with crash-free sessions rising from 98.1% to 99.8%.
+EXPERIENCE
+iOS Developer, Clarita (language learning app) Sept 2020 – present
+Built the test setup for the subscription screen and build its variations; 11 tests run so far, with
+product deciding. The best raised trial starts by 18%.
+Fixed crashes on older iPads, mostly from image memory use, found with Instruments; crash-free
+sessions rose from 98.1% to 99.8% in about six months.
+Run the app's releases, which ship every two weeks.
+Rewriting the lesson screens in SwiftUI, moving them off UIKit step by step.
+Built the sync for offline lessons, a feature users had repeatedly asked for; 35% of lessons are now
+done offline.
+Work on accessibility, mainly VoiceOver: all lesson types have worked with it since 2023, tested with
+5 blind users.
+Worked on the widgets and Apple Watch app.
+Helped the Android developer design audio recording.
+Freelance iOS Developer 2018 – 2020
+Developed apps for a gym chain and a wine shop.
+Fixed problems in other clients' existing apps.
+SKILLS
+iOS: Swift, StoreKit, SwiftUI, UIKit, Combine, Core Data
+Testing, delivery and services: Firebase, XCTest, Instruments, Fastlane
+EDUCATION
+Higher Technical Diploma in App Development, a Valencia college 2018
+LANGUAGES
+Spanish, Valencian, English (B2)

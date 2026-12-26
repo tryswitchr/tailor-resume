@@ -1,0 +1,35 @@
+Naledi Dube
+Backend Engineer · Kotlin, Kafka and parcel logistics
+Johannesburg | naledi.dube@example.com | +27 00 000 0018 | github.com/naledidube-example
+PROFILE
+Backend engineer with five and a half years in parcel delivery, working in Kotlin and Spring Boot, after
+three years in Java and MySQL. Built Kafka consumers handling about 3 million events a day, and
+designed versioning and rate limits for an API used by 340 shops. Mentor two graduates and
+informally review most API designs for two other backend teams. On call every fifth week. Skills
+include PostgreSQL, Kubernetes and AWS.
+EXPERIENCE
+Backend Engineer, Pakka (parcel deliveries) June 2021 – present
+Tracking team of five, working in Kotlin and Spring Boot.
+Event-driven tracking: built Kafka consumers for about 3 million events a day (peak 900 a second,
+in November). Tracking pages went from a day behind to under 10 seconds.
+API design and documentation: designed versioning and rate limits for the parcel-tracking API
+used by 340 shops, about 2 million calls a day; wrote most of the API and its documentation.
+Delivery times: built, and look after, the service around a data scientist's model (p95 120 ms). Over
+eight months, delivery within the promised window rose from 71% to 88%.
+Reliability and on-call: on call every fifth week. Traced a major 2023 outage to the database
+running out of connections, added pooling limits and an alert, and wrote the incident review. It has
+not happened again.
+Mentoring: mentor two graduates; one was promoted in 2026.
+API reviews: informally review most API designs for two other backend teams (since 2024).
+Monolith split: did the tracking part of splitting the old monolith, working to the architect's plan.
+Testing: moved the team's tests to Testcontainers, making them less flaky.
+Junior Developer, Mbali Systems February 2018 – May 2021
+Developed Java and MySQL software for insurance back offices.
+Fixed bugs, and later built the document upload feature.
+SKILLS
+Languages and frameworks: Kotlin, Java, Spring Boot
+Data and messaging: PostgreSQL, MySQL, Redis, Kafka
+Infrastructure and testing: Docker, Kubernetes, AWS, Testcontainers, Terraform (basic)
+Spoken languages: English, Zulu
+EDUCATION
+BSc Computer Science, Highveld University 2017

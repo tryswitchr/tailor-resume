@@ -1,0 +1,36 @@
+Naledi Dube Johannesburg
+MOBILE-ANDROID-ALT +27 00 000 0018 🖂 naledi.dube@example.com
+github.com/naledidube-example
+Backend engineer on parcel tracking at Pakka, a parcel delivery company, since June 2021. I built the Kafka
+consumers that handle about 3 million parcel events a day, designed the versioning and rate limits of an API used by
+340 shops, and mentor two graduates.
+Core Competencies
+Event-driven services: Kotlin, Java, Spring Boot, Kafka
+API design: versioning, rate limits, documentation
+Reliability: on-call, alerting, incident review, Testcontainers
+Data and infrastructure: PostgreSQL, MySQL, Redis, Kubernetes, AWS, Docker, Terraform (basic)
+Logistics: parcel tracking and delivery times
+Professional Experience
+Pakka (parcel deliveries)
+Backend Engineer June 2021 - Present
+Tracking team of five, working in Kotlin and Spring Boot.
+- Built the Kafka consumers that replaced a nightly file, about 3 million parcel events a day; tracking pages went
+from a day behind to under 10 seconds (the platform team runs Kafka)
+- Wrote most of the API that shops use to follow their parcels, and its documentation; designed its versioning
+and rate limits (340 shops, about 2 million calls a day)
+- Built the delivery-time service around a data scientist’s model (p95 120 ms); deliveries within the promised
+window rose from 71% to 88% over eight months
+- Traced a bad 2023 outage to database connection exhaustion, added connection pooling limits and an alert,
+and wrote the incident review; it has not happened again
+- Mentor two graduates, one of them promoted this year
+- Delivered the tracking part of a monolith split, working to the architect’s plan
+- Moved the team’s tests to Testcontainers, making them less flaky; on call every fifth week
+Mbali Systems
+Junior Developer Feb 2018 - May 2021
+- Java and MySQL development for insurance back offices
+- Fixed bugs, and later built the document upload
+Education
+Highveld University
+BSc Computer Science 2017
+Languages
+English, Zulu

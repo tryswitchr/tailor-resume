@@ -1,0 +1,31 @@
+Mateo Herrera
+iOS Developer · Swift and paywall testing
+Valencia · mateo.herrera@example.com · +34 600 000 019 · github.com/mateoherrera-example
+PROFILE
+iOS developer with over six years on a language learning app, working in Swift, SwiftUI and UIKit. Built
+its subscription screen test setup: 11 tests so far, the best raising trial starts by 18%. Raised crash-free
+sessions from 98.1% to 99.8% and cut releases from half a day to 20 minutes.
+EXPERIENCE
+iOS Developer, Clarita (language learning app) Sept 2020 – present
+Paywall experiments: built the test setup for the subscription screen. 11 tests run so far; the best
+raised trial starts by 18%. Product decides which version to use.
+Stability: fixed crashes on older iPads, mostly memory and image problems, using Instruments to find
+them. Crash-free sessions went from 98.1% to 99.8% in about six months.
+Releases: run releases every two weeks and automated them with Fastlane, cutting the time from half
+a day to 20 minutes.
+Offline lessons: built the sync for a feature people kept asking for.
+SwiftUI: rewriting the lesson screens, with older screens still in UIKit.
+Hiring: interview iOS candidates.
+Accessibility: work mainly on VoiceOver support.
+Worked on the widgets and Apple Watch app.
+Helped the Android developer design audio recording.
+Freelance iOS Developer 2018 – 2020
+Developed apps for a gym chain and a wine shop.
+Fixed problems in other clients' existing apps.
+SKILLS
+iOS: Swift, SwiftUI, UIKit, StoreKit, Combine, Core Data
+Testing, delivery and services: Firebase, Instruments, XCTest, Fastlane
+EDUCATION
+Higher Technical Diploma in App Development, a Valencia college 2018
+LANGUAGES
+Spanish, Valencian, English (B2)

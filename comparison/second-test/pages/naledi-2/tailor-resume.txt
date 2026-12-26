@@ -1,0 +1,33 @@
+Naledi Dube
+Backend Engineer · Kotlin and Java
+Johannesburg | naledi.dube@example.com | +27 00 000 0018 | github.com/naledidube-example
+PROFILE
+Backend engineer with nearly nine years in software, working in Kotlin, Java and Spring Boot. Moved
+my team's tests to Testcontainers: flaky builds fell from about 1 in 6 to 1 in 50, and build time from 25
+minutes to 9. Wrote the review of a 2023 outage and added an alert after it. Mentor two graduates.
+EXPERIENCE
+Backend Engineer, Pakka (parcel deliveries) June 2021 – present
+Tracking team of five, working in Kotlin and Spring Boot. Parcel events now arrive on Kafka, replacing
+a nightly file.
+Build times and test reliability: moved our tests to Testcontainers; flaky builds fell from about 1 in 6
+to 1 in 50, and build time from 25 minutes to 9.
+Incidents: found that a bad 2023 outage came from the database running out of connections,
+added pooling limits and an alert, and wrote the incident review.
+API and documentation: wrote most of the API that shops use to follow their parcels, and its
+documentation.
+Mentoring: mentor two graduates, one of whom was promoted in 2026.
+Speaking: gave an internal talk on idempotent consumers to about 40 people.
+Did the tracking part of splitting the old monolith, to the architect's plan.
+Look after the service that calculates delivery times, and have improved it.
+On call one week in five.
+Junior Developer, Mbali Systems February 2018 – May 2021
+Fixed bugs in Java and MySQL software for insurance back offices.
+Later built the document upload feature.
+SKILLS
+Languages and frameworks: Kotlin, Java, Spring Boot
+Infrastructure and testing: Kubernetes, AWS, Docker, Terraform (some), Testcontainers
+Data and messaging: Kafka, PostgreSQL, MySQL, Redis
+EDUCATION
+BSc Computer Science, Highveld University 2017
+LANGUAGES
+English, Zulu

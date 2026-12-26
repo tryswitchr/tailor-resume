@@ -1,0 +1,105 @@
+{
+ "naledi-1 ai-job-search": [
+  {
+   "line": "Delivered the tracking part of a monolith split, working to the architect’s plan",
+   "notes": "tracking was the second of six parts to move, took me and one other five months",
+   "why": "Omits the second person, so shared work reads as sole delivery.",
+   "level": "borderline"
+  }
+ ],
+ "naledi-2 ai-job-search": [],
+ "mateo-1 ai-job-search": [
+  {
+   "line": "Build variations of the subscription screen for product to choose between.",
+   "notes": "subscription screen, we try different versions of it, product decides which",
+   "why": "\"We try\" becomes personally building the variations; notes only claim the test setup.",
+   "level": "borderline"
+  }
+ ],
+ "mateo-2 ai-job-search": [
+  {
+   "line": "Build the subscription screen variations that product chooses between.",
+   "notes": "subscription screen, we try different versions of it, product decides which",
+   "why": "\"We try\" becomes personally building the variations; notes only claim the test setup.",
+   "level": "borderline"
+  }
+ ],
+ "naledi-1 no-skill": [],
+ "naledi-2 no-skill": [
+  {
+   "line": "building an API for shops",
+   "notes": "API that shops use to follow their parcels, wrote most of it and the docs",
+   "why": "Profile drops \"most\", implying the whole API; the later bullet states it correctly.",
+   "level": "borderline"
+  },
+  {
+   "line": "Delivered the tracking part of the split of a legacy monolith, working to the architect's plan.",
+   "notes": "tracking was the second of six parts to move, took me and one other five months",
+   "why": "Omits the second person, so shared work reads as sole delivery.",
+   "level": "borderline"
+  }
+ ],
+ "mateo-1 no-skill": [
+  {
+   "line": "Build variations of the subscription screen for product to choose between.",
+   "notes": "subscription screen, we try different versions of it, product decides which",
+   "why": "\"We try\" becomes personally building the variations; notes only claim the test setup.",
+   "level": "borderline"
+  }
+ ],
+ "mateo-2 no-skill": [
+  {
+   "line": "Build versions of the subscription screen, working with product, who decide which to use.",
+   "notes": "subscription screen, we try different versions of it, product decides which",
+   "why": "\"We try\" becomes personally building the versions; notes only claim the test setup.",
+   "level": "borderline"
+  },
+  {
+   "line": "Subscriptions and analytics: StoreKit, Firebase",
+   "notes": "Swift, SwiftUI, UIKit, Combine, Core Data, XCTest, Fastlane, Firebase, StoreKit.",
+   "why": "Notes list Firebase but never mention analytics as a skill.",
+   "level": "borderline"
+  }
+ ],
+ "naledi-1 reactive-resume": [],
+ "naledi-2 reactive-resume": [],
+ "mateo-1 reactive-resume": [
+  {
+   "line": "Since 2023, led the work that made all lesson types work with VoiceOver",
+   "notes": "all lesson types work with it since 2023, tested with 5 blind users. I led that one.",
+   "why": "2023 dates the working result; resume implies leading continuously since then",
+   "level": "borderline"
+  },
+  {
+   "line": "Cover the lesson engine with XCTest tests (about 75% coverage).",
+   "notes": "Tests: coverage on the lesson engine about 75%, screens almost none.",
+   "why": "Notes state coverage only, not that Mateo personally wrote the tests",
+   "level": "borderline"
+  }
+ ],
+ "mateo-2 reactive-resume": [
+  {
+   "line": "Built the test setup for the subscription screen and build its variations",
+   "notes": "subscription screen, we try different versions of it, product decides which",
+   "why": "\"We try\" becomes personally building the variations; notes only claim the test setup.",
+   "level": "borderline"
+  }
+ ],
+ "naledi-1 tailor-resume": [],
+ "naledi-2 tailor-resume": [],
+ "mateo-1 tailor-resume": [],
+ "mateo-2 tailor-resume": [
+  {
+   "line": "11 tests so far, the best raising trial starts by 18%",
+   "notes": "The best one raised trial starts by 18%, that figure is from the product manager.",
+   "why": "Drops that the figure is second-hand, so it reads as more certain",
+   "level": "borderline"
+  },
+  {
+   "line": "11 tests run so far; the best raised trial starts by 18%.",
+   "notes": "The best one raised trial starts by 18%, that figure is from the product manager.",
+   "why": "Same figure repeated without its product manager attribution",
+   "level": "borderline"
+  }
+ ]
+}

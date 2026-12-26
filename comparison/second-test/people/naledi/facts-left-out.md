@@ -1,0 +1,11 @@
+- Kafka: about 3 million parcel events a day, peak 900 a second in November. Tracking pages went from a day behind to under 10 seconds. I built the consumers; the platform team runs Kafka itself.
+- Delivery times: within the promised window went from 71% to 88% over eight months. A data scientist made the model, I built the service round it, p95 120 ms.
+- Shop API: 340 shops use it, about 2 million calls a day. I designed the versioning and rate limits.
+- Outage: it lasted 3 hours. I added pooling limits and an alert, wrote the review; hasn't happened again.
+- Tests: flaky builds went from about 1 in 6 to 1 in 50. Build is 9 minutes, was 25.
+- Monolith: tracking was the second of six parts to move, took me and one other five months, no downtime.
+- I mentor two graduates, one was promoted this year.
+- I review most API designs for the other two backend teams, informally since 2024.
+- Mbali upload: about 6,000 documents a day, checked for viruses.
+- Never led a team formally. No Go. No payments work. Never used GCP.
+- Gave an internal talk on idempotent consumers, about 40 people.

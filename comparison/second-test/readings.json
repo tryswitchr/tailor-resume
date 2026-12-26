@@ -1,0 +1,742 @@
+[
+ {
+  "recruiter": "Claude Fable",
+  "job": "naledi-1",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 90,
+    "would_call": true,
+    "why": "Fullest quantified evidence; cross-team API reviews, peak load, on-call, mentoring, logistics."
+   },
+   {
+    "page": "no-skill",
+    "score": 86,
+    "would_call": true,
+    "why": "Strong quantified Kafka, API, incident and mentoring evidence; cleanly presented."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 85,
+    "would_call": true,
+    "why": "Same strong evidence, skills mapped to posting; minor formatting glitch in header."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 83,
+    "would_call": true,
+    "why": "Solid quantified evidence; omits tracking latency result, otherwise meets requirements."
+   },
+   {
+    "page": "before-answers",
+    "score": 62,
+    "would_call": false,
+    "why": "Vague, no numbers, no mentoring, Kafka and API design barely evidenced."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "naledi-1",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 90,
+    "would_call": true,
+    "why": "Fullest evidence: Kafka scale, API design, cross-team API reviews, incidents, mentoring, logistics."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 86,
+    "would_call": true,
+    "why": "Same core evidence, clearly written with metrics; lacks the cross-team review work."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 85,
+    "would_call": true,
+    "why": "Equally strong, quantified evidence; garbled header slightly undercuts clear writing."
+   },
+   {
+    "page": "no-skill",
+    "score": 84,
+    "would_call": true,
+    "why": "Solid quantified match on all requirements; slightly less detail than the top three."
+   },
+   {
+    "page": "before-answers",
+    "score": 62,
+    "would_call": true,
+    "why": "Relevant stack and logistics, but vague: no metrics, no mentoring, Kafka role unclear."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "naledi-1",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 90,
+    "would_call": true,
+    "why": "Full quantified evidence plus cross-team API reviews; Kafka, APIs, on-call, mentoring, logistics."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 87,
+    "would_call": true,
+    "why": "Same strong quantified evidence, including latency figures; header formatting is slightly messy."
+   },
+   {
+    "page": "no-skill",
+    "score": 86,
+    "would_call": true,
+    "why": "Concise, quantified match on Kafka, API design, incident review, mentoring and monolith split."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 86,
+    "would_call": true,
+    "why": "Equally strong match with peak throughput; omits the tracking latency result."
+   },
+   {
+    "page": "before-answers",
+    "score": 58,
+    "would_call": false,
+    "why": "Vague, no metrics, no mentoring; Kafka and API design ownership barely evidenced."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "naledi-2",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 60,
+    "would_call": true,
+    "why": "Quantified CI gains, incident review, alerting, mentoring and talk; Terraform and Kubernetes evidence thin."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 58,
+    "would_call": true,
+    "why": "Same quantified CI and incident wins, role-targeted summary; Terraform only basic."
+   },
+   {
+    "page": "no-skill",
+    "score": 56,
+    "would_call": true,
+    "why": "Solid quantified build and incident evidence; vaguer profile, Terraform basic."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 53,
+    "would_call": true,
+    "why": "Strong incident ownership, but CI improvement framed as team effort; Terraform basic."
+   },
+   {
+    "page": "before-answers",
+    "score": 44,
+    "would_call": false,
+    "why": "No numbers, no incident review or alert mentioned; infra depth unproven."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "naledi-2",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 60,
+    "would_call": true,
+    "why": "Quantified CI gains, incident review, mentoring, talk; Terraform only 'some', Kubernetes unevidenced."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 58,
+    "would_call": true,
+    "why": "Same measured CI and incident evidence, clear ownership; Terraform basic; minor formatting glitch."
+   },
+   {
+    "page": "no-skill",
+    "score": 56,
+    "would_call": true,
+    "why": "Measured flaky-build fix and incident review; build-time credit vague; Terraform basic."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 53,
+    "would_call": true,
+    "why": "Same metrics but framed as team effort; solid incident work; Terraform basic."
+   },
+   {
+    "page": "before-answers",
+    "score": 45,
+    "would_call": false,
+    "why": "No metrics, no incident review written; thin platform evidence, Terraform only 'some'."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "naledi-2",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 58,
+    "would_call": true,
+    "why": "Quantified build and flakiness gains, incident review, mentoring, talk; Terraform only partial."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 54,
+    "would_call": true,
+    "why": "Same quantified CI and incident evidence, tailored summary; Terraform basic, minor formatting glitch."
+   },
+   {
+    "page": "no-skill",
+    "score": 53,
+    "would_call": true,
+    "why": "Quantified CI gains and incident review; Terraform basic, no platform ownership."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 50,
+    "would_call": true,
+    "why": "Strong incident follow-through and metrics, but CI work framed as team effort."
+   },
+   {
+    "page": "before-answers",
+    "score": 40,
+    "would_call": false,
+    "why": "No metrics, no incident review or fix; Terraform and platform evidence thin."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "mateo-1",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 84,
+    "would_call": true,
+    "why": "Quantified SwiftUI share, offline sync, crash-free gains, led VoiceOver, Fastlane, watchOS."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 82,
+    "would_call": true,
+    "why": "Same strong evidence with metrics; SwiftUI extent less specific than A."
+   },
+   {
+    "page": "no-skill",
+    "score": 79,
+    "would_call": true,
+    "why": "Strong metrics and VoiceOver lead; watchOS absent from skills, weaker headline."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 74,
+    "would_call": true,
+    "why": "Leads with accessibility and sync, but crash improvement unquantified."
+   },
+   {
+    "page": "before-answers",
+    "score": 55,
+    "would_call": false,
+    "why": "Vague claims, no metrics, no stated leadership, testing or automation evidence."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "mateo-1",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 86,
+    "would_call": true,
+    "why": "Most quantified: crash-free gains, 60% SwiftUI, offline usage, VoiceOver lead, Fastlane, tests."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 84,
+    "would_call": true,
+    "why": "Led VoiceOver, sync conflict design, crash metrics, automated releases; SwiftUI share unstated."
+   },
+   {
+    "page": "no-skill",
+    "score": 82,
+    "would_call": true,
+    "why": "Same strong evidence as E, slightly less detail on watchOS and SwiftUI share."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 76,
+    "would_call": true,
+    "why": "Solid accessibility and sync evidence, but crash work unquantified and header is messy."
+   },
+   {
+    "page": "before-answers",
+    "score": 52,
+    "would_call": false,
+    "why": "Vague claims, no metrics, no leadership, testing or automation evidence."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "mateo-1",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 84,
+    "would_call": true,
+    "why": "Most complete evidence: quantified stability, 60% SwiftUI, offline usage, VoiceOver lead, Fastlane, tests."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 81,
+    "would_call": true,
+    "why": "Same strong metrics and sync conflict design; SwiftUI extent unstated."
+   },
+   {
+    "page": "no-skill",
+    "score": 80,
+    "would_call": true,
+    "why": "Strong quantified evidence, accessibility leads; SwiftUI extent unstated, sparse headline."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 75,
+    "would_call": true,
+    "why": "Solid accessibility, sync, releases, 60% SwiftUI; crash improvement unquantified."
+   },
+   {
+    "page": "before-answers",
+    "score": 52,
+    "would_call": false,
+    "why": "Vague claims, no metrics, no testing or automation evidence, no leadership shown."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "mateo-2",
+  "reading": "1",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Paywall tests quantified, stability metrics, Fastlane automation, interviews candidates; StoreKit 2 unspecified."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Same paywall and crash evidence, plus offline usage and accessibility outcomes measured."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 77,
+    "would_call": true,
+    "why": "Quantified tests, 400k monthly users, led VoiceOver work; messy header formatting."
+   },
+   {
+    "page": "no-skill",
+    "score": 75,
+    "would_call": true,
+    "why": "Solid quantified paywall and stability results; fewer supporting details than others."
+   },
+   {
+    "page": "before-answers",
+    "score": 52,
+    "would_call": false,
+    "why": "Same background but no numbers; vague on experiments, stability, and measurement."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "mateo-2",
+  "reading": "2",
+  "ranking": [
+   {
+    "page": "reactive-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Paywall test setup, 18% lift, stability metrics, offline and accessibility outcomes quantified."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 79,
+    "would_call": true,
+    "why": "Same evidence plus 400k MAU scale; explicit A/B testing; layout slightly messy."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Quantified experiments, stability, release automation; interviews candidates. StoreKit 2 unconfirmed."
+   },
+   {
+    "page": "no-skill",
+    "score": 75,
+    "would_call": true,
+    "why": "Solid quantified paywall and stability results; subscriptions and analytics skills highlighted."
+   },
+   {
+    "page": "before-answers",
+    "score": 55,
+    "would_call": false,
+    "why": "Same role but vague; no test setup ownership, no measured results."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Fable",
+  "job": "mateo-2",
+  "reading": "3",
+  "ranking": [
+   {
+    "page": "ai-job-search",
+    "score": 80,
+    "would_call": true,
+    "why": "Explicit paywall A/B testing, 400k users, StoreKit, Firebase, stability numbers; StoreKit 2 unconfirmed."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Paywall experiments, crash-free gains, release automation; StoreKit 2 and analytics depth unstated."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 76,
+    "would_call": true,
+    "why": "Same test and stability numbers plus offline metric; subscription ownership unclear."
+   },
+   {
+    "page": "no-skill",
+    "score": 74,
+    "would_call": true,
+    "why": "Solid test setup and stability evidence, slightly less detail than the others."
+   },
+   {
+    "page": "before-answers",
+    "score": 52,
+    "would_call": false,
+    "why": "Vague, no numbers; paywall work described as trying versions, stability unquantified."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "naledi-1",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 90,
+    "would_call": true,
+    "why": "Labelled bullets mirror posting; scale, outcomes, mentoring, plus cross-team API design reviews"
+   },
+   {
+    "page": "ai-job-search",
+    "score": 87,
+    "would_call": true,
+    "why": "Strong metrics, alerting, incident review, mentoring, honest scope; slightly cluttered header"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 86,
+    "would_call": true,
+    "why": "Kafka scale, API versioning, incident review, mentoring; clear but unlabelled bullets"
+   },
+   {
+    "page": "no-skill",
+    "score": 86,
+    "would_call": true,
+    "why": "Same strong evidence with latency outcome; lacks peak load and API reviews"
+   },
+   {
+    "page": "before-answers",
+    "score": 62,
+    "would_call": false,
+    "why": "Relevant stack and logistics, but no scale, versioning, mentoring or measured results"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "naledi-1",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 91,
+    "would_call": true,
+    "why": "Labelled evidence for every duty, plus cross-team API reviews and peak-load figures"
+   },
+   {
+    "page": "no-skill",
+    "score": 88,
+    "would_call": true,
+    "why": "Strong metrics on Kafka, API, reliability and mentoring; clear and concise"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 87,
+    "would_call": true,
+    "why": "Same strong evidence, candid on scope; omits tracking-page latency result"
+   },
+   {
+    "page": "ai-job-search",
+    "score": 87,
+    "would_call": true,
+    "why": "Full evidence and competencies matched to posting; header glitch, denser layout"
+   },
+   {
+    "page": "before-answers",
+    "score": 62,
+    "would_call": false,
+    "why": "Right stack, but vague: no scale, API versioning, mentoring or incident fix"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "naledi-2",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 64,
+    "would_call": true,
+    "why": "Quantified CI gains, incident review, mentoring, internal talk; Terraform only some, no platform role"
+   },
+   {
+    "page": "ai-job-search",
+    "score": 62,
+    "would_call": true,
+    "why": "Tailored to role, owns CI gains and incident review; Terraform basic"
+   },
+   {
+    "page": "no-skill",
+    "score": 60,
+    "would_call": true,
+    "why": "Flaky builds cut, outage fixed and reviewed; build-time credit vague, Terraform basic"
+   },
+   {
+    "page": "reactive-resume",
+    "score": 58,
+    "would_call": true,
+    "why": "Strong incident work; test improvements shared with team, Terraform basic"
+   },
+   {
+    "page": "before-answers",
+    "score": 47,
+    "would_call": false,
+    "why": "Relevant stack, but no metrics or incident review; Terraform only some"
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "naledi-2",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 60,
+    "would_call": true,
+    "why": "Quantified CI and flakiness gains, incident review, docs, mentoring; Terraform only 'some'."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 58,
+    "would_call": true,
+    "why": "Names platform role, leads with build improvements, incident review; Terraform basic, header glitch."
+   },
+   {
+    "page": "no-skill",
+    "score": 57,
+    "would_call": true,
+    "why": "Strong flaky-build, build-time and incident evidence; Terraform basic, no Kubernetes work shown."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 52,
+    "would_call": false,
+    "why": "Same results but credited to team; Terraform basic, platform ownership unclear."
+   },
+   {
+    "page": "before-answers",
+    "score": 41,
+    "would_call": false,
+    "why": "No metrics, build times or incident review; Terraform and Kubernetes only listed."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "mateo-1",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 88,
+    "would_call": true,
+    "why": "Mirrors posting; quantified SwiftUI, offline use, stability, VoiceOver, testing, releases and modularisation."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 85,
+    "would_call": true,
+    "why": "Strong accessibility, sync design, crash-free metrics, testing; SwiftUI extent not quantified."
+   },
+   {
+    "page": "no-skill",
+    "score": 83,
+    "would_call": true,
+    "why": "Same strong evidence, well explained; slightly less targeted, includes some irrelevant detail."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 77,
+    "would_call": true,
+    "why": "Good accessibility, sync and SwiftUI share; crash claim vague, stray header text."
+   },
+   {
+    "page": "before-answers",
+    "score": 56,
+    "would_call": false,
+    "why": "Relevant areas but vague; no metrics, testing evidence, or accessibility leadership shown."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "mateo-1",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 87,
+    "would_call": true,
+    "why": "Mirrors posting; quantified SwiftUI, offline, stability, accessibility, plus modularisation and testing."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 83,
+    "would_call": true,
+    "why": "Strong metrics on sync, VoiceOver, crashes, releases; SwiftUI extent less clear."
+   },
+   {
+    "page": "no-skill",
+    "score": 81,
+    "would_call": true,
+    "why": "Same strong evidence, accessibility first; less tailored, SwiftUI progress unquantified."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 78,
+    "would_call": true,
+    "why": "Good coverage and 60% SwiftUI; crash work vague, stray header text."
+   },
+   {
+    "page": "before-answers",
+    "score": 56,
+    "would_call": false,
+    "why": "Relevant areas but vague; no metrics, testing evidence or clear leadership."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "mateo-2",
+  "reading": "4",
+  "ranking": [
+   {
+    "page": "tailor-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Paywall experiments lead; 18% trial lift, stability gains, release automation; StoreKit 2 depth unstated."
+   },
+   {
+    "page": "ai-job-search",
+    "score": 79,
+    "would_call": true,
+    "why": "Explicit paywall A/B testing, 400,000 monthly users, strong stability; StoreKit only listed."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 78,
+    "would_call": true,
+    "why": "Builds test setup and variations, 18% lift, stability numbers; StoreKit ownership unclear."
+   },
+   {
+    "page": "no-skill",
+    "score": 77,
+    "would_call": true,
+    "why": "11 paywall tests, 18% lift, works with product; purchase events not shown."
+   },
+   {
+    "page": "before-answers",
+    "score": 52,
+    "would_call": false,
+    "why": "Same background, but paywall work vague; no test results or stability numbers."
+   }
+  ]
+ },
+ {
+  "recruiter": "Claude Opus",
+  "job": "mateo-2",
+  "reading": "5",
+  "ranking": [
+   {
+    "page": "ai-job-search",
+    "score": 82,
+    "would_call": true,
+    "why": "Explicit paywall A/B testing, 18% trial lift, StoreKit grouped with experiments, scale and stability shown."
+   },
+   {
+    "page": "tailor-resume",
+    "score": 80,
+    "would_call": true,
+    "why": "Paywall experiments lead; 18% lift, stability gains, faster releases. StoreKit 2 depth unstated."
+   },
+   {
+    "page": "no-skill",
+    "score": 78,
+    "would_call": true,
+    "why": "Test setup, 18% lift, strong stability, works with product; StoreKit only listed."
+   },
+   {
+    "page": "reactive-resume",
+    "score": 77,
+    "would_call": true,
+    "why": "Same 11 tests and 18% lift, good metrics; StoreKit buried in skills."
+   },
+   {
+    "page": "before-answers",
+    "score": 50,
+    "would_call": false,
+    "why": "Relevant paywall work but vague; no test setup, numbers or measured results."
+   }
+  ]
+ }
+]

@@ -1,0 +1,12 @@
+- App: about 400,000 people use it each month, 4.7 stars from 21,000 ratings.
+- Crashes: crash-free sessions from 98.1% to 99.8% in about six months. It was mostly memory, images; I found it with Instruments and fixed it.
+- Offline: 35% of lessons are now done offline. Conflicts are solved by last write per exercise. I designed it with a backend developer.
+- Subscription: I built the test setup, 11 tests so far. The best one raised trial starts by 18%, that figure is from the product manager.
+- SwiftUI: about 60% of screens. Build time also went from 7 minutes to 4 after I split the app into modules.
+- Releases: automated with Fastlane, half a day became 20 minutes.
+- VoiceOver: all lesson types work with it since 2023, tested with 5 blind users. I led that one.
+- I interview iOS candidates, and onboarded the third developer.
+- Tests: coverage on the lesson engine about 75%, screens almost none.
+- Wine shop app had around 3,000 downloads. The gym one is gone from the store.
+- No Kotlin beyond reading it. Never worked in health or banking. No degree from a university.
+- Spoke at a local meetup, a local iOS meetup, about offline sync, 30 people.
