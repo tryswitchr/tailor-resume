@@ -127,7 +127,7 @@ Reactive Resume's skill came first on two of the six jobs, and beat our older ve
 
 **Can software read it?** Four PDF readers (pypdf, pdfminer, pdfplumber and MuPDF) each recovered the name, contact details, employers and dates from every page the skill made here. To see what software reads from the resume you have now, try Switchr's free [ATS checker](https://tryswitchr.com/ats-checker?from=github), which doesn't upload it.
 
-The skill ships with [five test cases](skills/tailor-resume/evals) you can run yourself.
+The skill ships with [five test cases](evals) you can run yourself.
 
 ## How it works
 

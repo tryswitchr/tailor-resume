@@ -3,6 +3,6 @@ articles/
 assets/*.gif
 assets/*.png
 examples/
-skills/tailor-resume/evals/
+evals/
 __pycache__/
 comparison/
